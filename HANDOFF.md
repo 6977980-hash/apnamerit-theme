@@ -2,6 +2,11 @@
 
 
 
+## AdSense (v0.45.0, 2026-11-30)
+
+- `inc/adsense.php`, config `data/site.json` `adsense` (client ca-pub-7880203432599449, `no_ads_paths`, `slots`). Verification meta on every page; adsbygoogle.js lazy like GTM (first interaction / 4 s after load), skipped on 404 + no-ads pages; `/ads.txt` served by the theme (text/plain). Verified live 2026-11-30.
+- Auto ads OFF; manual units only. When the owner sends slot IDs: put them in `adsense.slots` (e.g. `list_before`, `list_after`, `calc_result`, `guide_intro`, `guide_mid`) and place `am_ad('pos')` / `[am_ad pos="..."]` per the placement plan (merit lists: before + after table; calculators: below result, never near Calculate; guides/college pages: after intro + mid; nothing above the fold; max 2-3 per page). `.am-ad` reserves 280 px (CLS 0). Embed widgets have no wp_head so no ads there.
+
 ## Google Tag Manager (v0.43.0, 2026-11-23)
 
 - Container `GTM-MNRN4VTX` from `data/site.json` `gtm_id` (empty = off), `inc/analytics.php`. gtm.js loads on first interaction or 4 s after load (v0.43.1; right after load cost Lighthouse 4-8 points); noscript iframe via `wp_body_open`. Not on `/embed/` widgets. Tags (GA4 etc.) are set up by the owner inside GTM, not in the theme: do not add a second gtag.js. Privacy policy updated.
