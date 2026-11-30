@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.45.0 (2026-11-30)
+
+- AdSense (ca-pub-7880203432599449): `google-adsense-account` meta on every page, `adsbygoogle.js` loaded on first interaction or 4 s after load (not on 404, contact, privacy, terms, submit), `/ads.txt` served as text/plain. `am_ad()` / `[am_ad pos]` manual units render only once slot IDs are set in `data/site.json` `adsense.slots`; `.am-ad` reserves 280 px so CLS stays 0.
+
 ## 0.44.0 (2026-11-26)
 
 GSC audit 2026-11-21 P0 (after the 26 Nov CTR recheck; owner approved 2026-11-21):
