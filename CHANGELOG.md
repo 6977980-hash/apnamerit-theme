@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.47.2 (2026-12-01)
+
+- College pages (public and UHS private): answer, first FAQ ("merit in 2026-27"), Roman Urdu text and sources now carry the 2026-27 1st selection list figure and its change from the 2025 1st list (`scripts/college_pages.py`; the page body already showed it via `am_college_new_first()`).
+
 ## 0.47.1 (2026-12-01)
 
 - Home: "Government medical college merit" section (`am_home_colleges()`) with links to every public college page; the 0.46.0 link in the home `content` field did not render (home uses `am_home_html()`).

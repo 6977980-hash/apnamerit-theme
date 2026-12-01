@@ -465,10 +465,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "kemu",
-      "answer": "King Edward Medical University (KEMC), Lahore closed at 94.87% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.92% in the 1st list, down from 96.06% in the final 2024 list. It had the highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "King Edward Medical University (KEMC), Lahore closed at 94.87% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.92% in the 1st list, down from 96.06% in the final 2024 list. It had the highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 95.37%, 0.45 points higher than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"kemu\"]",
       "faq": [
+        {
+          "q": "What is the KEMU merit in 2026-27?",
+          "a": "95.37% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 94.92%). Later lists usually close a little lower; in 2025 the final list closed at 94.87%."
+        },
         {
           "q": "What was the KEMU merit in 2025?",
           "a": "94.87% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 94.92%."
@@ -500,7 +504,7 @@
         {
           "q": "KEMU ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein KEMU ka open merit 94.87% par close hua; 2024 mein 96.06% tha."
+          "a": "2025 ki final UHS list mein KEMU ka open merit 94.87% par close hua; 2024 mein 96.06% tha. 2026-27 ki pehli list mein 95.37% raha."
         },
         {
           "q": "KEMU ke liye MDCAT mein kitne number chahiye?",
@@ -511,6 +515,11 @@
       "roman_urdu": "<p>King Edward Medical University (KEMC), Lahore ka MBBS open merit 2025 ki final UHS list mein <strong>94.87%</strong> par close hua. Pehli list mein yeh 94.92% tha, yani aakhri list tak 0.05 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 178/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "KEMU ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -555,10 +564,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "aimc",
-      "answer": "Allama Iqbal Medical College (AIMC), Lahore closed at 94.45% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.50% in the 1st list, down from 95.60% in the final 2024 list. It had the 2nd highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Allama Iqbal Medical College (AIMC), Lahore closed at 94.45% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.50% in the 1st list, down from 95.60% in the final 2024 list. It had the 2nd highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 94.88%, 0.38 points higher than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"aimc\"]",
       "faq": [
+        {
+          "q": "What is the AIMC merit in 2026-27?",
+          "a": "94.88% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 94.50%). Later lists usually close a little lower; in 2025 the final list closed at 94.45%."
+        },
         {
           "q": "What was the AIMC merit in 2025?",
           "a": "94.45% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 94.50%."
@@ -590,7 +603,7 @@
         {
           "q": "AIMC ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein AIMC ka open merit 94.45% par close hua; 2024 mein 95.60% tha."
+          "a": "2025 ki final UHS list mein AIMC ka open merit 94.45% par close hua; 2024 mein 95.60% tha. 2026-27 ki pehli list mein 94.88% raha."
         },
         {
           "q": "AIMC ke liye MDCAT mein kitne number chahiye?",
@@ -601,6 +614,11 @@
       "roman_urdu": "<p>Allama Iqbal Medical College (AIMC), Lahore ka MBBS open merit 2025 ki final UHS list mein <strong>94.45%</strong> par close hua. Pehli list mein yeh 94.50% tha, yani aakhri list tak 0.05 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 177/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "AIMC ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -646,10 +664,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "sims",
-      "answer": "Services Institute of Medical Sciences (SIMS), Lahore closed at 94.23% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.27% in the 1st list, down from 95.27% in the final 2024 list. It had the 3rd highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Services Institute of Medical Sciences (SIMS), Lahore closed at 94.23% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.27% in the 1st list, down from 95.27% in the final 2024 list. It had the 3rd highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 94.39%, 0.12 points higher than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"sims\"]",
       "faq": [
+        {
+          "q": "What is the SIMS merit in 2026-27?",
+          "a": "94.39% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 94.27%). Later lists usually close a little lower; in 2025 the final list closed at 94.23%."
+        },
         {
           "q": "What was the SIMS merit in 2025?",
           "a": "94.23% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 94.27%."
@@ -681,7 +703,7 @@
         {
           "q": "SIMS ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein SIMS ka open merit 94.23% par close hua; 2024 mein 95.27% tha."
+          "a": "2025 ki final UHS list mein SIMS ka open merit 94.23% par close hua; 2024 mein 95.27% tha. 2026-27 ki pehli list mein 94.39% raha."
         },
         {
           "q": "SIMS ke liye MDCAT mein kitne number chahiye?",
@@ -692,6 +714,11 @@
       "roman_urdu": "<p>Services Institute of Medical Sciences (SIMS), Lahore ka MBBS open merit 2025 ki final UHS list mein <strong>94.23%</strong> par close hua. Pehli list mein yeh 94.27% tha, yani aakhri list tak 0.04 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 176/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "SIMS ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -737,10 +764,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "nishtar",
-      "answer": "Nishtar Medical College (NMC), Multan closed at 94.15% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.20% in the 1st list, down from 95.14% in the final 2024 list. It had the 4th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Nishtar Medical College (NMC), Multan closed at 94.15% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.20% in the 1st list, down from 95.14% in the final 2024 list. It had the 4th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 94.19%, 0.01 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"nishtar\"]",
       "faq": [
+        {
+          "q": "What is the Nishtar Medical College merit in 2026-27?",
+          "a": "94.19% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 94.20%). Later lists usually close a little lower; in 2025 the final list closed at 94.15%."
+        },
         {
           "q": "What was the Nishtar Medical College merit in 2025?",
           "a": "94.15% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 94.20%."
@@ -772,7 +803,7 @@
         {
           "q": "Nishtar Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein Nishtar Medical College ka open merit 94.15% par close hua; 2024 mein 95.14% tha."
+          "a": "2025 ki final UHS list mein Nishtar Medical College ka open merit 94.15% par close hua; 2024 mein 95.14% tha. 2026-27 ki pehli list mein 94.19% raha."
         },
         {
           "q": "Nishtar Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -783,6 +814,11 @@
       "roman_urdu": "<p>Nishtar Medical College (NMC), Multan ka MBBS open merit 2025 ki final UHS list mein <strong>94.15%</strong> par close hua. Pehli list mein yeh 94.20% tha, yani aakhri list tak 0.05 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 176/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Nishtar Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -828,10 +864,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "amc",
-      "answer": "Ameer-ud-Din Medical College (AMC), Lahore closed at 94.01% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.08% in the 1st list, down from 94.73% in the final 2024 list. It had the 5th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Ameer-ud-Din Medical College (AMC), Lahore closed at 94.01% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.08% in the 1st list, down from 94.73% in the final 2024 list. It had the 5th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.90%, 0.18 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"amc\"]",
       "faq": [
+        {
+          "q": "What is the Ameer-ud-Din Medical College merit in 2026-27?",
+          "a": "93.90% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 94.08%). Later lists usually close a little lower; in 2025 the final list closed at 94.01%."
+        },
         {
           "q": "What was the Ameer-ud-Din Medical College merit in 2025?",
           "a": "94.01% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 94.08%."
@@ -863,7 +903,7 @@
         {
           "q": "Ameer-ud-Din Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein Ameer-ud-Din Medical College ka open merit 94.01% par close hua; 2024 mein 94.73% tha."
+          "a": "2025 ki final UHS list mein Ameer-ud-Din Medical College ka open merit 94.01% par close hua; 2024 mein 94.73% tha. 2026-27 ki pehli list mein 93.90% raha."
         },
         {
           "q": "Ameer-ud-Din Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -874,6 +914,11 @@
       "roman_urdu": "<p>Ameer-ud-Din Medical College (AMC), Lahore ka MBBS open merit 2025 ki final UHS list mein <strong>94.01%</strong> par close hua. Pehli list mein yeh 94.08% tha, yani aakhri list tak 0.07 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 175/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Ameer-ud-Din Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -919,10 +964,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "rmc",
-      "answer": "Rawalpindi Medical College (RMC), Rawalpindi closed at 93.93% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.00% in the 1st list, down from 94.74% in the final 2024 list. It had the 6th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Rawalpindi Medical College (RMC), Rawalpindi closed at 93.93% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 94.00% in the 1st list, down from 94.74% in the final 2024 list. It had the 6th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 94.01%, 0.01 points higher than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"rmc\"]",
       "faq": [
+        {
+          "q": "What is the RMC Rawalpindi merit in 2026-27?",
+          "a": "94.01% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 94.00%). Later lists usually close a little lower; in 2025 the final list closed at 93.93%."
+        },
         {
           "q": "What was the RMC Rawalpindi merit in 2025?",
           "a": "93.93% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 94.00%."
@@ -954,7 +1003,7 @@
         {
           "q": "RMC Rawalpindi ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein RMC Rawalpindi ka open merit 93.93% par close hua; 2024 mein 94.74% tha."
+          "a": "2025 ki final UHS list mein RMC Rawalpindi ka open merit 93.93% par close hua; 2024 mein 94.74% tha. 2026-27 ki pehli list mein 94.01% raha."
         },
         {
           "q": "RMC Rawalpindi ke liye MDCAT mein kitne number chahiye?",
@@ -965,6 +1014,11 @@
       "roman_urdu": "<p>Rawalpindi Medical College (RMC), Rawalpindi ka MBBS open merit 2025 ki final UHS list mein <strong>93.93%</strong> par close hua. Pehli list mein yeh 94.00% tha, yani aakhri list tak 0.07 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 175/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "RMC Rawalpindi ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1010,10 +1064,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "fjmc",
-      "answer": "Fatima Jinnah Medical College (FJMC), Lahore closed at 93.81% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.87% in the 1st list, down from 94.66% in the final 2024 list. It had the 7th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Fatima Jinnah Medical College (FJMC), Lahore closed at 93.81% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.87% in the 1st list, down from 94.66% in the final 2024 list. It had the 7th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.71%, 0.16 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"fjmc\"]",
       "faq": [
+        {
+          "q": "What is the FJMC merit in 2026-27?",
+          "a": "93.71% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.87%). Later lists usually close a little lower; in 2025 the final list closed at 93.81%."
+        },
         {
           "q": "What was the FJMC merit in 2025?",
           "a": "93.81% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.87%."
@@ -1045,7 +1103,7 @@
         {
           "q": "FJMC ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein FJMC ka open merit 93.81% par close hua; 2024 mein 94.66% tha."
+          "a": "2025 ki final UHS list mein FJMC ka open merit 93.81% par close hua; 2024 mein 94.66% tha. 2026-27 ki pehli list mein 93.71% raha."
         },
         {
           "q": "FJMC ke liye MDCAT mein kitne number chahiye?",
@@ -1056,6 +1114,11 @@
       "roman_urdu": "<p>Fatima Jinnah Medical College (FJMC), Lahore ka MBBS open merit 2025 ki final UHS list mein <strong>93.81%</strong> par close hua. Pehli list mein yeh 93.87% tha, yani aakhri list tak 0.06 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 175/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "FJMC ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1101,10 +1164,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "pmc",
-      "answer": "Punjab Medical College (PMC), Faisalabad closed at 93.79% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.87% in the 1st list, down from 94.57% in the final 2024 list. It had the 8th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Punjab Medical College (PMC), Faisalabad closed at 93.79% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.87% in the 1st list, down from 94.57% in the final 2024 list. It had the 8th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.71%, 0.16 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"pmc\"]",
       "faq": [
+        {
+          "q": "What is the PMC Faisalabad merit in 2026-27?",
+          "a": "93.71% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.87%). Later lists usually close a little lower; in 2025 the final list closed at 93.79%."
+        },
         {
           "q": "What was the PMC Faisalabad merit in 2025?",
           "a": "93.79% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.87%."
@@ -1136,7 +1203,7 @@
         {
           "q": "PMC Faisalabad ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein PMC Faisalabad ka open merit 93.79% par close hua; 2024 mein 94.57% tha."
+          "a": "2025 ki final UHS list mein PMC Faisalabad ka open merit 93.79% par close hua; 2024 mein 94.57% tha. 2026-27 ki pehli list mein 93.71% raha."
         },
         {
           "q": "PMC Faisalabad ke liye MDCAT mein kitne number chahiye?",
@@ -1147,6 +1214,11 @@
       "roman_urdu": "<p>Punjab Medical College (PMC), Faisalabad ka MBBS open merit 2025 ki final UHS list mein <strong>93.79%</strong> par close hua. Pehli list mein yeh 93.87% tha, yani aakhri list tak 0.08 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 175/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "PMC Faisalabad ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1192,10 +1264,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "qamc",
-      "answer": "Quaid-e-Azam Medical College (QAMC), Bahawalpur closed at 93.72% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.81% in the 1st list, down from 94.53% in the final 2024 list. It had the 9th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Quaid-e-Azam Medical College (QAMC), Bahawalpur closed at 93.72% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.81% in the 1st list, down from 94.53% in the final 2024 list. It had the 9th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.56%, 0.25 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"qamc\"]",
       "faq": [
+        {
+          "q": "What is the QAMC Bahawalpur merit in 2026-27?",
+          "a": "93.56% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.81%). Later lists usually close a little lower; in 2025 the final list closed at 93.72%."
+        },
         {
           "q": "What was the QAMC Bahawalpur merit in 2025?",
           "a": "93.72% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.81%."
@@ -1227,7 +1303,7 @@
         {
           "q": "QAMC Bahawalpur ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein QAMC Bahawalpur ka open merit 93.72% par close hua; 2024 mein 94.53% tha."
+          "a": "2025 ki final UHS list mein QAMC Bahawalpur ka open merit 93.72% par close hua; 2024 mein 94.53% tha. 2026-27 ki pehli list mein 93.56% raha."
         },
         {
           "q": "QAMC Bahawalpur ke liye MDCAT mein kitne number chahiye?",
@@ -1238,6 +1314,11 @@
       "roman_urdu": "<p>Quaid-e-Azam Medical College (QAMC), Bahawalpur ka MBBS open merit 2025 ki final UHS list mein <strong>93.72%</strong> par close hua. Pehli list mein yeh 93.81% tha, yani aakhri list tak 0.09 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 174/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "QAMC Bahawalpur ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1283,10 +1364,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "gmc",
-      "answer": "Gujranwala Medical College (GMC), Gujranwala closed at 93.67% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.79% in the 1st list, down from 94.47% in the final 2024 list. It had the 10th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Gujranwala Medical College (GMC), Gujranwala closed at 93.67% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.79% in the 1st list, down from 94.47% in the final 2024 list. It had the 10th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.50%, 0.29 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"gmc\"]",
       "faq": [
+        {
+          "q": "What is the Gujranwala Medical College merit in 2026-27?",
+          "a": "93.50% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.79%). Later lists usually close a little lower; in 2025 the final list closed at 93.67%."
+        },
         {
           "q": "What was the Gujranwala Medical College merit in 2025?",
           "a": "93.67% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.79%."
@@ -1318,7 +1403,7 @@
         {
           "q": "Gujranwala Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein Gujranwala Medical College ka open merit 93.67% par close hua; 2024 mein 94.47% tha."
+          "a": "2025 ki final UHS list mein Gujranwala Medical College ka open merit 93.67% par close hua; 2024 mein 94.47% tha. 2026-27 ki pehli list mein 93.50% raha."
         },
         {
           "q": "Gujranwala Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -1329,6 +1414,11 @@
       "roman_urdu": "<p>Gujranwala Medical College (GMC), Gujranwala ka MBBS open merit 2025 ki final UHS list mein <strong>93.67%</strong> par close hua. Pehli list mein yeh 93.79% tha, yani aakhri list tak 0.12 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 174/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Gujranwala Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1374,10 +1464,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "slmc",
-      "answer": "Sahiwal Medical College (SLMC), Sahiwal closed at 93.66% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.76% in the 1st list, down from 94.43% in the final 2024 list. It had the 11th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Sahiwal Medical College (SLMC), Sahiwal closed at 93.66% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.76% in the 1st list, down from 94.43% in the final 2024 list. It had the 11th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.48%, 0.28 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"slmc\"]",
       "faq": [
+        {
+          "q": "What is the Sahiwal Medical College merit in 2026-27?",
+          "a": "93.48% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.76%). Later lists usually close a little lower; in 2025 the final list closed at 93.66%."
+        },
         {
           "q": "What was the Sahiwal Medical College merit in 2025?",
           "a": "93.66% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.76%."
@@ -1409,7 +1503,7 @@
         {
           "q": "Sahiwal Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein Sahiwal Medical College ka open merit 93.66% par close hua; 2024 mein 94.43% tha."
+          "a": "2025 ki final UHS list mein Sahiwal Medical College ka open merit 93.66% par close hua; 2024 mein 94.43% tha. 2026-27 ki pehli list mein 93.48% raha."
         },
         {
           "q": "Sahiwal Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -1420,6 +1514,11 @@
       "roman_urdu": "<p>Sahiwal Medical College (SLMC), Sahiwal ka MBBS open merit 2025 ki final UHS list mein <strong>93.66%</strong> par close hua. Pehli list mein yeh 93.76% tha, yani aakhri list tak 0.10 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 174/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Sahiwal Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1465,10 +1564,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "kmsmc",
-      "answer": "Khawaja Muhammad Safdar Medical College, Sialkot (KMSMC) closed at 93.63% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.74% in the 1st list, down from 94.40% in the final 2024 list. It had the 12th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Khawaja Muhammad Safdar Medical College, Sialkot (KMSMC) closed at 93.63% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.74% in the 1st list, down from 94.40% in the final 2024 list. It had the 12th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.47%, 0.27 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"kmsmc\"]",
       "faq": [
+        {
+          "q": "What is the KMSMC Sialkot merit in 2026-27?",
+          "a": "93.47% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.74%). Later lists usually close a little lower; in 2025 the final list closed at 93.63%."
+        },
         {
           "q": "What was the KMSMC Sialkot merit in 2025?",
           "a": "93.63% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.74%."
@@ -1500,7 +1603,7 @@
         {
           "q": "KMSMC Sialkot ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein KMSMC Sialkot ka open merit 93.63% par close hua; 2024 mein 94.40% tha."
+          "a": "2025 ki final UHS list mein KMSMC Sialkot ka open merit 93.63% par close hua; 2024 mein 94.40% tha. 2026-27 ki pehli list mein 93.47% raha."
         },
         {
           "q": "KMSMC Sialkot ke liye MDCAT mein kitne number chahiye?",
@@ -1511,6 +1614,11 @@
       "roman_urdu": "<p>Khawaja Muhammad Safdar Medical College, Sialkot (KMSMC) ka MBBS open merit 2025 ki final UHS list mein <strong>93.63%</strong> par close hua. Pehli list mein yeh 93.74% tha, yani aakhri list tak 0.11 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 174/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "KMSMC Sialkot ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1556,10 +1664,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "nsmc",
-      "answer": "Nawaz Sharif Medical College, University of Gujrat (NSMC) closed at 93.60% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.71% in the 1st list, down from 94.35% in the final 2024 list. It had the 13th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Nawaz Sharif Medical College, University of Gujrat (NSMC) closed at 93.60% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.71% in the 1st list, down from 94.35% in the final 2024 list. It had the 13th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.44%, 0.27 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"nsmc\"]",
       "faq": [
+        {
+          "q": "What is the Nawaz Sharif Medical College merit in 2026-27?",
+          "a": "93.44% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.71%). Later lists usually close a little lower; in 2025 the final list closed at 93.60%."
+        },
         {
           "q": "What was the Nawaz Sharif Medical College merit in 2025?",
           "a": "93.60% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.71%."
@@ -1591,7 +1703,7 @@
         {
           "q": "Nawaz Sharif Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein Nawaz Sharif Medical College ka open merit 93.60% par close hua; 2024 mein 94.35% tha."
+          "a": "2025 ki final UHS list mein Nawaz Sharif Medical College ka open merit 93.60% par close hua; 2024 mein 94.35% tha. 2026-27 ki pehli list mein 93.44% raha."
         },
         {
           "q": "Nawaz Sharif Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -1602,6 +1714,11 @@
       "roman_urdu": "<p>Nawaz Sharif Medical College, University of Gujrat (NSMC) ka MBBS open merit 2025 ki final UHS list mein <strong>93.60%</strong> par close hua. Pehli list mein yeh 93.71% tha, yani aakhri list tak 0.11 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 174/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Nawaz Sharif Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1647,10 +1764,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "smc",
-      "answer": "Sargodha Medical College (SMC), Sargodha closed at 93.59% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.69% in the 1st list, down from 94.34% in the final 2024 list. It had the 14th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Sargodha Medical College (SMC), Sargodha closed at 93.59% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.69% in the 1st list, down from 94.34% in the final 2024 list. It had the 14th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.42%, 0.27 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"smc\"]",
       "faq": [
+        {
+          "q": "What is the Sargodha Medical College merit in 2026-27?",
+          "a": "93.42% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.69%). Later lists usually close a little lower; in 2025 the final list closed at 93.59%."
+        },
         {
           "q": "What was the Sargodha Medical College merit in 2025?",
           "a": "93.59% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.69%."
@@ -1682,7 +1803,7 @@
         {
           "q": "Sargodha Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein Sargodha Medical College ka open merit 93.59% par close hua; 2024 mein 94.34% tha."
+          "a": "2025 ki final UHS list mein Sargodha Medical College ka open merit 93.59% par close hua; 2024 mein 94.34% tha. 2026-27 ki pehli list mein 93.42% raha."
         },
         {
           "q": "Sargodha Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -1693,6 +1814,11 @@
       "roman_urdu": "<p>Sargodha Medical College (SMC), Sargodha ka MBBS open merit 2025 ki final UHS list mein <strong>93.59%</strong> par close hua. Pehli list mein yeh 93.69% tha, yani aakhri list tak 0.10 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 174/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Sargodha Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1738,10 +1864,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "szmc",
-      "answer": "Sheikh Zayed Medical College (SZMC), Rahim Yar Khan closed at 93.54% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.64% in the 1st list, down from 94.32% in the final 2024 list. It had the 15th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Sheikh Zayed Medical College (SZMC), Rahim Yar Khan closed at 93.54% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.64% in the 1st list, down from 94.32% in the final 2024 list. It had the 15th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.36%, 0.28 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"szmc\"]",
       "faq": [
+        {
+          "q": "What is the SZMC Rahim Yar Khan merit in 2026-27?",
+          "a": "93.36% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.64%). Later lists usually close a little lower; in 2025 the final list closed at 93.54%."
+        },
         {
           "q": "What was the SZMC Rahim Yar Khan merit in 2025?",
           "a": "93.54% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.64%."
@@ -1773,7 +1903,7 @@
         {
           "q": "SZMC Rahim Yar Khan ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein SZMC Rahim Yar Khan ka open merit 93.54% par close hua; 2024 mein 94.32% tha."
+          "a": "2025 ki final UHS list mein SZMC Rahim Yar Khan ka open merit 93.54% par close hua; 2024 mein 94.32% tha. 2026-27 ki pehli list mein 93.36% raha."
         },
         {
           "q": "SZMC Rahim Yar Khan ke liye MDCAT mein kitne number chahiye?",
@@ -1784,6 +1914,11 @@
       "roman_urdu": "<p>Sheikh Zayed Medical College (SZMC), Rahim Yar Khan ka MBBS open merit 2025 ki final UHS list mein <strong>93.54%</strong> par close hua. Pehli list mein yeh 93.64% tha, yani aakhri list tak 0.10 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 174/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "SZMC Rahim Yar Khan ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1829,10 +1964,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "dgmc",
-      "answer": "D.G. Khan Medical College (DGMC), D.G Khan closed at 93.53% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.66% in the 1st list, down from 94.30% in the final 2024 list. It had the 16th highest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "D.G. Khan Medical College (DGMC), D.G Khan closed at 93.53% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.66% in the 1st list, down from 94.30% in the final 2024 list. It had the 16th highest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.37%, 0.29 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"dgmc\"]",
       "faq": [
+        {
+          "q": "What is the DG Khan Medical College merit in 2026-27?",
+          "a": "93.37% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.66%). Later lists usually close a little lower; in 2025 the final list closed at 93.53%."
+        },
         {
           "q": "What was the DG Khan Medical College merit in 2025?",
           "a": "93.53% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.66%."
@@ -1864,7 +2003,7 @@
         {
           "q": "DG Khan Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein DG Khan Medical College ka open merit 93.53% par close hua; 2024 mein 94.30% tha."
+          "a": "2025 ki final UHS list mein DG Khan Medical College ka open merit 93.53% par close hua; 2024 mein 94.30% tha. 2026-27 ki pehli list mein 93.37% raha."
         },
         {
           "q": "DG Khan Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -1875,6 +2014,11 @@
       "roman_urdu": "<p>D.G. Khan Medical College (DGMC), D.G Khan ka MBBS open merit 2025 ki final UHS list mein <strong>93.53%</strong> par close hua. Pehli list mein yeh 93.66% tha, yani aakhri list tak 0.13 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 174/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "DG Khan Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -1920,10 +2064,14 @@
       "published": "2026-11-01",
       "updated_from_data": true,
       "college": "narowal",
-      "answer": "Narowal Medical College, Narowal closed at 93.51% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.63% in the 1st list, down from 94.24% in the final 2024 list. It had the lowest closing merit of the 17 Punjab public medical colleges.",
+      "answer": "Narowal Medical College, Narowal closed at 93.51% on open merit in the 13th and final 2025 UHS selection list for public MBBS, after 93.63% in the 1st list, down from 94.24% in the final 2024 list. It had the lowest closing merit of the 17 Punjab public medical colleges. In the 2026-27 1st list it closed at 93.36%, 0.27 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content": "[am_college uni=\"uhs\" college=\"narowal\"]",
       "faq": [
+        {
+          "q": "What is the Narowal Medical College merit in 2026-27?",
+          "a": "93.36% on open merit in the 1st UHS selection list for public MBBS of 2026-27 (the 2025 1st list closed at 93.63%). Later lists usually close a little lower; in 2025 the final list closed at 93.51%."
+        },
         {
           "q": "What was the Narowal Medical College merit in 2025?",
           "a": "93.51% on open merit in the 13th and final UHS selection list for public MBBS (2025-26 session). The 1st list closed at 93.63%."
@@ -1955,7 +2103,7 @@
         {
           "q": "Narowal Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS list mein Narowal Medical College ka open merit 93.51% par close hua; 2024 mein 94.24% tha."
+          "a": "2025 ki final UHS list mein Narowal Medical College ka open merit 93.51% par close hua; 2024 mein 94.24% tha. 2026-27 ki pehli list mein 93.36% raha."
         },
         {
           "q": "Narowal Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -1966,6 +2114,11 @@
       "roman_urdu": "<p>Narowal Medical College, Narowal ka MBBS open merit 2025 ki final UHS list mein <strong>93.51%</strong> par close hua. Pehli list mein yeh 93.63% tha, yani aakhri list tak 0.12 points neeche aaya.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 173/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Narowal Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -2010,10 +2163,14 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "al-aleem",
-      "answer": "Al-Aleem Medical College, Lahore closed at 90.84% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 92.71% in the 1st list. It had the highest closing merit of the 33 private medical colleges in Punjab.",
+      "answer": "Al-Aleem Medical College, Lahore closed at 90.84% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 92.71% in the 1st list. It had the highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 91.61%, 1.10 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
       "content": "[am_pcollege uni=\"uhs\" college=\"al-aleem\"]",
       "faq": [
+        {
+          "q": "What is the Al-Aleem Medical College merit in 2026-27?",
+          "a": "91.61% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 92.71%). Later lists usually close lower; in 2025 the final list closed at 90.84%."
+        },
         {
           "q": "What was the Al-Aleem Medical College merit in 2025?",
           "a": "90.84% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 92.71%."
@@ -2033,7 +2190,7 @@
         {
           "q": "Al-Aleem Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS private list mein Al-Aleem Medical College ka MBBS open merit 90.84% par close hua. Pehli list mein yeh 92.71% tha."
+          "a": "2025 ki final UHS private list mein Al-Aleem Medical College ka MBBS open merit 90.84% par close hua. Pehli list mein yeh 92.71% tha. 2026-27 ki pehli list mein Al-Aleem Medical College ka merit 91.61% raha."
         },
         {
           "q": "Al-Aleem Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -2041,9 +2198,14 @@
           "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 164/180, aur dono 900/1100 hon to taqreeban 180/180 (2025 ke merit 90.84% ke hisaab se)."
         }
       ],
-      "roman_urdu": "<p>2025 ki final UHS private list mein Al-Aleem Medical College ka MBBS open merit <strong>90.84%</strong> par close hua. Pehli list mein yeh 92.71% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 164/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>2025 ki final UHS private list mein Al-Aleem Medical College ka MBBS open merit <strong>90.84%</strong> par close hua. Pehli list mein yeh 92.71% tha. 2026-27 ki pehli list mein Al-Aleem Medical College ka merit <strong>91.61%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 164/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Al-Aleem Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
@@ -2084,10 +2246,14 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "shalamar",
-      "answer": "Shalamar Medical & Dental College, Lahore closed at 86.34% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 90.64% in the 1st list. It had the 3rd highest closing merit of the 33 private medical colleges in Punjab.",
+      "answer": "Shalamar Medical & Dental College, Lahore closed at 86.34% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 90.64% in the 1st list. It had the 3rd highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 91.48%, 0.84 points higher than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
       "content": "[am_pcollege uni=\"uhs\" college=\"shalamar\"]",
       "faq": [
+        {
+          "q": "What is the Shalamar Medical College merit in 2026-27?",
+          "a": "91.48% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 90.64%). Later lists usually close lower; in 2025 the final list closed at 86.34%."
+        },
         {
           "q": "What was the Shalamar Medical College merit in 2025?",
           "a": "86.34% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 90.64%."
@@ -2107,7 +2273,7 @@
         {
           "q": "Shalamar Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS private list mein Shalamar Medical College ka MBBS open merit 86.34% par close hua. Pehli list mein yeh 90.64% tha."
+          "a": "2025 ki final UHS private list mein Shalamar Medical College ka MBBS open merit 86.34% par close hua. Pehli list mein yeh 90.64% tha. 2026-27 ki pehli list mein Shalamar Medical College ka merit 91.48% raha."
         },
         {
           "q": "Shalamar Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -2115,9 +2281,14 @@
           "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 148/180, aur dono 900/1100 hon to taqreeban 164/180 (2025 ke merit 86.34% ke hisaab se)."
         }
       ],
-      "roman_urdu": "<p>2025 ki final UHS private list mein Shalamar Medical College ka MBBS open merit <strong>86.34%</strong> par close hua. Pehli list mein yeh 90.64% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 148/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>2025 ki final UHS private list mein Shalamar Medical College ka MBBS open merit <strong>86.34%</strong> par close hua. Pehli list mein yeh 90.64% tha. 2026-27 ki pehli list mein Shalamar Medical College ka merit <strong>91.48%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 148/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Shalamar Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
@@ -2158,10 +2329,14 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "rahbar",
-      "answer": "Rahbar Medical & Dental College, Lahore closed at 79.54% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 85.95% in the 1st list. It had the 7th highest closing merit of the 33 private medical colleges in Punjab.",
+      "answer": "Rahbar Medical & Dental College, Lahore closed at 79.54% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 85.95% in the 1st list. It had the 7th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 83.75%, 2.20 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
       "content": "[am_pcollege uni=\"uhs\" college=\"rahbar\"]",
       "faq": [
+        {
+          "q": "What is the Rahbar Medical College merit in 2026-27?",
+          "a": "83.75% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 85.95%). Later lists usually close lower; in 2025 the final list closed at 79.54%."
+        },
         {
           "q": "What was the Rahbar Medical College merit in 2025?",
           "a": "79.54% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 85.95%."
@@ -2185,7 +2360,7 @@
         {
           "q": "Rahbar Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS private list mein Rahbar Medical College ka MBBS open merit 79.54% par close hua. Pehli list mein yeh 85.95% tha."
+          "a": "2025 ki final UHS private list mein Rahbar Medical College ka MBBS open merit 79.54% par close hua. Pehli list mein yeh 85.95% tha. 2026-27 ki pehli list mein Rahbar Medical College ka merit 83.75% raha."
         },
         {
           "q": "Rahbar Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -2193,9 +2368,14 @@
           "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 123/180, aur dono 900/1100 hon to taqreeban 140/180 (2025 ke merit 79.54% ke hisaab se)."
         }
       ],
-      "roman_urdu": "<p>2025 ki final UHS private list mein Rahbar Medical College ka MBBS open merit <strong>79.54%</strong> par close hua. Pehli list mein yeh 85.95% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 123/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>2025 ki final UHS private list mein Rahbar Medical College ka MBBS open merit <strong>79.54%</strong> par close hua. Pehli list mein yeh 85.95% tha. 2026-27 ki pehli list mein Rahbar Medical College ka merit <strong>83.75%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 123/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Rahbar Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
@@ -2241,10 +2421,14 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "continental",
-      "answer": "Continental Medical College, Lahore closed at 76.88% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 85.33% in the 1st list. It had the 11th highest closing merit of the 33 private medical colleges in Punjab.",
+      "answer": "Continental Medical College, Lahore closed at 76.88% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 85.33% in the 1st list. It had the 11th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 81.17%, 4.16 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
       "content": "[am_pcollege uni=\"uhs\" college=\"continental\"]",
       "faq": [
+        {
+          "q": "What is the Continental Medical College merit in 2026-27?",
+          "a": "81.17% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 85.33%). Later lists usually close lower; in 2025 the final list closed at 76.88%."
+        },
         {
           "q": "What was the Continental Medical College merit in 2025?",
           "a": "76.88% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 85.33%."
@@ -2264,7 +2448,7 @@
         {
           "q": "Continental Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS private list mein Continental Medical College ka MBBS open merit 76.88% par close hua. Pehli list mein yeh 85.33% tha."
+          "a": "2025 ki final UHS private list mein Continental Medical College ka MBBS open merit 76.88% par close hua. Pehli list mein yeh 85.33% tha. 2026-27 ki pehli list mein Continental Medical College ka merit 81.17% raha."
         },
         {
           "q": "Continental Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -2272,9 +2456,14 @@
           "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 114/180, aur dono 900/1100 hon to taqreeban 130/180 (2025 ke merit 76.88% ke hisaab se)."
         }
       ],
-      "roman_urdu": "<p>2025 ki final UHS private list mein Continental Medical College ka MBBS open merit <strong>76.88%</strong> par close hua. Pehli list mein yeh 85.33% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 114/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>2025 ki final UHS private list mein Continental Medical College ka MBBS open merit <strong>76.88%</strong> par close hua. Pehli list mein yeh 85.33% tha. 2026-27 ki pehli list mein Continental Medical College ka merit <strong>81.17%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 114/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Continental Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
@@ -2315,10 +2504,14 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "independent",
-      "answer": "Independent Medical College, Faisalabad closed at 68.31% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 79.82% in the 1st list. It had the 26th highest closing merit of the 33 private medical colleges in Punjab.",
+      "answer": "Independent Medical College, Faisalabad closed at 68.31% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 79.82% in the 1st list. It had the 26th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 77.62%, 2.20 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
       "content": "[am_pcollege uni=\"uhs\" college=\"independent\"]",
       "faq": [
+        {
+          "q": "What is the Independent Medical College merit in 2026-27?",
+          "a": "77.62% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 79.82%). Later lists usually close lower; in 2025 the final list closed at 68.31%."
+        },
         {
           "q": "What was the Independent Medical College merit in 2025?",
           "a": "68.31% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 79.82%."
@@ -2338,7 +2531,7 @@
         {
           "q": "Independent Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS private list mein Independent Medical College ka MBBS open merit 68.31% par close hua. Pehli list mein yeh 79.82% tha."
+          "a": "2025 ki final UHS private list mein Independent Medical College ka MBBS open merit 68.31% par close hua. Pehli list mein yeh 79.82% tha. 2026-27 ki pehli list mein Independent Medical College ka merit 77.62% raha."
         },
         {
           "q": "Independent Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -2346,9 +2539,14 @@
           "a": "MBBS ke liye MDCAT mein kam az kam 99/180 (55%) zaroori hain. 2025 ka merit 68.31% is se kam number par bhi pura ho jata tha."
         }
       ],
-      "roman_urdu": "<p>2025 ki final UHS private list mein Independent Medical College ka MBBS open merit <strong>68.31%</strong> par close hua. Pehli list mein yeh 79.82% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>2025 ki final UHS private list mein Independent Medical College ka MBBS open merit <strong>68.31%</strong> par close hua. Pehli list mein yeh 79.82% tha. 2026-27 ki pehli list mein Independent Medical College ka merit <strong>77.62%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Independent Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
@@ -2389,10 +2587,14 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "sahara",
-      "answer": "Sahara Medical College, Narowal closed at 63.15% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 77.80% in the 1st list. It had the 32nd highest closing merit of the 33 private medical colleges in Punjab.",
+      "answer": "Sahara Medical College, Narowal closed at 63.15% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 77.80% in the 1st list. It had the 32nd highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 75.14%, 2.66 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
       "content": "[am_pcollege uni=\"uhs\" college=\"sahara\"]",
       "faq": [
+        {
+          "q": "What is the Sahara Medical College merit in 2026-27?",
+          "a": "75.14% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 77.80%). Later lists usually close lower; in 2025 the final list closed at 63.15%."
+        },
         {
           "q": "What was the Sahara Medical College merit in 2025?",
           "a": "63.15% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 77.80%."
@@ -2412,7 +2614,7 @@
         {
           "q": "Sahara Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS private list mein Sahara Medical College ka MBBS open merit 63.15% par close hua. Pehli list mein yeh 77.80% tha."
+          "a": "2025 ki final UHS private list mein Sahara Medical College ka MBBS open merit 63.15% par close hua. Pehli list mein yeh 77.80% tha. 2026-27 ki pehli list mein Sahara Medical College ka merit 75.14% raha."
         },
         {
           "q": "Sahara Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -2420,9 +2622,14 @@
           "a": "MBBS ke liye MDCAT mein kam az kam 99/180 (55%) zaroori hain. 2025 ka merit 63.15% is se kam number par bhi pura ho jata tha."
         }
       ],
-      "roman_urdu": "<p>2025 ki final UHS private list mein Sahara Medical College ka MBBS open merit <strong>63.15%</strong> par close hua. Pehli list mein yeh 77.80% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>2025 ki final UHS private list mein Sahara Medical College ka MBBS open merit <strong>63.15%</strong> par close hua. Pehli list mein yeh 77.80% tha. 2026-27 ki pehli list mein Sahara Medical College ka merit <strong>75.14%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Sahara Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
@@ -2463,10 +2670,14 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "queens",
-      "answer": "Queens Medical College Kasur (for females only) closed at 61.00% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 75.95% in the 1st list. It had the lowest closing merit of the 33 private medical colleges in Punjab.",
+      "answer": "Queens Medical College Kasur (for females only) closed at 61.00% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 75.95% in the 1st list. It had the lowest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 75.81%, 0.14 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
       "content": "[am_pcollege uni=\"uhs\" college=\"queens\"]",
       "faq": [
+        {
+          "q": "What is the Queens Medical College Kasur merit in 2026-27?",
+          "a": "75.81% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 75.95%). Later lists usually close lower; in 2025 the final list closed at 61.00%."
+        },
         {
           "q": "What was the Queens Medical College Kasur merit in 2025?",
           "a": "61.00% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 75.95%."
@@ -2486,7 +2697,7 @@
         {
           "q": "Queens Medical College Kasur ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS private list mein Queens Medical College Kasur ka MBBS open merit 61.00% par close hua. Pehli list mein yeh 75.95% tha."
+          "a": "2025 ki final UHS private list mein Queens Medical College Kasur ka MBBS open merit 61.00% par close hua. Pehli list mein yeh 75.95% tha. 2026-27 ki pehli list mein Queens Medical College Kasur ka merit 75.81% raha."
         },
         {
           "q": "Queens Medical College Kasur ke liye MDCAT mein kitne number chahiye?",
@@ -2494,9 +2705,14 @@
           "a": "MBBS ke liye MDCAT mein kam az kam 99/180 (55%) zaroori hain. 2025 ka merit 61.00% is se kam number par bhi pura ho jata tha."
         }
       ],
-      "roman_urdu": "<p>2025 ki final UHS private list mein Queens Medical College Kasur ka MBBS open merit <strong>61.00%</strong> par close hua. Pehli list mein yeh 75.95% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>2025 ki final UHS private list mein Queens Medical College Kasur ka MBBS open merit <strong>61.00%</strong> par close hua. Pehli list mein yeh 75.95% tha. 2026-27 ki pehli list mein Queens Medical College Kasur ka merit <strong>75.81%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Queens Medical College Kasur ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
@@ -2537,10 +2753,14 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "akhtar-saeed",
-      "answer": "Akhtar Saeed Medical & Dental College, Lahore closed at 82.44% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 87.98% in the 1st list. It had the 6th highest closing merit of the 33 private medical colleges in Punjab.",
+      "answer": "Akhtar Saeed Medical & Dental College, Lahore closed at 82.44% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 87.98% in the 1st list. It had the 6th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 87.04%, 0.94 points lower than the 2025 1st list.",
       "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
       "content": "[am_pcollege uni=\"uhs\" college=\"akhtar-saeed\"]",
       "faq": [
+        {
+          "q": "What is the Akhtar Saeed Medical College merit in 2026-27?",
+          "a": "87.04% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 87.98%). Later lists usually close lower; in 2025 the final list closed at 82.44%."
+        },
         {
           "q": "What was the Akhtar Saeed Medical College merit in 2025?",
           "a": "82.44% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 87.98%."
@@ -2564,7 +2784,7 @@
         {
           "q": "Akhtar Saeed Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "2025 ki final UHS private list mein Akhtar Saeed Medical College ka MBBS open merit 82.44% par close hua. Pehli list mein yeh 87.98% tha."
+          "a": "2025 ki final UHS private list mein Akhtar Saeed Medical College ka MBBS open merit 82.44% par close hua. Pehli list mein yeh 87.98% tha. 2026-27 ki pehli list mein Akhtar Saeed Medical College ka merit 87.04% raha."
         },
         {
           "q": "Akhtar Saeed Medical College ke liye MDCAT mein kitne number chahiye?",
@@ -2572,9 +2792,14 @@
           "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 134/180, aur dono 900/1100 hon to taqreeban 150/180 (2025 ke merit 82.44% ke hisaab se)."
         }
       ],
-      "roman_urdu": "<p>2025 ki final UHS private list mein Akhtar Saeed Medical College ka MBBS open merit <strong>82.44%</strong> par close hua. Pehli list mein yeh 87.98% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 134/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>2025 ki final UHS private list mein Akhtar Saeed Medical College ka MBBS open merit <strong>82.44%</strong> par close hua. Pehli list mein yeh 87.98% tha. 2026-27 ki pehli list mein Akhtar Saeed Medical College ka merit <strong>87.04%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 134/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Akhtar Saeed Medical College ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
         {
           "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",

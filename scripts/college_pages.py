@@ -91,7 +91,14 @@ def build(uhs: dict) -> list[dict]:
         answer = (f"{campus} closed at {pct(x)} on open merit in the {ordinal(lists)} and final {new} UHS selection list "
                   f"for public MBBS, after {pct(y)} in the 1st list{yoy}. It had the {'highest' if i == 0 else 'lowest' if i == n - 1 else ordinal(i + 1) + ' highest'} closing merit "
                   f"of the {n} Punjab public medical colleges.")
-        faq = [
+        nf = max((r for r in rows if r["campus"] == campus and r["list"] == "1st" and r["year"] > new), key=lambda r: r["year"], default=None)
+        if nf:
+            ny = nf["year"]
+            nsess = f"{ny}-{str(ny + 1)[2:]}"
+            d1 = round(nf["closing"], 2) - round(y, 2)
+            answer += f" In the {nsess} 1st list it closed at {pct(nf['closing'])}, {abs(d1):.2f} points {'lower' if d1 < 0 else 'higher'} than the {new} 1st list."
+        faq = ([{"q": f"What is the {s} merit in {nsess}?",
+                 "a": f"{pct(nf['closing'])} on open merit in the 1st UHS selection list for public MBBS of {nsess} (the {new} 1st list closed at {pct(y)}). Later lists usually close a little lower; in {new} the final list closed at {pct(x)}."}] if nf else []) + [
             {"q": f"What was the {s} merit in {new}?",
              "a": f"{pct(x)} on open merit in the {ordinal(lists)} and final UHS selection list for public MBBS ({new}-{str(new + 1)[2:]} session). The 1st list closed at {pct(y)}."},
         ]
@@ -116,7 +123,7 @@ def build(uhs: dict) -> list[dict]:
                         "a": f"Rs {fee['mbbs'][0]:,} in the first year (Rs {fee['tuition']:,} tuition plus admission fee and charges) and about Rs {fee['mbbs'][1]:,} a year after that, for session {fee['session']}. The fee is the same at every Punjab public medical college."})
         faq += [
             {"q": f"{s} ka merit kitna jata hai?", "lang": "ur-Latn",
-             "a": f"{new} ki final UHS list mein {s} ka open merit {pct(x)} par close hua" + (f"; {old} mein {pct(z)} tha." if z is not None else ".")},
+             "a": f"{new} ki final UHS list mein {s} ka open merit {pct(x)} par close hua" + (f"; {old} mein {pct(z)} tha." if z is not None else ".") + (f" {nsess} ki pehli list mein {pct(nf['closing'])} raha." if nf else "")},
             {"q": f"{s} ke liye MDCAT mein kitne number chahiye?", "lang": "ur-Latn",
              "a": f"FSc aur Matric dono 1000/1100 hon to taqreeban {m1}/180, aur dono 1050/1100 hon to taqreeban {m2}/180 ({new} ke merit {pct(x)} ke hisaab se)."},
         ]
@@ -131,6 +138,8 @@ def build(uhs: dict) -> list[dict]:
             {"label": f"UHS {ordinal(lists)} and final selection list, public MBBS {new} (open merit)", "url": final[campus]["source_url"], "fetched": "2026-10-31"},
             {"label": f"UHS 1st to {ordinal(lists)} selection lists, public MBBS {new}", "url": f"https://uhs.edu.pk/1selecionlistpublicom{str(new)[2:]}.php", "fetched": TODAY},
         ]
+        if nf:
+            sources.insert(0, {"label": f"UHS 1st selection list, public MBBS {nsess} (open merit)", "url": nf["source_url"], "fetched": "2026-11-20"})
         if f24:
             sources.append({"label": f"UHS last selection list {old}, {s} (open merit)", "url": f24["source_url"], "fetched": "2026-10-31"})
         if uhs.get("seats", {}).get("mbbs", {}).get(campus):
@@ -201,6 +210,7 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
             return f"{m}/180" if m >= floor else f"{floor}/180 (MBBS ke liye kam az kam 55%)"
         sess = f"{year}-{str(year + 1)[2:]}"
         tok = "{year:nums}" if nums else "{year:uhs}"
+        nf = None
         if nums:
             prev = next((p for p in rows if p["campus"] == campus and p["year"] == year - 1 and p["list"] not in ("1st", "1st list")), None)
             z = prev["closing"] if prev else None
@@ -229,6 +239,16 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
             ru_figs = (f"{year} ki final UHS private list mein {s} ka MBBS open merit <strong>{pct(x)}</strong> par close hua. "
                        f"Pehli list mein yeh {pct(y)} tha.")
             ans_src = r["source_url"]
+            # Newer season's 1st list (shown live by am_college_new_first): answer, FAQ, Roman Urdu, source.
+            nf = max((p for p in rows if p["campus"] == campus and p["list"] == "1st" and p["year"] > year), key=lambda p: p["year"], default=None)
+            if nf:
+                ny = nf["year"]
+                nsess = f"{ny}-{str(ny + 1)[2:]}"
+                d1 = round(nf["closing"], 2) - round(y, 2)
+                answer += f" In the {nsess} 1st list it closed at {pct(nf['closing'])}, {abs(d1):.2f} points {'lower' if d1 < 0 else 'higher'} than the {year} 1st list."
+                faq.insert(0, {"q": f"What is the {s} merit in {nsess}?",
+                               "a": f"{pct(nf['closing'])} on open merit in the 1st UHS private MBBS selection list of {nsess} (the {year} 1st list closed at {pct(y)}). Later lists usually close lower; in {year} the final list closed at {pct(x)}."})
+                ru_figs += f" {nsess} ki pehli list mein {s} ka merit <strong>{pct(nf['closing'])}</strong> raha."
         faq.append({"q": f"How many MDCAT marks are needed for {s}?",
                     "a": (f"With 1000/1100 in both FSc and Matric, about {m1}/180 in MDCAT reaches {pct(x)}, the {year} closing merit. With 900/1100 in both, about {m0}/180."
                           if m1 >= floor else
@@ -272,6 +292,8 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
         else:
             sources = [{"label": f"UHS {ordinal(lists)} and final selection list, private MBBS {year} (open merit)", "url": r["source_url"], "fetched": "2026-11-12"},
                        {"label": f"UHS 1st to {ordinal(lists)} selection lists, private MBBS {year}", "url": f"https://uhs.edu.pk/1selecionlistprivateom{str(year)[2:]}.php", "fetched": "2026-11-12"}]
+            if nf:
+                sources.insert(0, {"label": f"UHS 1st selection list, private MBBS {nsess} (open merit)", "url": nf["source_url"], "fetched": "2026-11-20"})
             if r.get("position_source_url"):
                 sources.append({"label": f"UHS Final Order of Merit, private MBBS {year}", "url": r["position_source_url"], "fetched": "2026-11-05"})
             if bds:
