@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.46.0 (2026-12-01)
+
+GSC audit #3 P0 (report `apnamerit.com/gsc/gsc-audit-2026-12-01.md`):
+- /guides/mdcat-marks-needed/: title shows the UHS session (2026-27, was "(2025)"); new 2026-27 1st selection list table (`[am_mdcat_needed list="first"]`, `am_pcollege_first()`), answer, FAQ and sources updated.
+- /merit-data-report-2026/: title/H1 "Closing Merit Trends 2024 to 2026" (was "2025 Season"); intro and UHS/PU FAQ mention the UET Fall 2026 and UHS 2026-27 1st lists.
+- Home and /merit-list/ link every government medical college page (`[am_college_links]`): 11 of them were still "discovered, not indexed".
+
 ## 0.45.1 (2026-11-30)
 
 - Privacy policy: Advertising section (Google AdSense cookies, Ads Settings and aboutads.info opt-outs, EEA/UK consent and US state opt-out messages).

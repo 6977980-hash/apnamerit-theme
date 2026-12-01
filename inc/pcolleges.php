@@ -40,6 +40,26 @@ function am_pcollege_newest( array $uni, string $program ): array {
 	return $out;
 }
 
+/** Open-merit 1st selection list rows of the newest year that has one, by campus, highest first. */
+function am_pcollege_first( array $uni, string $program ): array {
+	$rows = array_filter(
+		(array) ( $uni['merit'] ?? array() ),
+		fn( $r ) => ( $r['program'] ?? '' ) === $program && 'Open merit' === ( $r['category'] ?? '' ) && in_array( $r['list'] ?? '', array( '1st', '1st list' ), true )
+	);
+	if ( ! $rows ) {
+		return array();
+	}
+	$top = max( array_map( fn( $r ) => (int) $r['year'], $rows ) );
+	$out = array();
+	foreach ( $rows as $r ) {
+		if ( (int) $r['year'] === $top ) {
+			$out[ (string) $r['campus'] ] = $r;
+		}
+	}
+	uasort( $out, fn( $a, $b ) => (float) $b['closing'] <=> (float) $a['closing'] );
+	return $out;
+}
+
 /** Table of one campus: UHS = every list of the newest trail year, NUMS = by year. */
 function am_pcollege_table( array $uni, string $campus, string $program, string $label ): string {
 	$trail = array_values( array_filter( (array) ( $uni['private_trail'] ?? array() ), fn( $t ) => ( $t['campus'] ?? '' ) === $campus && ( $t['program'] ?? '' ) === $program ) );
@@ -217,13 +237,14 @@ add_action(
  * with the MDCAT pass mark (55% MBBS, 50% BDS) as the floor.
  */
 function am_sc_mdcat_needed( $atts ): string {
-	$atts  = shortcode_atts( array( 'uni' => 'uhs' ), (array) $atts, 'am_mdcat_needed' );
+	$atts  = shortcode_atts( array( 'uni' => 'uhs', 'list' => '' ), (array) $atts, 'am_mdcat_needed' );
 	$uni   = am_uni( am_uni_attr( $atts ) );
+	$first = 'first' === $atts['list'];
 	$marks = array( 900, 1000, 1050 );
 	$rows  = '';
 	$year  = 0;
 	foreach ( array( 'MBBS (public)' => 55, 'BDS (public)' => 50, 'MBBS (private)' => 55, 'BDS (private)' => 50 ) as $prog => $min ) {
-		$all = am_pcollege_newest( $uni, $prog );
+		$all = $first ? am_pcollege_first( $uni, $prog ) : am_pcollege_newest( $uni, $prog );
 		if ( ! $all ) {
 			continue;
 		}
@@ -247,6 +268,9 @@ function am_sc_mdcat_needed( $atts ): string {
 	foreach ( $marks as $m ) {
 		$head .= '<th scope="col">' . esc_html( 'FSc and Matric ' . $m . '/1100' ) . '</th>';
 	}
-	return '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( 'MDCAT score out of 180 that reached the ' . $year . ' closing merit (UHS Punjab, open merit, last list of each sector)' ) . '</caption><thead><tr><th scope="col">Sector and college</th>' . $head . '</tr></thead><tbody>' . $rows . '</tbody></table></div>';
+	$cap = $first
+		? 'MDCAT score out of 180 that reached the ' . $year . ' 1st selection list closing merit (UHS Punjab, open merit)'
+		: 'MDCAT score out of 180 that reached the ' . $year . ' closing merit (UHS Punjab, open merit, last list of each sector)';
+	return '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( $cap ) . '</caption><thead><tr><th scope="col">Sector and college</th>' . $head . '</tr></thead><tbody>' . $rows . '</tbody></table></div>';
 }
 add_action( 'init', fn() => add_shortcode( 'am_mdcat_needed', 'am_sc_mdcat_needed' ) );
