@@ -156,6 +156,15 @@ function am_home_top(): string {
 	return $cards ? '<section><h2>Highest closing merits, latest official lists</h2><div class="am-grid am-grid--4">' . $cards . '</div><p class="am-muted">Highest open-merit closing aggregate in each university\'s newest official list. Tap a card for the full table. <a href="' . esc_url( home_url( '/merit-list/' ) ) . '">All merit lists</a>.</p></section>' : '';
 }
 
+/** GSC audit 2026-12-01: one line of links to every Punjab government medical college page (crawl path). */
+function am_home_colleges(): string {
+	if ( ! function_exists( 'am_college_links_html' ) ) {
+		return '';
+	}
+	$links = am_college_links_html( am_uni( 'uhs' ), '', false );
+	return $links ? '<section><h2>Government medical college merit</h2>' . $links . '<p class="am-muted">Every UHS selection list, the MDCAT score needed and the closing position, college by college. Private colleges: <a href="' . esc_url( home_url( '/mdcat-merit-list/private/' ) ) . '">private MBBS merit list</a>.</p></section>' : '';
+}
+
 /** One card per university with a calculator. */
 function am_home_unis(): string {
 	$unis = am_unis();
@@ -204,6 +213,7 @@ function am_home_html( array $page ): string {
 	return am_home_hero( $page )
 		. am_home_chances()
 		. am_home_top()
+		. am_home_colleges()
 		. am_home_unis()
 		. am_home_steps();
 }

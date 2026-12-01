@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.47.1 (2026-12-01)
+
+- Home: "Government medical college merit" section (`am_home_colleges()`) with links to every public college page; the 0.46.0 link in the home `content` field did not render (home uses `am_home_html()`).
+
 ## 0.47.0 (2026-12-01)
 
 GSC audit #3 P1:
