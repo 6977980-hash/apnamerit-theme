@@ -19,6 +19,17 @@
    "slug": "cmh-kharian",
    "short": "CMH Kharian",
    "path": "/nums-merit-list/cmh-kharian/"
+  },
+  "CMH Lahore Medical College and Institute of Dentistry, Lahore Cantt": {
+   "slug": "cmh-lahore",
+   "short": "CMH Lahore",
+   "path": "/nums-merit-list/cmh-lahore/",
+   "bds_campus": "CMH Lahore Medical College and Institute of Dentistry, Lahore Cantt"
+  },
+  "Karachi Institute of Medical Sciences, Malir Cantt": {
+   "slug": "kims",
+   "short": "KIMS Karachi",
+   "path": "/nums-merit-list/kims/"
   }
  },
  "defaults": {

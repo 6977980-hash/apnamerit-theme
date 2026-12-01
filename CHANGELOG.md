@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.47.0 (2026-12-01)
+
+GSC audit #3 P1:
+- UET ADP Fall 2026 merit list no. 1 (6 rows, list "ADP 1st list", `predict:false`) in uet.json and an `#adp` section + FAQ on /uet-merit-list/.
+- COMSATS: Islamabad Fall 2026 (3rd list) bullet in "at a glance". No newer official COMSATS closing list was reachable (Islamabad Merit.aspx is a per-candidate search; Wah/Attock 403).
+- New college pages from existing data: /mdcat-merit-list/queens/, /mdcat-merit-list/akhtar-saeed/ (with dental section), /nums-merit-list/cmh-lahore/ (with BDS), /nums-merit-list/kims/.
+- college_pages.py: shorter description ending for long college names (fixes "…1st list Official data." on Continental and Independent).
+
 ## 0.46.0 (2026-12-01)
 
 GSC audit #3 P0 (report `apnamerit.com/gsc/gsc-audit-2026-12-01.md`):

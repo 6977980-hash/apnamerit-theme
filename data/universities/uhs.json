@@ -102,6 +102,17 @@
    "slug": "sahara",
    "short": "Sahara Medical College",
    "path": "/mdcat-merit-list/sahara/"
+  },
+  "Queens Medical College Kasur (for females only)": {
+   "slug": "queens",
+   "short": "Queens Medical College Kasur",
+   "path": "/mdcat-merit-list/queens/"
+  },
+  "Akhtar Saeed Medical & Dental College, Lahore": {
+   "slug": "akhtar-saeed",
+   "short": "Akhtar Saeed Medical College",
+   "path": "/mdcat-merit-list/akhtar-saeed/",
+   "bds_campus": "Dental Section, Akhtar Saeed Medical & Dental College, Lahore"
   }
  },
  "colleges": {

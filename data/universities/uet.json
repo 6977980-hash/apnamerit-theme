@@ -7,8 +7,8 @@
  "website": "https://www.uet.edu.pk/",
  "calculator_path": "/uet-aggregate-calculator/",
  "meritlist_path": "/uet-merit-list/",
- "updated": "2026-11-02",
- "_note": "Fall 2026 (added 2 Nov 2026, when admission.uet.edu.pk came back with a new portal): three official PDFs from admission.uet.edu.pk/downloads (live URLs under /uploads/downloads/): Merit List No. 1 'Minimum Aggregate Report' (253 rows, PDF dated 24 Jul 2026, the opening line), No. 4 'Closing Merit Report' (276, 20 Aug, the closing merit) and 'Left Over Seats Closing Merit' (81, 8 Sep 2026). Every row checked by two extractions (pdftotext layout and pdfplumber words: category, session and value per row). The PDFs' Type column (ECAT / Non-ECAT) sets predict:false + note for Non-ECAT rows. '(NWL) ' dropped from Narowal program names. Codes AP1/AP2/AP1-M/AP2-M (other provinces) kept as printed. Not added, to keep the page light (the merit table HTML would pass 900 KB): Merit Lists No. 2 (7 Aug) and 3 (13 Aug), parsed and verified but between the 1st and 4th lists; waiting-queue Merit Lists 7 to 12 (17 Sep to 12 Oct 2026, a few vacant seats each; lists 5 and 6 are not on the portal) and 'Available Leftover Seats' (2 Sep, its closing = 4th list). Formula: Undergraduate Prospectus Fall 2026, p. 20 (unchanged 33/50/17). Fall 2025: four official 'minimum aggregate' PDFs read from Wayback on 31 Oct 2026 (UET hosts down with Cloudflare 522); source_url = original UET URL, archive_url = snapshot. On 2 Nov 2026 the new portal no longer serves the three admission.uet.edu.pk/Downloads/NoticesNews/ PDFs (404) and apply.uet.edu.pk/pdf/MinimumAggregate2-1.pdf now holds a different one-page 'Merit List After Change of Preferences' (Feb 2026), so the archived copies are the only official copies of the Fall 2025 lists. Fourth Merit List 269 rows, walk-in 61, change of preference manual 71, online 192 (pivot table; afternoon section = A2/A2-M). Every row checked by script against the PDF text/word positions on 31 Oct 2026 (owner draft had 13 afternoon rows under Morning A1/A1-M and missed 2 rows; fixed). Labels: list '1st list' / '4th list' = Merit List No. 1 / 4, 'Leftover seats' = left-over seats closing merit, 'Pref. change' = change of preference; category = UET code ('A1 open merit' = A1, 'A1-Med open merit' = A1-M); campus 'Lahore (main)', 'KSK' (New Campus, Kala Shah Kaku), 'Faisalabad', 'RCET Gujranwala', 'Narowal'. Category codes: Undergraduate Prospectus Fall 2026, pp. 22-25. Fall 2024 (Entry-2024): the old portal page 'Minimum UG Admission Aggregate (Entry-2024)' (admission.uet.edu.pk/Downloads/MeritLists/Default.aspx, 404 since the 2026 portal), Wayback 14 Sep 2024 (151 rows; 1 row with code 'T' left out) and 11 Feb 2025 (18 rows, A2/NM only); the page does not say which merit list it reflects, so list = 'Portal, <capture date>'. '(F.Sc. Based)' dropped from program names; 'Bio Medical Sciences' = Biomedical Sciences, 'Gaming and Animation' = Gaming and Animations. Non-ECAT programs are excluded from the predictor.",
+ "updated": "2026-12-01",
+ "_note": "Fall 2026 (added 2 Nov 2026, when admission.uet.edu.pk came back with a new portal): three official PDFs from admission.uet.edu.pk/downloads (live URLs under /uploads/downloads/): Merit List No. 1 'Minimum Aggregate Report' (253 rows, PDF dated 24 Jul 2026, the opening line), No. 4 'Closing Merit Report' (276, 20 Aug, the closing merit) and 'Left Over Seats Closing Merit' (81, 8 Sep 2026). Every row checked by two extractions (pdftotext layout and pdfplumber words: category, session and value per row). The PDFs' Type column (ECAT / Non-ECAT) sets predict:false + note for Non-ECAT rows. '(NWL) ' dropped from Narowal program names. Codes AP1/AP2/AP1-M/AP2-M (other provinces) kept as printed. Not added, to keep the page light (the merit table HTML would pass 900 KB): Merit Lists No. 2 (7 Aug) and 3 (13 Aug), parsed and verified but between the 1st and 4th lists; waiting-queue Merit Lists 7 to 12 (17 Sep to 12 Oct 2026, a few vacant seats each; lists 5 and 6 are not on the portal) and 'Available Leftover Seats' (2 Sep, its closing = 4th list). Formula: Undergraduate Prospectus Fall 2026, p. 20 (unchanged 33/50/17). Fall 2025: four official 'minimum aggregate' PDFs read from Wayback on 31 Oct 2026 (UET hosts down with Cloudflare 522); source_url = original UET URL, archive_url = snapshot. On 2 Nov 2026 the new portal no longer serves the three admission.uet.edu.pk/Downloads/NoticesNews/ PDFs (404) and apply.uet.edu.pk/pdf/MinimumAggregate2-1.pdf now holds a different one-page 'Merit List After Change of Preferences' (Feb 2026), so the archived copies are the only official copies of the Fall 2025 lists. Fourth Merit List 269 rows, walk-in 61, change of preference manual 71, online 192 (pivot table; afternoon section = A2/A2-M). Every row checked by script against the PDF text/word positions on 31 Oct 2026 (owner draft had 13 afternoon rows under Morning A1/A1-M and missed 2 rows; fixed). Labels: list '1st list' / '4th list' = Merit List No. 1 / 4, 'Leftover seats' = left-over seats closing merit, 'Pref. change' = change of preference; category = UET code ('A1 open merit' = A1, 'A1-Med open merit' = A1-M); campus 'Lahore (main)', 'KSK' (New Campus, Kala Shah Kaku), 'Faisalabad', 'RCET Gujranwala', 'Narowal'. Category codes: Undergraduate Prospectus Fall 2026, pp. 22-25. Fall 2024 (Entry-2024): the old portal page 'Minimum UG Admission Aggregate (Entry-2024)' (admission.uet.edu.pk/Downloads/MeritLists/Default.aspx, 404 since the 2026 portal), Wayback 14 Sep 2024 (151 rows; 1 row with code 'T' left out) and 11 Feb 2025 (18 rows, A2/NM only); the page does not say which merit list it reflects, so list = 'Portal, <capture date>'. '(F.Sc. Based)' dropped from program names; 'Bio Medical Sciences' = Biomedical Sciences, 'Gaming and Animation' = Gaming and Animations. Non-ECAT programs are excluded from the predictor. ADP Fall 2026 merit list no. 1 (6 rows, list 'ADP 1st list', predict false) added 2026-12-01 from the ADP closing merit report.",
  "defaults": {
   "list": "4th list",
   "category": "A1 open merit"
@@ -16252,6 +16252,84 @@
    "field": "computing",
    "source_url": "https://admission.uet.edu.pk/Downloads/MeritLists/Default.aspx",
    "archive_url": "https://web.archive.org/web/20250211063206/https://admission.uet.edu.pk/Downloads/MeritLists/Default.aspx"
+  },
+  {
+   "year": 2026,
+   "list": "ADP 1st list",
+   "category": "A1 open merit",
+   "program": "ADP in Computer Science",
+   "campus": "Lahore (main)",
+   "shift": "Afternoon",
+   "closing": 80.16071,
+   "field": "computing",
+   "source_url": "https://admission.uet.edu.pk/uploads/downloads/58b33aca-c65e-4d27-a416-490f2fb540f6.pdf",
+   "predict": false,
+   "note": "Associate Degree Program (2 years), Non-ECAT"
+  },
+  {
+   "year": 2026,
+   "list": "ADP 1st list",
+   "category": "NM",
+   "program": "ADP in Computer Science",
+   "campus": "Lahore (main)",
+   "shift": "Afternoon",
+   "closing": 69.56548,
+   "field": "computing",
+   "source_url": "https://admission.uet.edu.pk/uploads/downloads/58b33aca-c65e-4d27-a416-490f2fb540f6.pdf",
+   "predict": false,
+   "note": "Associate Degree Program (2 years), Non-ECAT"
+  },
+  {
+   "year": 2026,
+   "list": "ADP 1st list",
+   "category": "A1 open merit",
+   "program": "ADP in Data Science",
+   "campus": "Lahore (main)",
+   "shift": "Afternoon",
+   "closing": 76.09091,
+   "field": "computing",
+   "source_url": "https://admission.uet.edu.pk/uploads/downloads/58b33aca-c65e-4d27-a416-490f2fb540f6.pdf",
+   "predict": false,
+   "note": "Associate Degree Program (2 years), Non-ECAT"
+  },
+  {
+   "year": 2026,
+   "list": "ADP 1st list",
+   "category": "NM",
+   "program": "ADP in Data Science",
+   "campus": "Lahore (main)",
+   "shift": "Afternoon",
+   "closing": 69.42222,
+   "field": "computing",
+   "source_url": "https://admission.uet.edu.pk/uploads/downloads/58b33aca-c65e-4d27-a416-490f2fb540f6.pdf",
+   "predict": false,
+   "note": "Associate Degree Program (2 years), Non-ECAT"
+  },
+  {
+   "year": 2026,
+   "list": "ADP 1st list",
+   "category": "A1 open merit",
+   "program": "ADP in Artificial Intelligence",
+   "campus": "Lahore (P6 Model Town)",
+   "shift": "Morning",
+   "closing": 73.25298,
+   "field": "computing",
+   "source_url": "https://admission.uet.edu.pk/uploads/downloads/58b33aca-c65e-4d27-a416-490f2fb540f6.pdf",
+   "predict": false,
+   "note": "Associate Degree Program (2 years), Non-ECAT"
+  },
+  {
+   "year": 2026,
+   "list": "ADP 1st list",
+   "category": "A1 open merit",
+   "program": "ADP in Computer Science",
+   "campus": "Lahore (P6 Model Town)",
+   "shift": "Morning",
+   "closing": 69.45536,
+   "field": "computing",
+   "source_url": "https://admission.uet.edu.pk/uploads/downloads/58b33aca-c65e-4d27-a416-490f2fb540f6.pdf",
+   "predict": false,
+   "note": "Associate Degree Program (2 years), Non-ECAT"
   }
  ]
 }

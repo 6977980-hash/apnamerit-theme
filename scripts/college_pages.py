@@ -258,7 +258,10 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
         ]
         ru = (f"<p>{ru_figs}</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban {mr(m1)} chahiye. "
               f"Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>")
-        desc = fit(desc_head, [". Every list, rank and MDCAT needed." if not nums else ". Rank and MDCAT needed.", " Official data.", " Updated."])
+        first = ". Every list, rank and MDCAT needed." if not nums else ". Rank and MDCAT needed."
+        # Long college names: a shorter sentence end when the first one does not fit (155 characters).
+        alt = [". Every list and rank."] if len(desc_head) + len(first) > 155 else []
+        desc = fit(desc_head, [first] + alt + [" Official data.", " Updated."])
         if nums:
             sources = [{"label": f"NUMS newest {sess} MBBS selection list, {s}", "url": r["source_url"], "fetched": "2026-11-12"}]
             if z is not None:

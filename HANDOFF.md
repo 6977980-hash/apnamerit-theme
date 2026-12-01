@@ -2,6 +2,13 @@
 
 
 
+## GSC audit #3 (v0.46.0-v0.47.0, 2026-12-01)
+
+Report: project files `apnamerit.com/gsc/gsc-audit-2026-12-01.md` (22-30 Nov: 249 clicks, COMSATS #1 page, AI features 39% of clicks). Owner approved P0 + P1.
+- Done: marks-needed guide 2026-27 table (`[am_mdcat_needed list="first"]`) + session title; report title; `[am_college_links]` on home and /merit-list/; UET ADP 1st list (6 rows); COMSATS Islamabad Fall 2026 bullet; college pages queens, akhtar-saeed, cmh-lahore, kims.
+- Waiting (checked 2026-12-01, not published): UHS 2026-27 2nd list (then 1st-2nd-final guide 2026 figures), KU Admissions 2027 evening lists, COMSATS Spring 2027 / newer Islamabad lists, NUMS 2026-27 lists, UET ADP later lists.
+- Owner action: GSC "Request indexing" for the 20 never-crawled URLs (+ the 4 new college pages). Next CTR recheck ~10 Dec (P2: UET, MDCAT hub, UHS admission, passing marks titles).
+
 ## AdSense (v0.45.0, 2026-11-30)
 
 - `inc/adsense.php`, config `data/site.json` `adsense` (client ca-pub-7880203432599449, `no_ads_paths`, `slots`). Verification meta on every page; adsbygoogle.js lazy like GTM (first interaction / 4 s after load), skipped on 404 + no-ads pages; `/ads.txt` served by the theme (text/plain). Verified live 2026-11-30.
