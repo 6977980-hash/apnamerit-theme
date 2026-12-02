@@ -4651,7 +4651,9 @@
         "/guides/what-is-closing-merit/",
         "/compare/",
         "/merit-data-report-2026/",
-        "/guides/merit-vs-open-merit/"
+        "/guides/merit-vs-open-merit/",
+        "/merit-list/computer-science/",
+        "/merit-list/electrical-engineering/"
       ],
       "ru_heading": "UET Lahore ka merit kitna jata hai?"
     },
@@ -5109,7 +5111,9 @@
         "/guides/1st-2nd-final-merit-list/",
         "/guides/what-is-closing-merit/",
         "/uet-peshawar-aggregate-calculator/",
-        "/methodology/"
+        "/methodology/",
+        "/merit-list/software-engineering/",
+        "/merit-list/electrical-engineering/"
       ],
       "ru_heading": "UET Taxila ka merit kitna jata hai?"
     },
@@ -5214,7 +5218,9 @@
         "/air-aggregate-calculator/",
         "/bahria-aggregate-calculator/",
         "/itu-merit-list/",
-        "/compare/"
+        "/compare/",
+        "/merit-list/computer-science/",
+        "/merit-list/software-engineering/"
       ],
       "ru_heading": "COMSATS ka merit kitna jata hai?"
     },
@@ -5302,7 +5308,8 @@
         "/uet-taxila-merit-list/",
         "/mdcat-aggregate-calculator/",
         "/uet-taxila-aggregate-calculator/",
-        "/guides/not-selected-in-first-merit-list/"
+        "/guides/not-selected-in-first-merit-list/",
+        "/guides/check-name-in-merit-list/"
       ],
       "ru_heading": "2nd merit list mein merit kitna girta hai?",
       "parents": [
@@ -5662,7 +5669,9 @@
         "/itu-merit-list/",
         "/uaf-aggregate-calculator/",
         "/compare/",
-        "/merit-data-report-2026/"
+        "/merit-data-report-2026/",
+        "/merit-list/computer-science/",
+        "/merit-list/pharm-d/"
       ],
       "ru_heading": "Punjab University ka merit kitna jata hai?"
     },
@@ -5786,7 +5795,9 @@
         "/ned-aggregate-calculator/",
         "/methodology/",
         "/merit-data-report-2026/",
-        "/guides/merit-vs-open-merit/"
+        "/guides/merit-vs-open-merit/",
+        "/merit-list/computer-science/",
+        "/merit-list/pharm-d/"
       ],
       "ru_heading": "Karachi University ka merit kitna jata hai?"
     },
@@ -6241,7 +6252,9 @@
         "/comsats-merit-list/",
         "/pu-merit-list/",
         "/predictor/",
-        "/guides/what-is-closing-merit/"
+        "/guides/what-is-closing-merit/",
+        "/merit-list/computer-science/",
+        "/merit-list/artificial-intelligence/"
       ],
       "ru_heading": "ITU ka merit kitna jata hai?"
     },
@@ -6817,6 +6830,561 @@
       "ru_heading": "Pichhle saal ka merit kahan dekhein?"
     },
     {
+      "path": "/merit-list/computer-science/",
+      "keyword": "bs computer science merit list",
+      "title": "BS Computer Science Merit List {season_year}: 6 Universities",
+      "description": "BS Computer Science closing merit at 6 universities in one table: COMSATS, PU, UET Lahore, ITU, KU and UET Taxila. Highest 88.26%, lowest 68.82%",
+      "h1": "BS Computer Science Merit List {season_year}: 6 Universities Compared",
+      "crumb": "BS CS merit",
+      "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, highest first",
+      "parents": [
+        "/merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-12-03",
+      "updated_from_data": true,
+      "generated": true,
+      "program": "computer-science",
+      "answer": "Official BS Computer Science closing merits at 6 universities: highest COMSATS (Islamabad campus, Spring intake), 88.26% in the 2025 final list; lowest KU (Main campus, Karachi, Evening), 68.82% in the 2025 test-based list. By university: COMSATS 85.00% to 88.26% (2025-2026); PU 71.88% to 87.18% (2024-2025); UET Lahore 71.46% to 85.37% (2026); ITU 81.27% (2025); KU 68.82% to 80.00% (2025-2026); UET Taxila 77.98% to 78.18% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
+      "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]",
+      "faq": [
+        {
+          "q": "Which university has the highest merit for BS Computer Science?",
+          "a": "COMSATS (Islamabad campus, Spring intake): 88.26% in the 2025 final list. Among the universities with official closing merits on this page, it was the hardest BS Computer Science seat to get."
+        },
+        {
+          "q": "Which university has the lowest merit for BS Computer Science?",
+          "a": "KU (Main campus, Karachi, Evening): 68.82% in the 2025 test-based list. Its aggregate uses KU's own formula, so check your aggregate with the KU calculator before comparing."
+        },
+        {
+          "q": "What is the BS Computer Science merit at COMSATS?",
+          "a": "From 88.26% at Islamabad campus, Spring intake (2025) down to 85.00% at Lahore campus, Fall intake (2026), open merit, final list."
+        },
+        {
+          "q": "What is the BS Computer Science merit at PU?",
+          "a": "From 87.18% at BS Computer Science (PUCIT), Lahore (New Campus), Morning (2025) down to 71.88% at BS Computer Science, Jhelum Campus, Morning (2025), open merit, last merit list."
+        },
+        {
+          "q": "What is the BS Computer Science merit at UET Lahore?",
+          "a": "From 85.37% at Lahore (main), Morning (2026) down to 71.46% at RCET Gujranwala, Morning (2026), A1 open merit, 4th list."
+        },
+        {
+          "q": "What is the BS Computer Science merit at ITU?",
+          "a": "81.27% at Lahore in the 2025 last list (open merit)."
+        },
+        {
+          "q": "What is the BS Computer Science merit at KU?",
+          "a": "From 80.00% at Main campus, Karachi, Morning (2026) down to 68.82% at Main campus, Karachi, Evening (2025), test score ≥ 50, test-based list."
+        },
+        {
+          "q": "What is the BS Computer Science merit at UET Taxila?",
+          "a": "From 78.18% at BS Computer Science (pre-medical), Main campus, Taxila (2024) down to 77.98% at BS Computer Science, Main campus, Taxila (2024), open merit, final list."
+        },
+        {
+          "q": "Can I compare BS Computer Science merits of different universities directly?",
+          "a": "Not one to one. Each university has its own formula: UET uses ECAT 33%, FSc 50% and Matric 17%; COMSATS uses NTS NAT 50%, FSc 40% and Matric 10%; KU ranks by Intermediate marks after its entrance test. The same marks give a different aggregate at each, so work out your aggregate for each university and compare it with that university's row."
+        },
+        {
+          "q": "BS Computer Science ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "Official lists mein BS Computer Science ka closing merit 68.82% (KU) se 88.26% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+        },
+        {
+          "q": "Kam merit par BS Computer Science kahan milta hai?",
+          "lang": "ur-Latn",
+          "a": "Is table mein sab se kam closing merit KU (Main campus, Karachi, Evening) ka tha: 68.82% (2025). Lekin yeh KU ke apne formula par hai."
+        }
+      ],
+      "roman_urdu": "<p>Yahan BS Computer Science ka <strong>official closing merit</strong> 6 universities (COMSATS, PU, UET Lahore, ITU, KU aur UET Taxila) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 88.26% (COMSATS) aur sab se kam 68.82% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "ru_heading": "BS Computer Science ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "COMSATS, Islamabad campus: Spring 2025 Undergraduate Closing Merits (Admission Office)",
+          "url": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "PU, Undergraduate Programs Merit of Last Year 2025 (basic criteria and closing merit)",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "University of the Punjab (PU), Lahore: official closing merit, 2024",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "UET Lahore, Merit List No. 4, Undergraduate Fall 2026: closing merit report",
+          "url": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
+          "fetched": "2026-11-02"
+        },
+        {
+          "label": "COMSATS, Lahore campus: Merit List Fall 2026, closing aggregates of the 2nd (last) merit list",
+          "url": "https://lahore.comsats.edu.pk/news/merit.aspx",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "Information Technology University (ITU), Lahore: official closing merit, 2025",
+          "url": "https://itu.edu.pk/merit-lists-2025/faculty-of-science/bs-computer-science-2nd-merit-list-2025/",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "KU, Closing percentages, entrance test based programmes and Pharm-D, Admissions 2027 (19-10-2026)",
+          "url": "https://uokadmission.edu.pk/uploads/links/closing-percentages-test-based-and-pharm-d-admissions-2027-20261019144818.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "UET Taxila, UG Prospectus 2025: section 24.11 (weighted percentage) and p. 136 Merit Position Entry 2024",
+          "url": "https://admissions.uettaxila.edu.pk/Downloads/UET-Prospectus-2025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "University of Karachi (KU): official closing merit, 2025",
+          "url": "https://uokadmission.edu.pk/uploads/links/last-year-closing-and-this-year-fee-for-guidance-2027-20261002094627.pdf",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/comsats-merit-list/",
+        "/pu-merit-list/",
+        "/uet-merit-list/",
+        "/itu-merit-list/",
+        "/ku-merit-list/",
+        "/uet-taxila-merit-list/",
+        "/aggregate-calculator/",
+        "/predictor/",
+        "/compare/",
+        "/merit-list/software-engineering/",
+        "/merit-list/artificial-intelligence/",
+        "/merit-list/electrical-engineering/",
+        "/merit-list/pharm-d/",
+        "/merit-list/"
+      ]
+    },
+    {
+      "path": "/merit-list/software-engineering/",
+      "keyword": "bs software engineering merit list",
+      "title": "BS Software Engineering Merit List {season_year}: 5 Universities",
+      "description": "BS Software Engineering closing merit at 5 universities in one table: COMSATS, PU, UET Lahore, UET Taxila and KU. Highest 87.20%, lowest 62.18%",
+      "h1": "BS Software Engineering Merit List {season_year}: 5 Universities Compared",
+      "crumb": "Software Engineering merit",
+      "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, UET Taxila and KU, highest first",
+      "parents": [
+        "/merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-12-03",
+      "updated_from_data": true,
+      "generated": true,
+      "program": "software-engineering",
+      "answer": "Official BS Software Engineering closing merits at 5 universities: highest COMSATS (Islamabad campus, Spring intake), 87.20% in the 2025 final list; lowest KU (Main campus, Karachi, Evening), 62.18% in the 2025 test-based list. By university: COMSATS 82.00% to 87.20% (2025-2026); PU 80.35% to 85.60% (2024-2025); UET Lahore 80.20% (2026); UET Taxila 79.44% (2024); KU 62.18% to 78.82% (2025-2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
+      "content": "<p>BS Software Engineering closing merits from the official lists of COMSATS, PU, UET Lahore, UET Taxila and KU, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"software-engineering\"]",
+      "faq": [
+        {
+          "q": "Which university has the highest merit for BS Software Engineering?",
+          "a": "COMSATS (Islamabad campus, Spring intake): 87.20% in the 2025 final list. Among the universities with official closing merits on this page, it was the hardest BS Software Engineering seat to get."
+        },
+        {
+          "q": "Which university has the lowest merit for BS Software Engineering?",
+          "a": "KU (Main campus, Karachi, Evening): 62.18% in the 2025 test-based list. Its aggregate uses KU's own formula, so check your aggregate with the KU calculator before comparing."
+        },
+        {
+          "q": "What is the BS Software Engineering merit at COMSATS?",
+          "a": "From 87.20% at BS Software Engineering (non-engineering), Islamabad campus, Spring intake (2025) down to 82.00% at BS Software Engineering, Lahore campus, Fall intake (2026), open merit, final list."
+        },
+        {
+          "q": "What is the BS Software Engineering merit at PU?",
+          "a": "From 85.60% at Lahore (New Campus), Morning (2025) down to 80.35% at Lahore (New Campus), Evening / Replica / Self-support (2025), open merit, last merit list."
+        },
+        {
+          "q": "What is the BS Software Engineering merit at UET Lahore?",
+          "a": "80.20% at KSK, Morning in the 2026 4th list (A1 open merit)."
+        },
+        {
+          "q": "What is the BS Software Engineering merit at UET Taxila?",
+          "a": "79.44% at Main campus, Taxila in the 2024 final list (open merit)."
+        },
+        {
+          "q": "What is the BS Software Engineering merit at KU?",
+          "a": "From 78.82% at Main campus, Karachi, Morning (2026) down to 62.18% at Main campus, Karachi, Evening (2025), test score ≥ 50, test-based list."
+        },
+        {
+          "q": "Can I compare BS Software Engineering merits of different universities directly?",
+          "a": "Not one to one. Each university has its own formula: UET uses ECAT 33%, FSc 50% and Matric 17%; COMSATS uses NTS NAT 50%, FSc 40% and Matric 10%; KU ranks by Intermediate marks after its entrance test. The same marks give a different aggregate at each, so work out your aggregate for each university and compare it with that university's row."
+        },
+        {
+          "q": "Software Engineering ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "Official lists mein Software Engineering ka closing merit 62.18% (KU) se 87.20% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+        },
+        {
+          "q": "Kam merit par Software Engineering kahan milta hai?",
+          "lang": "ur-Latn",
+          "a": "Is table mein sab se kam closing merit KU (Main campus, Karachi, Evening) ka tha: 62.18% (2025). Lekin yeh KU ke apne formula par hai."
+        }
+      ],
+      "roman_urdu": "<p>Yahan Software Engineering ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, UET Lahore, UET Taxila aur KU) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 87.20% (COMSATS) aur sab se kam 62.18% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "ru_heading": "Software Engineering ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "COMSATS, Islamabad campus: Spring 2025 Undergraduate Closing Merits (Admission Office)",
+          "url": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "PU, Undergraduate Programs Merit of Last Year 2025 (basic criteria and closing merit)",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "University of the Punjab (PU), Lahore: official closing merit, 2024",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "COMSATS, Lahore campus: Merit List Fall 2026, closing aggregates of the 2nd (last) merit list",
+          "url": "https://lahore.comsats.edu.pk/news/merit.aspx",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "UET Lahore, Merit List No. 4, Undergraduate Fall 2026: closing merit report",
+          "url": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
+          "fetched": "2026-11-02"
+        },
+        {
+          "label": "UET Taxila, UG Prospectus 2025: section 24.11 (weighted percentage) and p. 136 Merit Position Entry 2024",
+          "url": "https://admissions.uettaxila.edu.pk/Downloads/UET-Prospectus-2025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "KU, Closing percentages, entrance test based programmes and Pharm-D, Admissions 2027 (19-10-2026)",
+          "url": "https://uokadmission.edu.pk/uploads/links/closing-percentages-test-based-and-pharm-d-admissions-2027-20261019144818.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "University of Karachi (KU): official closing merit, 2025",
+          "url": "https://uokadmission.edu.pk/uploads/links/last-year-closing-and-this-year-fee-for-guidance-2027-20261002094627.pdf",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/comsats-merit-list/",
+        "/pu-merit-list/",
+        "/uet-merit-list/",
+        "/uet-taxila-merit-list/",
+        "/ku-merit-list/",
+        "/aggregate-calculator/",
+        "/predictor/",
+        "/compare/",
+        "/merit-list/computer-science/",
+        "/merit-list/artificial-intelligence/",
+        "/merit-list/electrical-engineering/",
+        "/merit-list/pharm-d/",
+        "/merit-list/"
+      ]
+    },
+    {
+      "path": "/merit-list/artificial-intelligence/",
+      "keyword": "bs artificial intelligence merit list",
+      "title": "BS Artificial Intelligence Merit List {season_year}: 5 Universities",
+      "description": "BS Artificial Intelligence closing merit at 5 universities in one table: COMSATS, PU, ITU, UET Lahore and KU. Highest 87.69%, lowest 79.73%. Official data.",
+      "h1": "BS Artificial Intelligence Merit List {season_year}: 5 Universities Compared",
+      "crumb": "BS AI merit",
+      "subtitle": "Official closing merits of COMSATS, PU, ITU, UET Lahore and KU, highest first",
+      "parents": [
+        "/merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-12-03",
+      "updated_from_data": true,
+      "generated": true,
+      "program": "artificial-intelligence",
+      "answer": "Official BS Artificial Intelligence closing merits at 5 universities: highest COMSATS (Islamabad campus, Spring intake), 87.69% in the 2025 final list; lowest KU (Main campus, Karachi, Morning), 79.73% in the 2026 test-based list. By university: COMSATS 87.69% (2025); PU 85.51% (2025); ITU 80.81% (2025); UET Lahore 79.83% (2026); KU 79.73% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
+      "content": "<p>BS Artificial Intelligence closing merits from the official lists of COMSATS, PU, ITU, UET Lahore and KU, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"artificial-intelligence\"]",
+      "faq": [
+        {
+          "q": "Which university has the highest merit for BS Artificial Intelligence?",
+          "a": "COMSATS (Islamabad campus, Spring intake): 87.69% in the 2025 final list. Among the universities with official closing merits on this page, it was the hardest BS Artificial Intelligence seat to get."
+        },
+        {
+          "q": "Which university has the lowest merit for BS Artificial Intelligence?",
+          "a": "KU (Main campus, Karachi, Morning): 79.73% in the 2026 test-based list. Its aggregate uses KU's own formula, so check your aggregate with the KU calculator before comparing."
+        },
+        {
+          "q": "What is the BS Artificial Intelligence merit at COMSATS?",
+          "a": "87.69% at Islamabad campus, Spring intake in the 2025 final list (open merit)."
+        },
+        {
+          "q": "What is the BS Artificial Intelligence merit at PU?",
+          "a": "85.51% at Lahore (Old Campus), Morning in the 2025 last merit list (open merit)."
+        },
+        {
+          "q": "What is the BS Artificial Intelligence merit at ITU?",
+          "a": "80.81% at Lahore in the 2025 last list (open merit)."
+        },
+        {
+          "q": "What is the BS Artificial Intelligence merit at UET Lahore?",
+          "a": "79.83% at KSK, Morning in the 2026 4th list (A1 open merit)."
+        },
+        {
+          "q": "What is the BS Artificial Intelligence merit at KU?",
+          "a": "79.73% at Main campus, Karachi, Morning in the 2026 test-based list (test score ≥ 50)."
+        },
+        {
+          "q": "Can I compare BS Artificial Intelligence merits of different universities directly?",
+          "a": "Not one to one. Each university has its own formula: UET uses ECAT 33%, FSc 50% and Matric 17%; COMSATS uses NTS NAT 50%, FSc 40% and Matric 10%; KU ranks by Intermediate marks after its entrance test. The same marks give a different aggregate at each, so work out your aggregate for each university and compare it with that university's row."
+        },
+        {
+          "q": "BS AI ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "Official lists mein BS AI ka closing merit 79.73% (KU) se 87.69% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+        },
+        {
+          "q": "Kam merit par BS AI kahan milta hai?",
+          "lang": "ur-Latn",
+          "a": "Is table mein sab se kam closing merit KU (Main campus, Karachi, Morning) ka tha: 79.73% (2026). Lekin yeh KU ke apne formula par hai."
+        }
+      ],
+      "roman_urdu": "<p>Yahan BS AI ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, ITU, UET Lahore aur KU) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 87.69% (COMSATS) aur sab se kam 79.73% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "ru_heading": "BS AI ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "COMSATS, Islamabad campus: Spring 2025 Undergraduate Closing Merits (Admission Office)",
+          "url": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "PU, Undergraduate Programs Merit of Last Year 2025 (basic criteria and closing merit)",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "Information Technology University (ITU), Lahore: official closing merit, 2025",
+          "url": "https://itu.edu.pk/merit-lists-2025/faculty-of-science/bs-artificial-intelligence-3rd-merit-list-2025/",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "UET Lahore, Merit List No. 4, Undergraduate Fall 2026: closing merit report",
+          "url": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
+          "fetched": "2026-11-02"
+        },
+        {
+          "label": "KU, Closing percentages, entrance test based programmes and Pharm-D, Admissions 2027 (19-10-2026)",
+          "url": "https://uokadmission.edu.pk/uploads/links/closing-percentages-test-based-and-pharm-d-admissions-2027-20261019144818.pdf",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/comsats-merit-list/",
+        "/pu-merit-list/",
+        "/itu-merit-list/",
+        "/uet-merit-list/",
+        "/ku-merit-list/",
+        "/aggregate-calculator/",
+        "/predictor/",
+        "/compare/",
+        "/merit-list/computer-science/",
+        "/merit-list/software-engineering/",
+        "/merit-list/electrical-engineering/",
+        "/merit-list/pharm-d/",
+        "/merit-list/"
+      ]
+    },
+    {
+      "path": "/merit-list/electrical-engineering/",
+      "keyword": "electrical engineering merit list",
+      "title": "Electrical Engineering Merit List {season_year}: 4 Universities",
+      "description": "Electrical Engineering closing merit at 4 universities in one table: UET Lahore, PU, COMSATS and UET Taxila. Highest 83.33%, lowest 58.06%. Official data.",
+      "h1": "Electrical Engineering Merit List {season_year}: 4 Universities Compared",
+      "crumb": "Electrical Engineering merit",
+      "subtitle": "Official closing merits of UET Lahore, PU, COMSATS and UET Taxila, highest first",
+      "parents": [
+        "/merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-12-03",
+      "updated_from_data": true,
+      "generated": true,
+      "program": "electrical-engineering",
+      "answer": "Official Electrical Engineering closing merits at 4 universities: highest UET Lahore (Lahore (main), Morning), 83.33% in the 2026 4th list; lowest UET Taxila (Main campus, Taxila), 58.06% in the 2024 final list. By university: UET Lahore 62.87% to 83.33% (2026); PU 76.69% (2025); COMSATS 67.89% (2026); UET Taxila 58.06% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer_source": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
+      "content": "<p>Electrical Engineering closing merits from the official lists of UET Lahore, PU, COMSATS and UET Taxila, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"electrical-engineering\"]",
+      "faq": [
+        {
+          "q": "Which university has the highest merit for Electrical Engineering?",
+          "a": "UET Lahore (Lahore (main), Morning): 83.33% in the 2026 4th list. Among the universities with official closing merits on this page, it was the hardest Electrical Engineering seat to get."
+        },
+        {
+          "q": "Which university has the lowest merit for Electrical Engineering?",
+          "a": "UET Taxila (Main campus, Taxila): 58.06% in the 2024 final list. Its aggregate uses UET Taxila's own formula, so check your aggregate with the UET Taxila calculator before comparing."
+        },
+        {
+          "q": "What is the Electrical Engineering merit at UET Lahore?",
+          "a": "From 83.33% at Lahore (main), Morning (2026) down to 62.87% at Narowal, Morning (2026), A1 open merit, 4th list."
+        },
+        {
+          "q": "What is the Electrical Engineering merit at PU?",
+          "a": "76.69% at Lahore, Morning in the 2025 last merit list (open merit)."
+        },
+        {
+          "q": "What is the Electrical Engineering merit at COMSATS?",
+          "a": "67.89% at Lahore campus, Fall intake in the 2026 final list (open merit)."
+        },
+        {
+          "q": "What is the Electrical Engineering merit at UET Taxila?",
+          "a": "58.06% at Main campus, Taxila in the 2024 final list (open merit)."
+        },
+        {
+          "q": "Can I compare Electrical Engineering merits of different universities directly?",
+          "a": "Not one to one. Each university has its own formula: UET uses ECAT 33%, FSc 50% and Matric 17%; COMSATS uses NTS NAT 50%, FSc 40% and Matric 10%; KU ranks by Intermediate marks after its entrance test. The same marks give a different aggregate at each, so work out your aggregate for each university and compare it with that university's row."
+        },
+        {
+          "q": "Electrical Engineering ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "Official lists mein Electrical Engineering ka closing merit 58.06% (UET Taxila) se 83.33% (UET Lahore) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+        },
+        {
+          "q": "Kam merit par Electrical Engineering kahan milta hai?",
+          "lang": "ur-Latn",
+          "a": "Is table mein sab se kam closing merit UET Taxila (Main campus, Taxila) ka tha: 58.06% (2024). Lekin yeh UET Taxila ke apne formula par hai."
+        }
+      ],
+      "roman_urdu": "<p>Yahan Electrical Engineering ka <strong>official closing merit</strong> 4 universities (UET Lahore, PU, COMSATS aur UET Taxila) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 83.33% (UET Lahore) aur sab se kam 58.06% (UET Taxila) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "ru_heading": "Electrical Engineering ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UET Lahore, Merit List No. 4, Undergraduate Fall 2026: closing merit report",
+          "url": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
+          "fetched": "2026-11-02"
+        },
+        {
+          "label": "PU, Undergraduate Programs Merit of Last Year 2025 (basic criteria and closing merit)",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "COMSATS, Lahore campus: Merit List Fall 2026, closing aggregates of the 2nd (last) merit list",
+          "url": "https://lahore.comsats.edu.pk/news/merit.aspx",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "UET Taxila, UG Prospectus 2025: section 24.11 (weighted percentage) and p. 136 Merit Position Entry 2024",
+          "url": "https://admissions.uettaxila.edu.pk/Downloads/UET-Prospectus-2025.pdf",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/uet-merit-list/",
+        "/pu-merit-list/",
+        "/comsats-merit-list/",
+        "/uet-taxila-merit-list/",
+        "/aggregate-calculator/",
+        "/predictor/",
+        "/compare/",
+        "/merit-list/computer-science/",
+        "/merit-list/software-engineering/",
+        "/merit-list/artificial-intelligence/",
+        "/merit-list/pharm-d/",
+        "/merit-list/"
+      ]
+    },
+    {
+      "path": "/merit-list/pharm-d/",
+      "keyword": "pharm-d merit list",
+      "title": "Pharm-D Merit List {season_year}: PU, KU, COMSATS",
+      "description": "Pharm-D closing merit at 3 universities in one table: PU, KU and COMSATS. Highest 91.34%, lowest 67.60%. Official lists, year and campus for each.",
+      "h1": "Pharm-D Merit List {season_year}: 3 Universities Compared",
+      "crumb": "Pharm-D merit",
+      "subtitle": "Official closing merits of PU, KU and COMSATS, highest first",
+      "parents": [
+        "/merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-12-03",
+      "updated_from_data": true,
+      "generated": true,
+      "program": "pharm-d",
+      "answer": "Official Pharm-D closing merits at 3 universities: highest PU (Lahore, Morning), 91.34% in the 2025 last merit list; lowest COMSATS (Lahore campus, Fall intake), 67.60% in the 2026 final list. By university: PU 81.00% to 91.34% (2025); KU 80.00% to 84.27% (2026); COMSATS 67.60% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer_source": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+      "content": "<p>Pharm-D closing merits from the official lists of PU, KU and COMSATS, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"pharm-d\"]",
+      "faq": [
+        {
+          "q": "Which university has the highest merit for Pharm-D?",
+          "a": "PU (Lahore, Morning): 91.34% in the 2025 last merit list. Among the universities with official closing merits on this page, it was the hardest Pharm-D seat to get."
+        },
+        {
+          "q": "Which university has the lowest merit for Pharm-D?",
+          "a": "COMSATS (Lahore campus, Fall intake): 67.60% in the 2026 final list. Its aggregate uses COMSATS's own formula, so check your aggregate with the COMSATS calculator before comparing."
+        },
+        {
+          "q": "What is the Pharm-D merit at PU?",
+          "a": "From 91.34% at Lahore, Morning (2025) down to 81.00% at Lahore, Evening / Replica / Self-support (2025), open merit, last merit list."
+        },
+        {
+          "q": "What is the Pharm-D merit at KU?",
+          "a": "From 84.27% at Main campus, Karachi, Morning (2026) down to 80.00% at Main campus, Karachi, Evening (2026), test score ≥ 50, test-based list."
+        },
+        {
+          "q": "What is the Pharm-D merit at COMSATS?",
+          "a": "67.60% at Lahore campus, Fall intake in the 2026 final list (open merit)."
+        },
+        {
+          "q": "Can I compare Pharm-D merits of different universities directly?",
+          "a": "Not one to one. Each university has its own formula: UET uses ECAT 33%, FSc 50% and Matric 17%; COMSATS uses NTS NAT 50%, FSc 40% and Matric 10%; KU ranks by Intermediate marks after its entrance test. The same marks give a different aggregate at each, so work out your aggregate for each university and compare it with that university's row."
+        },
+        {
+          "q": "Pharm-D ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "Official lists mein Pharm-D ka closing merit 67.60% (COMSATS) se 91.34% (PU) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+        },
+        {
+          "q": "Kam merit par Pharm-D kahan milta hai?",
+          "lang": "ur-Latn",
+          "a": "Is table mein sab se kam closing merit COMSATS (Lahore campus, Fall intake) ka tha: 67.60% (2026). Lekin yeh COMSATS ke apne formula par hai."
+        }
+      ],
+      "roman_urdu": "<p>Yahan Pharm-D ka <strong>official closing merit</strong> 3 universities (PU, KU aur COMSATS) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 91.34% (PU) aur sab se kam 67.60% (COMSATS) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "ru_heading": "Pharm-D ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "PU, Undergraduate Programs Merit of Last Year 2025 (basic criteria and closing merit)",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "KU, Closing percentages, entrance test based programmes and Pharm-D, Admissions 2027 (19-10-2026)",
+          "url": "https://uokadmission.edu.pk/uploads/links/closing-percentages-test-based-and-pharm-d-admissions-2027-20261019144818.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "COMSATS, Lahore campus: Merit List Fall 2026, closing aggregates of the 2nd (last) merit list",
+          "url": "https://lahore.comsats.edu.pk/news/merit.aspx",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/pu-merit-list/",
+        "/ku-merit-list/",
+        "/comsats-merit-list/",
+        "/aggregate-calculator/",
+        "/predictor/",
+        "/compare/",
+        "/merit-list/computer-science/",
+        "/merit-list/software-engineering/",
+        "/merit-list/artificial-intelligence/",
+        "/merit-list/electrical-engineering/",
+        "/merit-list/"
+      ]
+    },
+    {
       "path": "/merit-data-report-2026/",
       "keyword": "merit data report 2026",
       "title": "Merit Data Report 2026: Closing Merit Trends 2024 to 2026",
@@ -7266,10 +7834,128 @@
         "/uhs-mbbs-admission/",
         "/guides/1st-2nd-final-merit-list/",
         "/guides/uhs-college-preference-order/",
-        "/nums-merit-list/"
+        "/nums-merit-list/",
+        "/guides/check-name-in-merit-list/"
       ],
       "published": "2026-11-01",
       "updated": "2026-11-01"
+    },
+    {
+      "path": "/guides/check-name-in-merit-list/",
+      "keyword": "how to check name in merit list",
+      "title": "How to Check Your Name in a Merit List (UHS, UET, PU, KU)",
+      "description": "Where to check your name in the merit list of UHS, KMU, UET, PU, KU, COMSATS, ITU, NUST and FAST: official links, what to search with, and what to do next.",
+      "h1": "How to Check Your Name in a Merit List",
+      "crumb": "Check your name",
+      "subtitle": "Official list pages of 12 universities, and how to search them by name, tracking ID or CNIC",
+      "type": "content",
+      "template": "default",
+      "parents": [
+        "/guides/"
+      ],
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "answer": "Open the merit list on the university's own website and search it with your tracking ID, CNIC or name. UHS public and private MBBS lists are on publicmbbs.uhs.edu.pk and privatembbs.uhs.edu.pk (search box, no login); UET, UET Taxila, NUST and FAST show your status after you log in to your applicant account; PU, KU, COMSATS and ITU publish list pages or PDFs to search with Find.",
+      "answer_source": "https://publicmbbs.uhs.edu.pk/merit-lists",
+      "content_file": "guide-check-name-in-merit-list.html",
+      "faq": [
+        {
+          "q": "How can I check my name in the UHS merit list?",
+          "a": "Open publicmbbs.uhs.edu.pk/merit-lists (public MBBS) or privatembbs.uhs.edu.pk/merit-lists (private MBBS), choose the list and tap View Online. You can search by name, father's name, tracking ID or CNIC without logging in."
+        },
+        {
+          "q": "Can I check a merit list with my CNIC?",
+          "a": "On the UHS MBBS list portals, yes: the search box accepts a CNIC. Other universities list a tracking ID, roll number or name; NUST, FAST, UET and UET Taxila show your status only after you log in."
+        },
+        {
+          "q": "How do I check my name in the UET merit list?",
+          "a": "Log in to your account on admission.uet.edu.pk: selected candidates download their offer letter there. The closing merit of each list is in the PDFs under Downloads on the same site."
+        },
+        {
+          "q": "Where is the Punjab University merit list?",
+          "a": "On admissions.pu.edu.pk under Merit List: choose the level (for example BS 1st semester) and your program to open its list."
+        },
+        {
+          "q": "Where is the Karachi University admission list?",
+          "a": "On uokadmission.edu.pk/links, as Admission List PDFs for each intake (open merit, test based and Pharm-D). Open the one for your intake and search it with Find."
+        },
+        {
+          "q": "My name is not in the first merit list. What should I do?",
+          "a": "Compare your aggregate with that list's closing merit. If you were just below it, wait for the next list, because merit drops as selected students leave seats. Also check in the portal that your fee, documents and preferences were complete."
+        },
+        {
+          "q": "Merit list mein apna naam kaise check karein?",
+          "lang": "ur-Latn",
+          "a": "University ki apni website par list kholein aur tracking ID, CNIC ya naam se search karein. UHS MBBS ki list publicmbbs.uhs.edu.pk aur privatembbs.uhs.edu.pk par hai, wahan login ke baghair search ho jata hai."
+        },
+        {
+          "q": "CNIC se merit list kaise dekhein?",
+          "lang": "ur-Latn",
+          "a": "UHS MBBS ke list portal par search box mein CNIC likhein. Doosri universities mein tracking ID, roll number ya naam se dhoondhein, ya apne applicant account mein login karein."
+        }
+      ],
+      "roman_urdu": "<p>Apna Merit kisi ka naam ya CNIC nahi dikhata. Apna naam dekhne ke liye <strong>university ki apni website</strong> par list kholein aur tracking ID, CNIC ya naam se search karein. UHS ki MBBS lists <a href=\"https://publicmbbs.uhs.edu.pk/merit-lists\" rel=\"noopener\" target=\"_blank\">publicmbbs.uhs.edu.pk</a> aur <a href=\"https://privatembbs.uhs.edu.pk/merit-lists\" rel=\"noopener\" target=\"_blank\">privatembbs.uhs.edu.pk</a> par hain.</p><p>Naam list mein nahi? Apna aggregate list ke closing merit se milayein. Agar thora sa neeche hain to agli list ka intezar karein, kyunke har list mein merit neeche aata hai.</p>",
+      "ru_heading": "Merit list mein apna naam kaise check karein?",
+      "sources": [
+        {
+          "label": "UHS: Merit and Selection Lists portal, public MBBS 2026-27",
+          "url": "https://publicmbbs.uhs.edu.pk/merit-lists",
+          "fetched": "2026-12-02"
+        },
+        {
+          "label": "UHS: Merit and Selection Lists portal, private MBBS 2026-27",
+          "url": "https://privatembbs.uhs.edu.pk/merit-lists",
+          "fetched": "2026-12-02"
+        },
+        {
+          "label": "KMU: Merit Lists",
+          "url": "https://cas.kmu.edu.pk/list.php",
+          "fetched": "2026-12-02"
+        },
+        {
+          "label": "UET Lahore admissions: Downloads (merit lists, offer letters)",
+          "url": "https://admission.uet.edu.pk/downloads",
+          "fetched": "2026-12-02"
+        },
+        {
+          "label": "UET Taxila admissions: notice on admission status in the portal",
+          "url": "https://admissions.uettaxila.edu.pk/",
+          "fetched": "2026-12-02"
+        },
+        {
+          "label": "University of the Punjab online admissions: Merit List",
+          "url": "https://admissions.pu.edu.pk/admissions/applicant/meritlist",
+          "fetched": "2026-12-02"
+        },
+        {
+          "label": "University of Karachi admissions: links (admission lists)",
+          "url": "https://uokadmission.edu.pk/links",
+          "fetched": "2026-12-02"
+        },
+        {
+          "label": "COMSATS Lahore campus: Merit List Fall 2026",
+          "url": "https://lahore.comsats.edu.pk/news/merit.aspx",
+          "fetched": "2026-12-02"
+        },
+        {
+          "label": "NUST undergraduate admissions (NET result after login)",
+          "url": "https://ugadmissions.nust.edu.pk/",
+          "fetched": "2026-12-02"
+        },
+        {
+          "label": "FAST-NUCES online applicant result login",
+          "url": "https://admissions.nu.edu.pk/Result/Login",
+          "fetched": "2026-12-02"
+        }
+      ],
+      "related": [
+        "/guides/not-selected-in-first-merit-list/",
+        "/guides/1st-2nd-final-merit-list/",
+        "/merit-list/",
+        "/mdcat-merit-list/",
+        "/predictor/",
+        "/guides/admission-documents-checklist/"
+      ]
     },
     {
       "path": "/guides/uhs-college-preference-order/",

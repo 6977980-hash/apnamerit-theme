@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.48.0 (2026-12-03)
+
+Click-growth ideas #1 and #2 (owner picked them 2026-12-03):
+- Program pages `/merit-list/computer-science/`, `/software-engineering/`, `/artificial-intelligence/`, `/electrical-engineering/`, `/pharm-d/`: one cross-university closing-merit table each (`[am_program_merit]`, `inc/programs.php`, config `data/programs.json`), rows = each university's predictor rows (default list + category, newest official year). Page text written by `scripts/program_pages.py` (check.py `program` runs `--check`).
+- Guide `/guides/check-name-in-merit-list/`: where 12 universities publish their lists and how to search them (UHS MBBS lists on the new publicmbbs/privatembbs.uhs.edu.pk portals: search by name, tracking ID or CNIC). No personal data on our site.
+- Links: /merit-list/ "Merit by program" section; related links from university merit pages and two list guides; two updates.json entries; OG images.
+
 ## 0.47.2 (2026-12-01)
 
 - College pages (public and UHS private): answer, first FAQ ("merit in 2026-27"), Roman Urdu text and sources now carry the 2026-27 1st selection list figure and its change from the 2025 1st list (`scripts/college_pages.py`; the page body already showed it via `am_college_new_first()`).

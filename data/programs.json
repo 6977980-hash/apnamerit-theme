@@ -1,0 +1,11 @@
+{
+  "_note": "Program pages (/merit-list/<slug>/): one cross-university table per popular program, from each university's default list and category (the same rows as the predictor: am_predict_rows). `match` is a case-insensitive regex on the program name. A page is built only when at least `min_unis` universities have rows. Page text in data/pages.json is written by scripts/program_pages.py (check.py fails when it drifts).",
+  "min_unis": 3,
+  "programs": [
+    {"slug": "computer-science", "name": "BS Computer Science", "short": "BS CS", "ru": "BS Computer Science", "match": "^(BS |BSc )?Computer Science\\b"},
+    {"slug": "software-engineering", "name": "BS Software Engineering", "short": "Software Engineering", "ru": "Software Engineering", "match": "^(BS |BSc )?Software Engineering\\b"},
+    {"slug": "artificial-intelligence", "name": "BS Artificial Intelligence", "short": "BS AI", "ru": "BS AI", "match": "^(BS |BSc )?Artificial Intelligence\\b"},
+    {"slug": "electrical-engineering", "name": "Electrical Engineering", "short": "Electrical Engineering", "ru": "Electrical Engineering", "match": "^(BS |BSc )?Electrical Engineering\\b"},
+    {"slug": "pharm-d", "name": "Pharm-D", "short": "Pharm-D", "ru": "Pharm-D", "match": "Pharm[- .]?D\\b|Doctor of Pharmacy"}
+  ]
+}
