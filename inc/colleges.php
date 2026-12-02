@@ -524,7 +524,22 @@ function am_college_new_first( array $uni, string $campus, string $program, int 
 	return '<p class="am-new"><strong>New: ' . esc_html( $y . '-' . substr( (string) ( $y + 1 ), 2 ) ) . ' 1st selection list.</strong> In the first UHS ' . esc_html( $sector ) . 'selection list of ' . esc_html( (string) $y ) . ', the last open-merit seat at ' . esc_html( $short ) . ' went at <strong>' . esc_html( am_pct( $new['closing'] ) ) . '</strong>'
 		. ( is_numeric( $new['position'] ?? null ) ? ' (merit number ' . esc_html( number_format( (int) $new['position'] ) ) . ' in the ' . esc_html( (string) $y ) . ' Final Order of Merit, ' . am_source_link( (string) ( $new['position_source_url'] ?? '' ) ) . ')' : '' )
 		. ( $old ? '; in the ' . esc_html( (string) $final_year ) . ' 1st list it was ' . esc_html( am_pct( $old['closing'] ) ) : '' )
-		. '. Later lists usually close lower. Source: ' . am_source_link( (string) $new['source_url'] ) . '.</p>';
+		. '. Later lists usually close lower. Source: ' . am_source_link( (string) $new['source_url'] ) . '.'
+		. am_college_new_latest( $uni, $campus, $program, $y, $short ) . '</p>';
+}
+
+/** " In the Nth list it closed at X% (source)." for the newest trail list (N > 1) of a new season, else ''. */
+function am_college_new_latest( array $uni, string $campus, string $program, int $year, string $short ): string {
+	$latest = null;
+	foreach ( array_merge( (array) ( $uni['list_trail'] ?? array() ), (array) ( $uni['private_trail'] ?? array() ) ) as $t ) {
+		if ( (int) ( $t['year'] ?? 0 ) === $year && ( $t['campus'] ?? '' ) === $campus && ( $t['program'] ?? '' ) === $program && (int) ( $t['list_no'] ?? 0 ) > 1 && ( null === $latest || (int) $t['list_no'] > (int) $latest['list_no'] ) ) {
+			$latest = $t;
+		}
+	}
+	if ( ! $latest || ! is_numeric( $latest['closing'] ?? null ) ) {
+		return '';
+	}
+	return ' <strong>' . esc_html( am_ordinal( (int) $latest['list_no'] ) ) . ' list (newest):</strong> ' . esc_html( $short ) . ' closed at <strong>' . esc_html( am_pct( $latest['closing'] ) ) . '</strong> (' . am_source_link( (string) $latest['source_url'] ) . ').';
 }
 
 /**

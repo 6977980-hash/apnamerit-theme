@@ -504,3 +504,6 @@ Owner's consulting chat delivered `apnamerit-data/{uet-lahore,comsats,nums}.json
 - UHS 2026 campus names differ from 2025 for KMSMC, NSMC, UCMD, UMDC and Queens; map them to the 2025 names (see the rename map in this release's commit) before adding rows. New public colleges: Mianwali, Mandi Bahauddin (no college pages yet). New private: RYK.
 - Default view stays 2025 Final until the 2026 last list exists (`defaults.list` Final). `am_trail_year()` keeps the 2025 trail on list tools until 2026 has as many lists. For each later list: run uhs_closing.py, add trail rows, positions, update the live box.
 
+
+### UHS list portals (2026-12-02, v0.48.0)
+- From the 2nd list on, UHS publishes 2026-27 lists only on new Livewire portals: `https://publicmbbs.uhs.edu.pk/merit-lists` and `https://privatembbs.uhs.edu.pk/merit-lists` (each list at `/merit-lists/<id>`, 50 rows per page, `?page=N` works without login). The old `uhs.edu.pk/*.php` pages stop at the 1st list. Read every page, then take the lowest `Aggregate` with `Quota` = Open per `Upgraded To` college; the same candidate can appear twice (Open + Overseas seat). Map 2026 campus names (KMSMC, NSMC, UCMD, UMDC, Queens) to the 2025 names.
