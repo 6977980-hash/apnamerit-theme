@@ -7,7 +7,7 @@
  "website": "https://uhs.edu.pk/",
  "calculator_path": "/mdcat-aggregate-calculator/",
  "meritlist_path": "/mdcat-merit-list/",
- "updated": "2026-11-20",
+ "updated": "2026-12-02",
  "_note": "Punjab public and private MBBS/BDS admissions run by UHS. Closing = lowest Open-merit aggregate per college in that selection list (scripts/uhs_closing.py). Program carries the sector so public and private colleges stay apart.",
  "table_note": "2024 MDCAT was marked out of 200, 2025 out of 180; aggregates are comparable, raw test marks are not.",
  "defaults": {
@@ -3075,7 +3075,7 @@
    "position_source_url": "https://www.uhs.edu.pk/finalommbbsmlprivatep26.php"
   }
  ],
- "private_trail_note": "Private MBBS (lists 1-5) and private BDS (lists 1-3) 2025-26: lowest Open-merit aggregate per college in every UHS private selection list (scripts/uhs_closing.py, fetched 2026-11-12; list 1 and the last list match the 1st/Final and 1st/3rd merit rows). Used by the private college pages ([am_pcollege]), not by merit tables or the predictor. Private MBBS 2026-27: list 1 added 2026-11-20 (1selecionlistprivateom26.php, 34 colleges); college pages keep the 2025 trail until the 2026 last list exists.",
+ "private_trail_note": "Private MBBS (lists 1-5) and private BDS (lists 1-3) 2025-26: lowest Open-merit aggregate per college in every UHS private selection list (scripts/uhs_closing.py, fetched 2026-11-12; list 1 and the last list match the 1st/Final and 1st/3rd merit rows). Used by the private college pages ([am_pcollege]), not by merit tables or the predictor. Private MBBS 2026-27: list 1 added 2026-11-20 (1selecionlistprivateom26.php, 34 colleges); college pages keep the 2025 trail until the 2026 last list exists. List 2 (24 Nov 2026) added 2026-12-02 from privatembbs.uhs.edu.pk/merit-lists/2 (4,500 rows).",
  "private_trail": [
   {
    "year": 2025,
@@ -5100,9 +5100,281 @@
    "list_no": 1,
    "closing": 75.1354,
    "source_url": "https://uhs.edu.pk/1selecionlistprivateom26.php"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Akhtar Saeed Medical College, Rawalpindi",
+   "list_no": 2,
+   "closing": 80.0434,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Shalamar Medical & Dental College, Lahore",
+   "list_no": 2,
+   "closing": 88.2303,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Al-Aleem Medical College, Lahore",
+   "list_no": 2,
+   "closing": 88.5414,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Sharif Medical & Dental College, Lahore",
+   "list_no": 2,
+   "closing": 85.7861,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Central Park Medical College, Lahore",
+   "list_no": 2,
+   "closing": 75.7242,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Avicenna Medical College, Lahore",
+   "list_no": 2,
+   "closing": 73.2889,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Multan Medical & Dental College, Multan",
+   "list_no": 2,
+   "closing": 75.0535,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Rashid Latif Medical College, Lahore",
+   "list_no": 2,
+   "closing": 79.302,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "FMH College of Medicine & Dentistry, Lahore",
+   "list_no": 2,
+   "closing": 85.1611,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Sialkot Medical College, Sialkot",
+   "list_no": 2,
+   "closing": 75.9028,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Bakhtawar Amin Medical & Dental College, Multan",
+   "list_no": 2,
+   "closing": 72.6972,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Aziz Fatima Medical & Dental College, Faisalabad",
+   "list_no": 2,
+   "closing": 79.8083,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Rahbar Medical & Dental College, Lahore",
+   "list_no": 2,
+   "closing": 77.4778,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Rai Medical College, Sargodha",
+   "list_no": 2,
+   "closing": 68.3545,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Lahore Medical & Dental College, Lahore",
+   "list_no": 2,
+   "closing": 83.5361,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "University Medical & Dental College, Faisalabad (For Women Only) (University of Faisalabad)",
+   "list_no": 2,
+   "closing": 71.4657,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Islam Medical College, Sialkot",
+   "list_no": 2,
+   "closing": 70.5455,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Niazi Medical & Dental College, Sargodha",
+   "list_no": 2,
+   "closing": 68.5465,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "RYK Medical & Dental College, Rahim Yar Khan",
+   "list_no": 2,
+   "closing": 68.7528,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Independent Medical College, Faisalabad",
+   "list_no": 2,
+   "closing": 70.901,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Sahara Medical College, Narowal",
+   "list_no": 2,
+   "closing": 67.4167,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "M. Islam Medical College, Gujranwala",
+   "list_no": 2,
+   "closing": 69.1545,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "University College of Medicine & Dentistry, Lahore (University of Lahore)",
+   "list_no": 2,
+   "closing": 78.6806,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Akhtar Saeed Medical & Dental College, Lahore",
+   "list_no": 2,
+   "closing": 81.2444,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Queens Medical College Kasur (for females only)",
+   "list_no": 2,
+   "closing": 68.1,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Shahida Islam Medical College, Lodhran",
+   "list_no": 2,
+   "closing": 68.475,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Abu Umara Medical & Dental College, Lahore",
+   "list_no": 2,
+   "closing": 73.3323,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Watim Medical College, Rawalpindi",
+   "list_no": 2,
+   "closing": 75.6111,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Azra Naheed Medical College (Superior University), Lahore",
+   "list_no": 2,
+   "closing": 72.9,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Abwa Medical College, Faisalabad",
+   "list_no": 2,
+   "closing": 69.8273,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Amna Inayat Medical College, Sheikhupura",
+   "list_no": 2,
+   "closing": 69.2222,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Continental Medical College, Lahore",
+   "list_no": 2,
+   "closing": 74.0694,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "Pak Red Crescent Medical & Dental College, Lahore",
+   "list_no": 2,
+   "closing": 70.7139,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (private)",
+   "campus": "RLKU Medical & Dental College, Lahore",
+   "list_no": 2,
+   "closing": 73.9273,
+   "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/2"
   }
  ],
- "list_trail_note": "Public MBBS 2025-26: lowest Open-merit aggregate per college in every UHS selection list 1-13 (scripts/uhs_closing.py, fetched 2026-11-01). List 13 = the Final rows in merit; list 1 = the 1st rows. Used by the college pages ([am_college]), not by merit tables or the predictor. Public MBBS 2026-27: list 1 added 2026-11-20 (1selecionlistpublicomnall26.php, 19 colleges); trail tools show the season with the most lists (am_trail_year).",
+ "list_trail_note": "Public MBBS 2025-26: lowest Open-merit aggregate per college in every UHS selection list 1-13 (scripts/uhs_closing.py, fetched 2026-11-01). List 13 = the Final rows in merit; list 1 = the 1st rows. Used by the college pages ([am_college]), not by merit tables or the predictor. Public MBBS 2026-27: list 1 added 2026-11-20 (1selecionlistpublicomnall26.php, 19 colleges); trail tools show the season with the most lists (am_trail_year). List 2 (24 Nov 2026) added 2026-12-02 from the new UHS list portal publicmbbs.uhs.edu.pk/merit-lists/1 (79 pages of 50, all 3,946 rows read; Quota \"Open\", college \"Upgraded To\").",
  "list_trail": [
   {
    "year": 2025,
@@ -7023,6 +7295,158 @@
    "list_no": 1,
    "closing": 93.297,
    "source_url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Rawalpindi Medical College (RMC), Rawalpindi",
+   "list_no": 2,
+   "closing": 93.996,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "King Edward Medical University (KEMC), Lahore",
+   "list_no": 2,
+   "closing": 95.3694,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Allama Iqbal Medical College (AIMC), Lahore",
+   "list_no": 2,
+   "closing": 94.8687,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Nishtar Medical College (NMC), Multan",
+   "list_no": 2,
+   "closing": 94.1697,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Quaid-e-Azam Medical College (QAMC), Bahawalpur",
+   "list_no": 2,
+   "closing": 93.5136,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Punjab Medical College (PMC), Faisalabad",
+   "list_no": 2,
+   "closing": 93.6586,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Gujranwala Medical College (GMC), Gujranwala",
+   "list_no": 2,
+   "closing": 93.4434,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Fatima Jinnah Medical College (FJMC), Lahore",
+   "list_no": 2,
+   "closing": 93.6747,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Sahiwal Medical College (SLMC), Sahiwal",
+   "list_no": 2,
+   "closing": 93.4152,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "D.G. Khan Medical College (DGMC), D.G Khan",
+   "list_no": 2,
+   "closing": 93.297,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Maryam Nawaz Sharif Medical College, Mianwali",
+   "list_no": 2,
+   "closing": 93.2364,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Ameer-ud-Din Medical College (AMC), Lahore",
+   "list_no": 2,
+   "closing": 93.8682,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Sheikh Zayed Medical College (SZMC), Rahim Yar Khan",
+   "list_no": 2,
+   "closing": 93.2798,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Services Institute of Medical Sciences (SIMS), Lahore",
+   "list_no": 2,
+   "closing": 94.3838,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Sargodha Medical College (SMC), Sargodha",
+   "list_no": 2,
+   "closing": 93.3556,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Narowal Medical College, Narowal",
+   "list_no": 2,
+   "closing": 93.2788,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Khawaja Muhammad Safdar Medical College, Sialkot (KMSMC)",
+   "list_no": 2,
+   "closing": 93.403,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Nawaz Sharif Medical College, University of Gujrat (NSMC)",
+   "list_no": 2,
+   "closing": 93.3621,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Medical College, University of Rasul, Mandi Bahauddin",
+   "list_no": 2,
+   "closing": 93.2167,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/1"
   }
  ]
 }

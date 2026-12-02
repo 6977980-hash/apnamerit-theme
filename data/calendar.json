@@ -4,9 +4,9 @@
   "checked": "2026-11-02",
   "universities": {
     "uhs": {
-      "status": "UHS published the 2026-27 final order of merit on 16 November and the first college-wise selection lists for public MBBS (17 November) and private MBBS (18 November); their open-merit closing merits are in the table as year 2026, 1st list. The default view stays on the 2025 final lists until the 2026 last list is out; the second selection list is due on 23 November and BDS applications open on 15 December.",
-      "source_url": "https://uhs.edu.pk/1selectionlistpublicmbbs2026.php",
-      "checked": "2026-11-20"
+      "status": "UHS published the 2026-27 final order of merit (16 November), the first college-wise selection lists (17-18 November) and the second selection lists (24 November, on its new list portals). Their open-merit closing merits are on the college pages and the 1st list is in the table as year 2026; the default view stays on the 2025 final lists until the 2026 last list is out.",
+      "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists",
+      "checked": "2026-12-02"
     },
     "pu": {
       "status": "Punjab University's Fall 2026 admissions closed with the 2nd phase for vacant seats (8 to 28 September 2026). PU has not published its 'Merit of Last Year 2026' summary yet, so the table shows the official 2025 summary.",
@@ -125,12 +125,12 @@
   "seasons": {
     "uhs": {
       "live": {
-        "step": "Second selection list (public MBBS), still awaited",
-        "date": "2026-11-25",
-        "checked": "2026-11-25T18:00+05:00",
-        "out": false,
-        "url": "",
-        "note": "Not on the UHS website yet (checked 25 November, 6 PM). The first selection lists are out: public https://uhs.edu.pk/1selectionlistpublicmbbs2026.php and private https://uhs.edu.pk/1selectionlistprivatembbs2026.php.",
+        "step": "Second selection list (public and private MBBS)",
+        "date": "2026-12-02",
+        "checked": "2026-12-02T23:59+05:00",
+        "out": true,
+        "url": "https://publicmbbs.uhs.edu.pk/merit-lists",
+        "note": "Dated 24 November on the new UHS list portals (private: https://privatembbs.uhs.edu.pk/merit-lists). College-wise 2nd-list closing merit is on each college page.",
         "guide": "/guides/not-selected-in-first-merit-list/"
       },
       "session": "2026-27",

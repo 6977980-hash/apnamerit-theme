@@ -1,8 +1,14 @@
 # Changelog
 
-## 0.48.1 (2026-12-03)
+## 0.49.1 (2026-12-03)
 
 - Phones: program tables show Closing right after the university (program name last, cells wrap); the name-check guide table has two columns (university with its official link, how to search).
+
+## 0.49.0 (2026-12-03)
+
+- UHS 2026-27 2nd selection lists (24 Nov 2026), found on UHS's new list portals (publicmbbs.uhs.edu.pk/merit-lists/1, privatembbs.uhs.edu.pk/merit-lists/2, Livewire pages read with ?page=N; all 3,946 / 4,500 rows): open-merit closing per college added as `list_trail` / `private_trail` list_no 2 (19 public, 34 private).
+- College and private college pages: the "New: 2026-27" line also gives the newest list's closing merit (`am_college_new_latest()`).
+- MDCAT hub: 2nd-list summary under the 1st-list table; live box, season status and updates entry.
 
 ## 0.48.0 (2026-12-03)
 
