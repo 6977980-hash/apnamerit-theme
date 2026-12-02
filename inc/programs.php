@@ -83,13 +83,13 @@ function am_sc_program_merit( $atts ): string {
 		$where = trim( $r['campus'] . ( '' !== $r['shift'] ? ', ' . $r['shift'] : '' ), ', ' );
 		$uni   = '' !== $r['url'] ? '<a href="' . esc_url( $r['url'] ) . '">' . esc_html( $r['short'] ) . '</a>' : esc_html( $r['short'] );
 		$body .= '<tr><th scope="row">' . $uni . ( '' !== $where ? '<br><small>' . esc_html( $where ) . '</small>' : '' ) . '</th>'
-			. '<td>' . esc_html( $r['program'] ) . '</td>'
 			. '<td><strong>' . esc_html( am_pct( $r['ref'] ) ) . '</strong></td>'
-			. '<td>' . esc_html( $r['year'] . ', ' . am_list_label( $r['list'] ) ) . '</td></tr>';
+			. '<td>' . esc_html( $r['year'] . ', ' . am_list_label( $r['list'] ) ) . '</td>'
+			. '<td>' . esc_html( $r['program'] ) . '</td></tr>';
 		$unis[ $r['uni'] ] = $r;
 	}
-	$out = '<div class="am-table-wrap am-merit"><table class="am-table"><caption>' . esc_html( $name . ': closing merit at each university, highest first (newest official year)' ) . '</caption>'
-		. '<thead><tr><th scope="col">University, campus</th><th scope="col">Program</th><th scope="col">Closing</th><th scope="col">Year, list</th></tr></thead><tbody>' . $body . '</tbody></table></div>';
+	$out = '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( $name . ': closing merit at each university, highest first (newest official year)' ) . '</caption>'
+		. '<thead><tr><th scope="col">University, campus</th><th scope="col">Closing</th><th scope="col">Year, list</th><th scope="col">Program</th></tr></thead><tbody>' . $body . '</tbody></table></div>';
 
 	// What each university's figure is: its list and category (they are not on one scale).
 	$how  = '';

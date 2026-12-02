@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.48.1 (2026-12-03)
+
+- Phones: program tables show Closing right after the university (program name last, cells wrap); the name-check guide table has two columns (university with its official link, how to search).
+
 ## 0.48.0 (2026-12-03)
 
 Click-growth ideas #1 and #2 (owner picked them 2026-12-03):
