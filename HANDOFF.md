@@ -2,6 +2,12 @@
 
 
 
+## Program pages + name-check guide (v0.48.0, 2026-12-03)
+
+Ideas doc: project files `apnamerit.com/ideas/2026-12-02-click-growth-ideas.md`. Owner picked #1 and #2; #3 (open dataset on Kaggle/HF/Zenodo) the owner does himself. Later (after the ~10 Dec CTR recheck): #6 aggregate-band blocks on COMSATS/UET/KU, #4 number OG images. Dropped: short links, list-date history, AI check.
+- **Program pages** `/merit-list/<slug>/` from `data/programs.json` (`match` regex on program name, `min_unis` 3). `[am_program_merit program="<slug>"]` (inc/programs.php) renders the table from `am_predict_rows()` of every university, so new merit rows show up by themselves. Page text (answer, FAQ, Roman Urdu, sources, related) is generated: after any merit-data change run `python3 scripts/program_pages.py` (check.py fails otherwise), then `scripts/og.py` for a new program. Add a program = add it to programs.json + run the script + add a link in content/merit-list.html.
+- **Guide** `/guides/check-name-in-merit-list/` (content/guide-check-name-in-merit-list.html): official list locations checked 2 Dec 2026. UHS moved 2026-27 MBBS lists to `publicmbbs.uhs.edu.pk/merit-lists` and `privatembbs.uhs.edu.pk/merit-lists` (2nd selection lists dated 24 Nov 2026 were there, not on uhs.edu.pk/*.php). Re-check the links each season.
+
 ## GSC audit #3 (v0.46.0-v0.47.0, 2026-12-01)
 
 Report: project files `apnamerit.com/gsc/gsc-audit-2026-12-01.md` (22-30 Nov: 249 clicks, COMSATS #1 page, AI features 39% of clicks). Owner approved P0 + P1.
@@ -505,5 +511,5 @@ Owner's consulting chat delivered `apnamerit-data/{uet-lahore,comsats,nums}.json
 - Default view stays 2025 Final until the 2026 last list exists (`defaults.list` Final). `am_trail_year()` keeps the 2025 trail on list tools until 2026 has as many lists. For each later list: run uhs_closing.py, add trail rows, positions, update the live box.
 
 
-### UHS list portals (2026-12-02, v0.48.0)
+### UHS list portals (2026-12-03, v0.49.0)
 - From the 2nd list on, UHS publishes 2026-27 lists only on new Livewire portals: `https://publicmbbs.uhs.edu.pk/merit-lists` and `https://privatembbs.uhs.edu.pk/merit-lists` (each list at `/merit-lists/<id>`, 50 rows per page, `?page=N` works without login). The old `uhs.edu.pk/*.php` pages stop at the 1st list. Read every page, then take the lowest `Aggregate` with `Quota` = Open per `Upgraded To` college; the same candidate can appear twice (Open + Overseas seat). Map 2026 campus names (KMSMC, NSMC, UCMD, UMDC, Queens) to the 2025 names.

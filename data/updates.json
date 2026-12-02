@@ -8,6 +8,18 @@
       "url": "/mdcat-merit-list/"
     },
     {
+      "date": "2026-12-03",
+      "title": "New: merit by program, BS CS, Software, AI, Electrical and Pharm-D across universities",
+      "text": "Five new pages put the official closing merits of COMSATS, PU, UET, KU, ITU and UET Taxila for the same program in one table, highest first.",
+      "url": "/merit-list/computer-science/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Guide: how to check your name in a merit list (UHS, UET, PU, KU, COMSATS, NUST, FAST)",
+      "text": "Official list pages of 12 universities and what to search with; UHS MBBS lists can be searched by name, tracking ID or CNIC without logging in.",
+      "url": "/guides/check-name-in-merit-list/"
+    },
+    {
       "date": "2026-11-20",
       "title": "UHS 1st selection list 2026-27: college-wise closing merit for public and private MBBS",
       "text": "KEMU closed at 95.37% (merit no. 431) and Mandi Bahauddin at 93.30% in the public 1st list; private colleges ranged from Al-Aleem 91.61% to Sahara 75.14%, all from the official UHS lists.",
@@ -25,24 +37,24 @@
       "text": "UHS has published the provisional order of merit for public MBBS (open merit, overseas, UDD, Cholistan and disability); the final order of merit is due on 16 November and the first selection list on 17 November.",
       "url": "https://uhs.edu.pk/publicmeritlist2026.php"
     },
-  {
-   "date": "2026-11-05",
-   "title": "New: admission documents checklist for UHS, KMU, UET, COMSATS and KU",
-   "text": "Pick your university and your case (Hafiz, A-Level, quota seat, outside Punjab) and get only the documents you need, with the prospectus page for each, ticks saved on your phone and a print button.",
-   "url": "/guides/admission-documents-checklist/"
-  },
-  {
-   "date": "2026-11-05",
-   "title": "New: IST Islamabad aggregate calculator (engineering and computing)",
-   "text": "IST's official merit formula: engineering 20% Matric + 40% FSc Part-I + 40% entry test (NAT, USAT, NET, ECAT, ETEA), computing and science 40% Matric + 60% FSc Part-I with no test.",
-   "url": "/ist-aggregate-calculator/"
-  },
-  {
-   "date": "2026-11-05",
-   "title": "New: closing merit positions (merit numbers) for every UHS medical and dental college",
-   "text": "The MDCAT merit list now shows the UHS merit number of the last open-merit student admitted to each college in 2025: KEMU 440, Narowal Medical College 3,516 in the final public MBBS list.",
-   "url": "/mdcat-merit-list/"
-  },
+    {
+      "date": "2026-11-05",
+      "title": "New: admission documents checklist for UHS, KMU, UET, COMSATS and KU",
+      "text": "Pick your university and your case (Hafiz, A-Level, quota seat, outside Punjab) and get only the documents you need, with the prospectus page for each, ticks saved on your phone and a print button.",
+      "url": "/guides/admission-documents-checklist/"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "New: IST Islamabad aggregate calculator (engineering and computing)",
+      "text": "IST's official merit formula: engineering 20% Matric + 40% FSc Part-I + 40% entry test (NAT, USAT, NET, ECAT, ETEA), computing and science 40% Matric + 60% FSc Part-I with no test.",
+      "url": "/ist-aggregate-calculator/"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "New: closing merit positions (merit numbers) for every UHS medical and dental college",
+      "text": "The MDCAT merit list now shows the UHS merit number of the last open-merit student admitted to each college in 2025: KEMU 440, Narowal Medical College 3,516 in the final public MBBS list.",
+      "url": "/mdcat-merit-list/"
+    },
     {
       "date": "2026-11-02",
       "title": "New: see in which UHS list your aggregate would have got a seat, and all aggregates at once",

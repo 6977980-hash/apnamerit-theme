@@ -671,6 +671,13 @@ def check_colleges() -> None:
         err("college", (r.stdout + r.stderr).strip()[:300])
 
 
+def check_programs() -> None:
+    # Program pages (ideas 2026-12-02) are written from the merit data by scripts/program_pages.py.
+    r = subprocess.run([sys.executable, str(ROOT / "scripts/program_pages.py"), "--check"], capture_output=True, text=True)
+    if r.returncode != 0:
+        err("program", (r.stdout + r.stderr).strip()[:300])
+
+
 def main() -> int:
     check_php()
     loaded = check_json()
@@ -691,6 +698,7 @@ def main() -> int:
     check_copy(loaded)
     check_faq(loaded)
     check_colleges()
+    check_programs()
     for w in warnings:
         print("WARN ", w)
     for e in errors:
