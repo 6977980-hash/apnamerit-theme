@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.50.0 (2026-12-03)
+
+- UHS 2026-27 3rd selection lists (3 Dec 2026, new list portals publicmbbs/merit-lists/2 and privatembbs/merit-lists/4; all 3,946 / 4,309 rows read): open-merit closing per college as `list_trail` / `private_trail` list_no 3 (19 public, 34 private). The private 3rd list has no Quota column; open merit = Category "Open Merit".
+- MDCAT hub newest-list paragraph, live box, season status and updates entry.
+
 ## 0.49.1 (2026-12-03)
 
 - Phones: program tables show Closing right after the university (program name last, cells wrap); the name-check guide table has two columns (university with its official link, how to search).

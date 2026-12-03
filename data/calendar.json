@@ -4,9 +4,9 @@
   "checked": "2026-11-02",
   "universities": {
     "uhs": {
-      "status": "UHS published the 2026-27 final order of merit (16 November), the first college-wise selection lists (17-18 November) and the second selection lists (24 November, on its new list portals). Their open-merit closing merits are on the college pages and the 1st list is in the table as year 2026; the default view stays on the 2025 final lists until the 2026 last list is out.",
+      "status": "UHS published the 2026-27 final order of merit (16 November) and the first (17-18 November), second (24 November) and third (3 December) college-wise selection lists, the 2nd and 3rd on its new list portals. Their open-merit closing merits are on the college pages and the 1st list is in the table as year 2026; the default view stays on the 2025 final lists until the 2026 last list is out.",
       "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists",
-      "checked": "2026-12-02"
+      "checked": "2026-12-03"
     },
     "pu": {
       "status": "Punjab University's Fall 2026 admissions closed with the 2nd phase for vacant seats (8 to 28 September 2026). PU has not published its 'Merit of Last Year 2026' summary yet, so the table shows the official 2025 summary.",
@@ -125,12 +125,12 @@
   "seasons": {
     "uhs": {
       "live": {
-        "step": "Second selection list (public and private MBBS)",
-        "date": "2026-12-02",
-        "checked": "2026-12-02T23:59+05:00",
+        "step": "Third selection list (public and private MBBS)",
+        "date": "2026-12-03",
+        "checked": "2026-12-03T23:30+05:00",
         "out": true,
         "url": "https://publicmbbs.uhs.edu.pk/merit-lists",
-        "note": "Dated 24 November on the new UHS list portals (private: https://privatembbs.uhs.edu.pk/merit-lists). College-wise 2nd-list closing merit is on each college page.",
+        "note": "Private: https://privatembbs.uhs.edu.pk/merit-lists. College-wise 3rd-list closing merit is on each college page.",
         "guide": "/guides/not-selected-in-first-merit-list/"
       },
       "session": "2026-27",
