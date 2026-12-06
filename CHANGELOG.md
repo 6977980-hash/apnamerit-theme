@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.51.0 (2026-12-06)
+
+- GSC audit #4 P0: college page descriptions lead with the newest 2026-27 UHS list (3rd list), then the 2025 final; MDCAT hub and private hub descriptions generated from the newest list (`scripts/college_pages.py`, checked by `--check`).
+- Private hub: `[am_newest_list]` paragraph (highest and lowest closing of the newest private list) replaces the "where are the 2026-27 lists" text.
+- UET merit list: ADP merit list 2026 in the description and an ADP bullet linking to `#adp`.
+
 ## 0.50.0 (2026-12-03)
 
 - UHS 2026-27 3rd selection lists (3 Dec 2026, new list portals publicmbbs/merit-lists/2 and privatembbs/merit-lists/4; all 3,946 / 4,309 rows read): open-merit closing per college as `list_trail` / `private_trail` list_no 3 (19 public, 34 private). The private 3rd list has no Quota column; open merit = Category "Open Merit".
