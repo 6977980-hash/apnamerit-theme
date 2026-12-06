@@ -113,6 +113,23 @@
    "short": "Akhtar Saeed Medical College",
    "path": "/mdcat-merit-list/akhtar-saeed/",
    "bds_campus": "Dental Section, Akhtar Saeed Medical & Dental College, Lahore"
+  },
+  "Watim Medical College, Rawalpindi": {
+   "slug": "watim",
+   "short": "Watim Medical College",
+   "path": "/mdcat-merit-list/watim/",
+   "bds_campus": "Watim Dental College, Rawalpindi"
+  },
+  "Sharif Medical & Dental College, Lahore": {
+   "slug": "sharif",
+   "short": "Sharif Medical College",
+   "path": "/mdcat-merit-list/sharif/",
+   "bds_campus": "Dental Section, Sharif Medical & Dental College, Lahore"
+  },
+  "Aziz Fatima Medical & Dental College, Faisalabad": {
+   "slug": "aziz-fatima",
+   "short": "Aziz Fatima Medical College",
+   "path": "/mdcat-merit-list/aziz-fatima/"
   }
  },
  "colleges": {

@@ -30,6 +30,11 @@
    "slug": "kims",
    "short": "KIMS Karachi",
    "path": "/nums-merit-list/kims/"
+  },
+  "CMH Institute of Medical Sciences, Bahawalpur Cantt": {
+   "slug": "cmh-bahawalpur",
+   "short": "CMH Bahawalpur",
+   "path": "/nums-merit-list/cmh-bahawalpur/"
   }
  },
  "defaults": {

@@ -9,6 +9,7 @@ Report: project files `apnamerit.com/gsc/gsc-audit-2026-12-06.md`. Owner approve
 - `/mdcat-merit-list/` and `/mdcat-merit-list/private/` descriptions are now generated too (`hub_descriptions`), and `--check` verifies them: after each new UHS list run `python3 scripts/college_pages.py`.
 - `[am_newest_list uni="uhs" program="MBBS (private)"]` (inc/pcolleges.php) on the private hub: highest/lowest closing of the newest list, from the data.
 - `/uet-merit-list/`: description mentions the ADP merit list 2026; "at a glance" bullet with ADP figures links to `#adp`. UET has published only ADP list 1 (checked 6 Dec on admission.uet.edu.pk/downloads).
+- v0.52.0: college pages watim, sharif, aziz-fatima (UHS private) and cmh-bahawalpur (NUMS) added via `private_colleges` + `scripts/college_pages.py` + `scripts/og.py`. Owner requests indexing for these 4 plus the 5 program pages and check-name guide.
 - Next (P1, with the ~10 Dec CTR recheck): UET title, /uhs-mbbs-admission/, /mdcat-passing-marks/, /percentage-calculator/, idea #6 aggregate bands.
 
 ## Program pages + name-check guide (v0.48.0, 2026-12-03)

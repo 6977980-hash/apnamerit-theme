@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.52.0 (2026-12-06)
+
+- College pages /mdcat-merit-list/watim/, /mdcat-merit-list/sharif/, /mdcat-merit-list/aziz-fatima/ (UHS private, 2025 five lists + 2026-27 lists 1-3) and /nums-merit-list/cmh-bahawalpur/ (NUMS 2025-26 and 2024-25), from rows already in uhs.json/nums.json; 2025 finals re-verified on uhs.edu.pk (88.70%, 71.52%, 76.42%) and the NUMS CMH Bahawalpur 6th list PDF (84.80%). OG images added.
+
 ## 0.51.0 (2026-12-06)
 
 - GSC audit #4 P0: college page descriptions lead with the newest 2026-27 UHS list (3rd list), then the 2025 final; MDCAT hub and private hub descriptions generated from the newest list (`scripts/college_pages.py`, checked by `--check`).

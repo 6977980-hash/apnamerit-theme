@@ -2185,7 +2185,7 @@
         },
         {
           "q": "Where does Al-Aleem Medical College rank among private medical colleges?",
-          "a": "1st of 33 UHS Punjab private MBBS colleges by 2025 closing merit, next to Sharif Medical & Dental College, Lahore (88.70%)."
+          "a": "1st of 33 UHS Punjab private MBBS colleges by 2025 closing merit, next to Sharif Medical College (88.70%)."
         },
         {
           "q": "Al-Aleem Medical College ka merit kitna jata hai?",
@@ -2268,7 +2268,7 @@
         },
         {
           "q": "Where does Shalamar Medical College rank among private medical colleges?",
-          "a": "3rd of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Sharif Medical & Dental College, Lahore (88.70%) and FMH College of Medicine & Dentistry, Lahore (86.18%)."
+          "a": "3rd of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Sharif Medical College (88.70%) and FMH College of Medicine & Dentistry, Lahore (86.18%)."
         },
         {
           "q": "Shalamar Medical College ka merit kitna jata hai?",
@@ -2443,7 +2443,7 @@
         },
         {
           "q": "Where does Continental Medical College rank among private medical colleges?",
-          "a": "11th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Akhtar Saeed Medical College, Rawalpindi (76.99%) and Aziz Fatima Medical & Dental College, Faisalabad (76.42%)."
+          "a": "11th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Akhtar Saeed Medical College, Rawalpindi (76.99%) and Aziz Fatima Medical College (76.42%)."
         },
         {
           "q": "Continental Medical College ka merit kitna jata hai?",
@@ -2831,6 +2831,273 @@
       ]
     },
     {
+      "path": "/mdcat-merit-list/watim/",
+      "keyword": "watim medical college merit list",
+      "title": "Watim Medical College Merit List {session:uhs}: MBBS Closing Merit",
+      "description": "Watim Medical College merit 2026-27: MBBS closed at 71.82% in the 3rd UHS private list, 71.52% in the final 2025 list. Every list, rank and MDCAT needed.",
+      "h1": "Watim Medical College, Rawalpindi Merit List {year:uhs}",
+      "crumb": "Watim Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "watim",
+      "answer": "Watim Medical College, Rawalpindi closed at 71.52% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 85.27% in the 1st list. It had the 20th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 83.54%, 1.73 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"watim\"]",
+      "faq": [
+        {
+          "q": "What is the Watim Medical College merit in 2026-27?",
+          "a": "83.54% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 85.27%). Later lists usually close lower; in 2025 the final list closed at 71.52%."
+        },
+        {
+          "q": "What was the Watim Medical College merit in 2025?",
+          "a": "71.52% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 85.27%."
+        },
+        {
+          "q": "How much did Watim Medical College merit drop from the 1st to the final list?",
+          "a": "13.75 points in 2025: from 85.27% in the 1st list to 71.52% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Watim Medical College?",
+          "a": "The MDCAT pass mark is the real limit: at least 99/180 (55%) for MBBS. The 2025 closing merit of 71.52% needed only about 94/180 with 1000/1100 in FSc and Matric, or 111/180 with 900/1100."
+        },
+        {
+          "q": "Where does Watim Medical College rank among private medical colleges?",
+          "a": "20th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Islam Medical College, Sialkot (72.34%) and Azra Naheed Medical College (Superior University), Lahore (70.94%)."
+        },
+        {
+          "q": "What was the BDS merit at Watim Medical College?",
+          "a": "67.28% in the 3rd UHS private BDS list of 2025 (Watim Dental College, Rawalpindi), after 83.72% in the 1st list."
+        },
+        {
+          "q": "Watim Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Watim Medical College ka MBBS open merit 71.52% par close hua. Pehli list mein yeh 85.27% tha. 2026-27 ki pehli list mein Watim Medical College ka merit 83.54% raha."
+        },
+        {
+          "q": "Watim Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "MBBS ke liye MDCAT mein kam az kam 99/180 (55%) zaroori hain. 2025 ka merit 71.52% is se kam number par bhi pura ho jata tha."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Watim Medical College ka MBBS open merit <strong>71.52%</strong> par close hua. Pehli list mein yeh 85.27% tha. 2026-27 ki pehli list mein Watim Medical College ka merit <strong>83.54%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Watim Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        },
+        {
+          "label": "UHS 1st to 3rd selection lists, private BDS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/sharif/",
+      "keyword": "sharif medical college merit list",
+      "title": "Sharif Medical College Merit List {season_year}: MBBS Closing Merit",
+      "description": "Sharif Medical College merit 2026-27: MBBS closed at 85.30% in the 3rd UHS private list, 88.70% in the final 2025 list. Every list, rank and MDCAT needed.",
+      "h1": "Sharif Medical & Dental College, Lahore Merit List {year:uhs}",
+      "crumb": "Sharif Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "sharif",
+      "answer": "Sharif Medical & Dental College, Lahore closed at 88.70% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 91.66% in the 1st list. It had the 2nd highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 90.09%, 1.57 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"sharif\"]",
+      "faq": [
+        {
+          "q": "What is the Sharif Medical College merit in 2026-27?",
+          "a": "90.09% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 91.66%). Later lists usually close lower; in 2025 the final list closed at 88.70%."
+        },
+        {
+          "q": "What was the Sharif Medical College merit in 2025?",
+          "a": "88.70% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 91.66%."
+        },
+        {
+          "q": "How much did Sharif Medical College merit drop from the 1st to the final list?",
+          "a": "2.96 points in 2025: from 91.66% in the 1st list to 88.70% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Sharif Medical College?",
+          "a": "With 1000/1100 in both FSc and Matric, about 156/180 in MDCAT reaches 88.70%, the 2025 closing merit. With 900/1100 in both, about 173/180."
+        },
+        {
+          "q": "Where does Sharif Medical College rank among private medical colleges?",
+          "a": "2nd of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Al-Aleem Medical College (90.84%) and Shalamar Medical College (86.34%)."
+        },
+        {
+          "q": "What was the BDS merit at Sharif Medical College?",
+          "a": "73.13% in the 3rd UHS private BDS list of 2025 (Dental Section, Sharif Medical & Dental College, Lahore), after 88.12% in the 1st list."
+        },
+        {
+          "q": "Sharif Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Sharif Medical College ka MBBS open merit 88.70% par close hua. Pehli list mein yeh 91.66% tha. 2026-27 ki pehli list mein Sharif Medical College ka merit 90.09% raha."
+        },
+        {
+          "q": "Sharif Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 156/180, aur dono 900/1100 hon to taqreeban 173/180 (2025 ke merit 88.70% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Sharif Medical College ka MBBS open merit <strong>88.70%</strong> par close hua. Pehli list mein yeh 91.66% tha. 2026-27 ki pehli list mein Sharif Medical College ka merit <strong>90.09%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 156/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Sharif Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        },
+        {
+          "label": "UHS 1st to 3rd selection lists, private BDS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/aziz-fatima/",
+      "keyword": "aziz fatima medical college merit list",
+      "title": "Aziz Fatima Medical College Merit List {season_year}: Closing Merit",
+      "description": "Aziz Fatima Medical College merit 2026-27: MBBS closed at 79.57% in the 3rd UHS private list, 76.42% in the final 2025 list. Every list and rank.",
+      "h1": "Aziz Fatima Medical & Dental College, Faisalabad Merit List {year:uhs}",
+      "crumb": "Aziz Fatima Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "aziz-fatima",
+      "answer": "Aziz Fatima Medical & Dental College, Faisalabad closed at 76.42% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 83.15% in the 1st list. It had the 12th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 83.50%, 0.35 points higher than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"aziz-fatima\"]",
+      "faq": [
+        {
+          "q": "What is the Aziz Fatima Medical College merit in 2026-27?",
+          "a": "83.50% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 83.15%). Later lists usually close lower; in 2025 the final list closed at 76.42%."
+        },
+        {
+          "q": "What was the Aziz Fatima Medical College merit in 2025?",
+          "a": "76.42% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 83.15%."
+        },
+        {
+          "q": "How much did Aziz Fatima Medical College merit drop from the 1st to the final list?",
+          "a": "6.73 points in 2025: from 83.15% in the 1st list to 76.42% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Aziz Fatima Medical College?",
+          "a": "With 1000/1100 in both FSc and Matric, about 112/180 in MDCAT reaches 76.42%, the 2025 closing merit. With 900/1100 in both, about 128/180."
+        },
+        {
+          "q": "Where does Aziz Fatima Medical College rank among private medical colleges?",
+          "a": "12th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Continental Medical College (76.88%) and University College of Medicine & Dentistry, Lahore (University of Lahore) (75.94%)."
+        },
+        {
+          "q": "Aziz Fatima Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Aziz Fatima Medical College ka MBBS open merit 76.42% par close hua. Pehli list mein yeh 83.15% tha. 2026-27 ki pehli list mein Aziz Fatima Medical College ka merit 83.50% raha."
+        },
+        {
+          "q": "Aziz Fatima Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 112/180, aur dono 900/1100 hon to taqreeban 128/180 (2025 ke merit 76.42% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Aziz Fatima Medical College ka MBBS open merit <strong>76.42%</strong> par close hua. Pehli list mein yeh 83.15% tha. 2026-27 ki pehli list mein Aziz Fatima Medical College ka merit <strong>83.50%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 112/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Aziz Fatima Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
       "path": "/nums-merit-list/cmh-multan/",
       "keyword": "cmh multan merit list",
       "title": "CMH Multan Merit List {year:nums}: MBBS Closing Merit",
@@ -2941,7 +3208,7 @@
         },
         {
           "q": "Where does CMH Kharian rank among private medical colleges?",
-          "a": "5th of 8 NUMS private MBBS colleges by 2025 closing merit, between CMH Institute of Medical Sciences, Bahawalpur Cantt (84.80%) and Wah Medical College, Wah Cantt (84.10%)."
+          "a": "5th of 8 NUMS private MBBS colleges by 2025 closing merit, between CMH Bahawalpur (84.80%) and Wah Medical College, Wah Cantt (84.10%)."
         },
         {
           "q": "CMH Kharian ka merit kitna jata hai?",
@@ -3015,7 +3282,7 @@
         },
         {
           "q": "Where does CMH Lahore rank among private medical colleges?",
-          "a": "3rd of 8 NUMS private MBBS colleges by 2025 closing merit, between CMH Multan (86.54%) and CMH Institute of Medical Sciences, Bahawalpur Cantt (84.80%)."
+          "a": "3rd of 8 NUMS private MBBS colleges by 2025 closing merit, between CMH Multan (86.54%) and CMH Bahawalpur (84.80%)."
         },
         {
           "q": "What was the BDS merit at CMH Lahore?",
@@ -3117,6 +3384,80 @@
         {
           "label": "NUMS last 2024-25 MBBS selection list, KIMS Karachi",
           "url": "https://numspak.edu.pk/upload/media/2024-KIMS-open-merit-list1739875377.pdf",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/nums-merit-list/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/mdcat-merit-list/private/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/nums-merit-list/cmh-bahawalpur/",
+      "keyword": "cmh bahawalpur merit list",
+      "title": "CMH Bahawalpur Merit List {year:nums}: MBBS Closing Merit",
+      "description": "CMH Bahawalpur merit list 2025-26: MBBS closed at 84.80% in the newest NUMS list, 86.07% in 2024-25. Rank and MDCAT needed. Official data. Updated.",
+      "h1": "CMH Institute of Medical Sciences, Bahawalpur Cantt Merit List {year:nums}",
+      "crumb": "CMH Bahawalpur merit",
+      "parents": [
+        "/nums-merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "cmh-bahawalpur",
+      "answer": "CMH Institute of Medical Sciences, Bahawalpur Cantt closed at 84.80% on open merit in NUMS's newest 2025-26 MBBS selection list, down from 86.07% in 2024-25. It had the 4th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/upload/media/2026-6thmeritlist-MBBS-CMH-BWP_1769507223.pdf",
+      "content": "[am_pcollege uni=\"nums\" college=\"cmh-bahawalpur\"]",
+      "faq": [
+        {
+          "q": "What was the CMH Bahawalpur merit in 2025-26?",
+          "a": "84.80% on open merit, the lowest aggregate in NUMS's newest 2025-26 MBBS selection list for CMH Bahawalpur."
+        },
+        {
+          "q": "What was the CMH Bahawalpur merit in 2024-25?",
+          "a": "86.07% in the last NUMS selection list of session 2024-25, so 2025-26 closed 1.27 points lower."
+        },
+        {
+          "q": "How many MDCAT marks are needed for CMH Bahawalpur?",
+          "a": "With 1000/1100 in both FSc and Matric, about 142/180 in MDCAT reaches 84.80%, the 2025 closing merit. With 900/1100 in both, about 159/180."
+        },
+        {
+          "q": "Where does CMH Bahawalpur rank among private medical colleges?",
+          "a": "4th of 8 NUMS private MBBS colleges by 2025 closing merit, between CMH Lahore (85.32%) and CMH Kharian (84.48%)."
+        },
+        {
+          "q": "CMH Bahawalpur ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "NUMS ki newest 2025-26 list mein CMH Bahawalpur ka MBBS open merit 84.80% par close hua; 2024-25 mein 86.07% tha."
+        },
+        {
+          "q": "CMH Bahawalpur ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 142/180, aur dono 900/1100 hon to taqreeban 159/180 (2025 ke merit 84.80% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>NUMS ki newest 2025-26 list mein CMH Bahawalpur ka MBBS open merit <strong>84.80%</strong> par close hua; 2024-25 mein 86.07% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 142/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "CMH Bahawalpur ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "NUMS newest 2025-26 MBBS selection list, CMH Bahawalpur",
+          "url": "https://numspak.edu.pk/upload/media/2026-6thmeritlist-MBBS-CMH-BWP_1769507223.pdf",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "NUMS last 2024-25 MBBS selection list, CMH Bahawalpur",
+          "url": "https://numspak.edu.pk/upload/media/2024-CMH-BWP-open-merit-list1739875346.pdf",
           "fetched": "2026-11-01"
         },
         {
