@@ -2,6 +2,15 @@
 
 
 
+## GSC audit #4 P0 (v0.51.0, 2026-12-06)
+
+Report: project files `apnamerit.com/gsc/gsc-audit-2026-12-06.md`. Owner approved P0 ("kro").
+- College page descriptions (scripts/college_pages.py `newest_list`/`newest_head`) lead with the newest list of the newest season from `list_trail`/`private_trail` (e.g. "KEMU merit 2026-27: MBBS closed at 95.37% in the 3rd UHS list, 94.87% in the final 2025 list"). NUMS pages unchanged until NUMS 2026-27 rows exist.
+- `/mdcat-merit-list/` and `/mdcat-merit-list/private/` descriptions are now generated too (`hub_descriptions`), and `--check` verifies them: after each new UHS list run `python3 scripts/college_pages.py`.
+- `[am_newest_list uni="uhs" program="MBBS (private)"]` (inc/pcolleges.php) on the private hub: highest/lowest closing of the newest list, from the data.
+- `/uet-merit-list/`: description mentions the ADP merit list 2026; "at a glance" bullet with ADP figures links to `#adp`. UET has published only ADP list 1 (checked 6 Dec on admission.uet.edu.pk/downloads).
+- Next (P1, with the ~10 Dec CTR recheck): UET title, /uhs-mbbs-admission/, /mdcat-passing-marks/, /percentage-calculator/, idea #6 aggregate bands.
+
 ## Program pages + name-check guide (v0.48.0, 2026-12-03)
 
 Ideas doc: project files `apnamerit.com/ideas/2026-12-02-click-growth-ideas.md`. Owner picked #1 and #2; #3 (open dataset on Kaggle/HF/Zenodo) the owner does himself. Later (after the ~10 Dec CTR recheck): #6 aggregate-band blocks on COMSATS/UET/KU, #4 number OG images. Dropped: short links, list-date history, AI check.

@@ -302,7 +302,7 @@
       "path": "/mdcat-merit-list/",
       "keyword": "mdcat merit list",
       "title": "MDCAT Merit List {season_year}: College-wise Closing Merit {session:uhs}",
-      "description": "MDCAT merit list: college-wise MBBS and BDS closing merit 2025 for all UHS Punjab public and private colleges, KEMU 94.87% to Narowal 93.51%, with 2024.",
+      "description": "MDCAT merit list 2026-27: college-wise MBBS closing merit in the 3rd UHS list, KEMU 95.37% to Mandi Bahauddin 93.21%, with 2025 final lists and BDS.",
       "h1": "MDCAT Merit List {season_year} & MBBS/BDS Closing Merit {year:uhs}",
       "crumb": "MDCAT merit list",
       "subtitle": "Punjab public and private medical and dental colleges (UHS), open merit",
@@ -454,7 +454,7 @@
       "path": "/mdcat-merit-list/kemu/",
       "keyword": "kemu merit",
       "title": "KEMU Merit {session:uhs}: MBBS Closing Merit by List",
-      "description": "KEMU MBBS closing merit 2025: 94.87% in the final UHS list, 94.92% in the 1st list, 96.06% in 2024. Every list, rank and MDCAT needed. Official UHS data.",
+      "description": "KEMU merit 2026-27: MBBS closed at 95.37% in the 3rd UHS list, 94.87% in the final 2025 list. Every list, rank and MDCAT needed. Official UHS data.",
       "h1": "King Edward Medical University (KEMC), Lahore MBBS Merit {year:uhs}",
       "crumb": "KEMU merit",
       "parents": [
@@ -553,7 +553,7 @@
       "path": "/mdcat-merit-list/aimc/",
       "keyword": "aimc merit",
       "title": "AIMC Merit {session:uhs}: MBBS Closing Merit by List",
-      "description": "AIMC MBBS closing merit 2025: 94.45% in the final UHS list, 94.50% in the 1st list, 95.60% in 2024. Every list, rank and MDCAT needed. Official UHS data.",
+      "description": "AIMC merit 2026-27: MBBS closed at 94.87% in the 3rd UHS list, 94.45% in the final 2025 list. Every list, rank and MDCAT needed. Official UHS data.",
       "h1": "Allama Iqbal Medical College (AIMC), Lahore MBBS Merit {year:uhs}",
       "crumb": "AIMC merit",
       "parents": [
@@ -653,7 +653,7 @@
       "path": "/mdcat-merit-list/sims/",
       "keyword": "sims merit",
       "title": "SIMS Merit {session:uhs}: MBBS Closing Merit by List",
-      "description": "SIMS MBBS closing merit 2025: 94.23% in the final UHS list, 94.27% in the 1st list, 95.27% in 2024. Every list, rank and MDCAT needed. Official UHS data.",
+      "description": "SIMS merit 2026-27: MBBS closed at 94.38% in the 3rd UHS list, 94.23% in the final 2025 list. Every list, rank and MDCAT needed. Official UHS data.",
       "h1": "Services Institute of Medical Sciences (SIMS), Lahore MBBS Merit {year:uhs}",
       "crumb": "SIMS merit",
       "parents": [
@@ -753,7 +753,7 @@
       "path": "/mdcat-merit-list/nishtar/",
       "keyword": "nishtar medical college merit",
       "title": "Nishtar Medical College Merit {session:uhs}: MBBS Closing Merit",
-      "description": "Nishtar Medical College MBBS closing merit 2025: 94.15% in the final UHS list, 94.20% in the 1st list, 95.14% in 2024. Every list, rank and MDCAT needed.",
+      "description": "Nishtar Medical College merit 2026-27: MBBS closed at 94.16% in the 3rd UHS list, 94.15% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Nishtar Medical College (NMC), Multan MBBS Merit {year:uhs}",
       "crumb": "Nishtar Medical College merit",
       "parents": [
@@ -853,7 +853,7 @@
       "path": "/mdcat-merit-list/amc/",
       "keyword": "ameer-ud-din medical college merit",
       "title": "Ameer-ud-Din Medical College Merit {season_year}: MBBS Closing Merit",
-      "description": "Ameer-ud-Din Medical College MBBS closing merit 2025: 94.01% in the final UHS list, 94.08% in the 1st list, 94.73% in 2024 Official UHS data.",
+      "description": "Ameer-ud-Din Medical College merit 2026-27: MBBS closed at 93.87% in the 3rd UHS list, 94.01% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Ameer-ud-Din Medical College (AMC), Lahore MBBS Merit {year:uhs}",
       "crumb": "Ameer-ud-Din Medical College merit",
       "parents": [
@@ -953,7 +953,7 @@
       "path": "/mdcat-merit-list/rmc/",
       "keyword": "rmc rawalpindi merit",
       "title": "RMC Rawalpindi Merit {session:uhs}: MBBS Closing Merit by List",
-      "description": "RMC Rawalpindi MBBS closing merit 2025: 93.93% in the final UHS list, 94.00% in the 1st list, 94.74% in 2024. Every list, rank and MDCAT needed.",
+      "description": "RMC Rawalpindi merit 2026-27: MBBS closed at 94.00% in the 3rd UHS list, 93.93% in the final 2025 list. Every list, rank and MDCAT needed. Updated.",
       "h1": "Rawalpindi Medical College (RMC), Rawalpindi MBBS Merit {year:uhs}",
       "crumb": "RMC Rawalpindi merit",
       "parents": [
@@ -1053,7 +1053,7 @@
       "path": "/mdcat-merit-list/fjmc/",
       "keyword": "fjmc merit",
       "title": "FJMC Merit {session:uhs}: MBBS Closing Merit by List",
-      "description": "FJMC MBBS closing merit 2025: 93.81% in the final UHS list, 93.87% in the 1st list, 94.66% in 2024. Every list, rank and MDCAT needed. Official UHS data.",
+      "description": "FJMC merit 2026-27: MBBS closed at 93.67% in the 3rd UHS list, 93.81% in the final 2025 list. Every list, rank and MDCAT needed. Official UHS data.",
       "h1": "Fatima Jinnah Medical College (FJMC), Lahore MBBS Merit {year:uhs}",
       "crumb": "FJMC merit",
       "parents": [
@@ -1153,7 +1153,7 @@
       "path": "/mdcat-merit-list/pmc/",
       "keyword": "pmc faisalabad merit",
       "title": "PMC Faisalabad Merit {session:uhs}: MBBS Closing Merit by List",
-      "description": "PMC Faisalabad MBBS closing merit 2025: 93.79% in the final UHS list, 93.87% in the 1st list, 94.57% in 2024. Every list, rank and MDCAT needed.",
+      "description": "PMC Faisalabad merit 2026-27: MBBS closed at 93.66% in the 3rd UHS list, 93.79% in the final 2025 list. Every list, rank and MDCAT needed. Updated.",
       "h1": "Punjab Medical College (PMC), Faisalabad MBBS Merit {year:uhs}",
       "crumb": "PMC Faisalabad merit",
       "parents": [
@@ -1253,7 +1253,7 @@
       "path": "/mdcat-merit-list/qamc/",
       "keyword": "qamc bahawalpur merit",
       "title": "QAMC Bahawalpur Merit {session:uhs}: MBBS Closing Merit by List",
-      "description": "QAMC Bahawalpur MBBS closing merit 2025: 93.72% in the final UHS list, 93.81% in the 1st list, 94.53% in 2024. Every list, rank and MDCAT needed.",
+      "description": "QAMC Bahawalpur merit 2026-27: MBBS closed at 93.51% in the 3rd UHS list, 93.72% in the final 2025 list. Every list, rank and MDCAT needed. Updated.",
       "h1": "Quaid-e-Azam Medical College (QAMC), Bahawalpur MBBS Merit {year:uhs}",
       "crumb": "QAMC Bahawalpur merit",
       "parents": [
@@ -1353,7 +1353,7 @@
       "path": "/mdcat-merit-list/gmc/",
       "keyword": "gujranwala medical college merit",
       "title": "Gujranwala Medical College Merit {session:uhs}: MBBS Closing Merit",
-      "description": "Gujranwala Medical College MBBS closing merit 2025: 93.67% in the final UHS list, 93.79% in the 1st list, 94.47% in 2024 Official UHS data. Updated.",
+      "description": "Gujranwala Medical College merit 2026-27: MBBS closed at 93.43% in the 3rd UHS list, 93.67% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Gujranwala Medical College (GMC), Gujranwala MBBS Merit {year:uhs}",
       "crumb": "Gujranwala Medical College merit",
       "parents": [
@@ -1453,7 +1453,7 @@
       "path": "/mdcat-merit-list/slmc/",
       "keyword": "sahiwal medical college merit",
       "title": "Sahiwal Medical College Merit {session:uhs}: MBBS Closing Merit",
-      "description": "Sahiwal Medical College MBBS closing merit 2025: 93.66% in the final UHS list, 93.76% in the 1st list, 94.43% in 2024. Every list, rank and MDCAT needed.",
+      "description": "Sahiwal Medical College merit 2026-27: MBBS closed at 93.41% in the 3rd UHS list, 93.66% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Sahiwal Medical College (SLMC), Sahiwal MBBS Merit {year:uhs}",
       "crumb": "Sahiwal Medical College merit",
       "parents": [
@@ -1553,7 +1553,7 @@
       "path": "/mdcat-merit-list/kmsmc/",
       "keyword": "kmsmc sialkot merit",
       "title": "KMSMC Sialkot Merit {session:uhs}: MBBS Closing Merit by List",
-      "description": "KMSMC Sialkot MBBS closing merit 2025: 93.63% in the final UHS list, 93.74% in the 1st list, 94.40% in 2024. Every list, rank and MDCAT needed.",
+      "description": "KMSMC Sialkot merit 2026-27: MBBS closed at 93.40% in the 3rd UHS list, 93.63% in the final 2025 list. Every list, rank and MDCAT needed. Updated.",
       "h1": "Khawaja Muhammad Safdar Medical College, Sialkot (KMSMC) MBBS Merit {year:uhs}",
       "crumb": "KMSMC Sialkot merit",
       "parents": [
@@ -1653,7 +1653,7 @@
       "path": "/mdcat-merit-list/nsmc/",
       "keyword": "nawaz sharif medical college merit",
       "title": "Nawaz Sharif Medical College Merit {season_year}: MBBS Closing Merit",
-      "description": "Nawaz Sharif Medical College MBBS closing merit 2025: 93.60% in the final UHS list, 93.71% in the 1st list, 94.35% in 2024 Official UHS data.",
+      "description": "Nawaz Sharif Medical College merit 2026-27: MBBS closed at 93.35% in the 3rd UHS list, 93.60% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Nawaz Sharif Medical College, University of Gujrat (NSMC) MBBS Merit {year:uhs}",
       "crumb": "Nawaz Sharif Medical College merit",
       "parents": [
@@ -1753,7 +1753,7 @@
       "path": "/mdcat-merit-list/smc/",
       "keyword": "sargodha medical college merit",
       "title": "Sargodha Medical College Merit {session:uhs}: MBBS Closing Merit",
-      "description": "Sargodha Medical College MBBS closing merit 2025: 93.59% in the final UHS list, 93.69% in the 1st list, 94.34% in 2024. Every list, rank and MDCAT needed.",
+      "description": "Sargodha Medical College merit 2026-27: MBBS closed at 93.35% in the 3rd UHS list, 93.59% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Sargodha Medical College (SMC), Sargodha MBBS Merit {year:uhs}",
       "crumb": "Sargodha Medical College merit",
       "parents": [
@@ -1853,7 +1853,7 @@
       "path": "/mdcat-merit-list/szmc/",
       "keyword": "szmc rahim yar khan merit",
       "title": "SZMC Rahim Yar Khan Merit {season_year}: MBBS Closing Merit by List",
-      "description": "SZMC Rahim Yar Khan MBBS closing merit 2025: 93.54% in the final UHS list, 93.64% in the 1st list, 94.32% in 2024. Every list, rank and MDCAT needed.",
+      "description": "SZMC Rahim Yar Khan merit 2026-27: MBBS closed at 93.28% in the 3rd UHS list, 93.54% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Sheikh Zayed Medical College (SZMC), Rahim Yar Khan MBBS Merit {year:uhs}",
       "crumb": "SZMC Rahim Yar Khan merit",
       "parents": [
@@ -1953,7 +1953,7 @@
       "path": "/mdcat-merit-list/dgmc/",
       "keyword": "dg khan medical college merit",
       "title": "DG Khan Medical College Merit {session:uhs}: MBBS Closing Merit",
-      "description": "DG Khan Medical College MBBS closing merit 2025: 93.53% in the final UHS list, 93.66% in the 1st list, 94.30% in 2024. Every list, rank and MDCAT needed.",
+      "description": "DG Khan Medical College merit 2026-27: MBBS closed at 93.29% in the 3rd UHS list, 93.53% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "D.G. Khan Medical College (DGMC), D.G Khan MBBS Merit {year:uhs}",
       "crumb": "DG Khan Medical College merit",
       "parents": [
@@ -2053,7 +2053,7 @@
       "path": "/mdcat-merit-list/narowal/",
       "keyword": "narowal medical college merit",
       "title": "Narowal Medical College Merit {session:uhs}: MBBS Closing Merit",
-      "description": "Narowal Medical College MBBS closing merit 2025: 93.51% in the final UHS list, 93.63% in the 1st list, 94.24% in 2024. Every list, rank and MDCAT needed.",
+      "description": "Narowal Medical College merit 2026-27: MBBS closed at 93.27% in the 3rd UHS list, 93.51% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Narowal Medical College, Narowal MBBS Merit {year:uhs}",
       "crumb": "Narowal Medical College merit",
       "parents": [
@@ -2152,7 +2152,7 @@
       "path": "/mdcat-merit-list/al-aleem/",
       "keyword": "al-aleem medical college merit list",
       "title": "Al-Aleem Medical College Merit List {season_year}: MBBS Closing Merit",
-      "description": "Al-Aleem Medical College merit list 2025: MBBS closed at 90.84% in the final UHS private list, 92.71% in the 1st list. Every list, rank and MDCAT needed.",
+      "description": "Al-Aleem Medical College merit 2026-27: MBBS closed at 88.33% in the 3rd UHS private list, 90.84% in the final 2025 list. Every list and rank.",
       "h1": "Al-Aleem Medical College, Lahore Merit List {year:uhs}",
       "crumb": "Al-Aleem Medical College merit",
       "parents": [
@@ -2235,7 +2235,7 @@
       "path": "/mdcat-merit-list/shalamar/",
       "keyword": "shalamar medical college merit list",
       "title": "Shalamar Medical College Merit List {season_year}: MBBS Closing Merit",
-      "description": "Shalamar Medical College merit list 2025: MBBS closed at 86.34% in the final UHS private list, 90.64% in the 1st list. Every list, rank and MDCAT needed.",
+      "description": "Shalamar Medical College merit 2026-27: MBBS closed at 87.88% in the 3rd UHS private list, 86.34% in the final 2025 list. Every list and rank.",
       "h1": "Shalamar Medical & Dental College, Lahore Merit List {year:uhs}",
       "crumb": "Shalamar Medical College merit",
       "parents": [
@@ -2318,7 +2318,7 @@
       "path": "/mdcat-merit-list/rahbar/",
       "keyword": "rahbar medical college merit list",
       "title": "Rahbar Medical College Merit List {season_year}: MBBS Closing Merit",
-      "description": "Rahbar Medical College merit list 2025: MBBS closed at 79.54% in the final UHS private list, 85.95% in the 1st list. Every list, rank and MDCAT needed.",
+      "description": "Rahbar Medical College merit 2026-27: MBBS closed at 75.85% in the 3rd UHS private list, 79.54% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Rahbar Medical & Dental College, Lahore Merit List {year:uhs}",
       "crumb": "Rahbar Medical College merit",
       "parents": [
@@ -2410,7 +2410,7 @@
       "path": "/mdcat-merit-list/continental/",
       "keyword": "continental medical college merit list",
       "title": "Continental Medical College Merit List {season_year}: Closing Merit",
-      "description": "Continental Medical College merit list 2025: MBBS closed at 76.88% in the final UHS private list, 85.33% in the 1st list. Every list and rank.",
+      "description": "Continental Medical College merit 2026-27: MBBS closed at 70.98% in the 3rd UHS private list, 76.88% in the final 2025 list. Every list and rank.",
       "h1": "Continental Medical College, Lahore Merit List {year:uhs}",
       "crumb": "Continental Medical College merit",
       "parents": [
@@ -2493,7 +2493,7 @@
       "path": "/mdcat-merit-list/independent/",
       "keyword": "independent medical college merit list",
       "title": "Independent Medical College Merit List {season_year}: Closing Merit",
-      "description": "Independent Medical College merit list 2025: MBBS closed at 68.31% in the final UHS private list, 79.82% in the 1st list. Every list and rank.",
+      "description": "Independent Medical College merit 2026-27: MBBS closed at 65.56% in the 3rd UHS private list, 68.31% in the final 2025 list. Every list and rank.",
       "h1": "Independent Medical College, Faisalabad Merit List {year:uhs}",
       "crumb": "Independent Medical College merit",
       "parents": [
@@ -2576,7 +2576,7 @@
       "path": "/mdcat-merit-list/sahara/",
       "keyword": "sahara medical college merit list",
       "title": "Sahara Medical College Merit List {season_year}: MBBS Closing Merit",
-      "description": "Sahara Medical College merit list 2025: MBBS closed at 63.15% in the final UHS private list, 77.80% in the 1st list. Every list, rank and MDCAT needed.",
+      "description": "Sahara Medical College merit 2026-27: MBBS closed at 61.03% in the 3rd UHS private list, 63.15% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Sahara Medical College, Narowal Merit List {year:uhs}",
       "crumb": "Sahara Medical College merit",
       "parents": [
@@ -2659,7 +2659,7 @@
       "path": "/mdcat-merit-list/queens/",
       "keyword": "queens medical college kasur merit list",
       "title": "Queens Medical College Kasur Merit List {season_year}: Closing Merit",
-      "description": "Queens Medical College Kasur merit list 2025: MBBS closed at 61.00% in the final UHS private list, 75.95% in the 1st list. Every list and rank.",
+      "description": "Queens Medical College Kasur merit 2026-27: MBBS closed at 58.49% in the 3rd UHS private list, 61.00% in the final 2025 list. Every list and rank.",
       "h1": "Queens Medical College Kasur (for females only) Merit List {year:uhs}",
       "crumb": "Queens Medical College Kasur merit",
       "parents": [
@@ -2742,7 +2742,7 @@
       "path": "/mdcat-merit-list/akhtar-saeed/",
       "keyword": "akhtar saeed medical college merit list",
       "title": "Akhtar Saeed Medical College Merit List {season_year}: Closing Merit",
-      "description": "Akhtar Saeed Medical College merit list 2025: MBBS closed at 82.44% in the final UHS private list, 87.98% in the 1st list. Every list and rank.",
+      "description": "Akhtar Saeed Medical College merit 2026-27: MBBS closed at 80.32% in the 3rd UHS private list, 82.44% in the final 2025 list. Every list and rank.",
       "h1": "Akhtar Saeed Medical & Dental College, Lahore Merit List {year:uhs}",
       "crumb": "Akhtar Saeed Medical College merit",
       "parents": [
@@ -3138,7 +3138,7 @@
       "path": "/mdcat-merit-list/private/",
       "keyword": "private medical colleges merit list",
       "title": "Private Medical Colleges Merit List {session:uhs}: College-wise",
-      "description": "Closing merit 2025-26 of all 33 private MBBS colleges in Punjab (UHS): Al-Aleem 90.84% to Queens Kasur 61.00% in the final list, with 1st-list merit.",
+      "description": "Private MBBS merit list 2026-27: 3rd UHS list closing merit of all 34 Punjab private colleges, Al-Aleem 88.33% to Queens Kasur 58.49%, with 2025.",
       "h1": "Private Medical Colleges Merit List {year:uhs} (Punjab)",
       "crumb": "Private MBBS merit",
       "parents": [
@@ -4508,7 +4508,7 @@
       "path": "/uet-merit-list/",
       "keyword": "uet merit list",
       "title": "UET Merit List {season_year}: Closing Merit Program-wise (4th List)",
-      "description": "UET Lahore closing merit Fall 2026, 1st and 4th list: CS 85.37%, Electrical 83.33%, Mechanical 82.28%, Civil 80.96%, for every campus and category.",
+      "description": "UET Lahore closing merit Fall 2026 (4th list): CS 85.37%, Electrical 83.33%, Mechanical 82.28%, Civil 80.96%, plus ADP merit list 2026 and every campus.",
       "h1": "UET Lahore Merit List {season_year} & Closing Merit {year:uet}",
       "crumb": "UET merit list",
       "subtitle": "Fall 2026 closing merit: 1st and 4th merit lists and left-over seats, with Fall 2025 and 2024",
@@ -4516,7 +4516,7 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
-      "updated": "2026-11-12",
+      "updated": "2026-12-06",
       "answer": "UET Lahore's closing merit is its 4th Merit List, the last list with automatic moves to a higher preference. Fall 2026, A1 open merit, main campus: Cybersecurity 85.60%, Computer Science 85.37%, Data Science 84.02%, Electrical 83.33%, Mechanical 82.28%; KSK Computer Science 79.75%.",
       "answer_source": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
       "content_file": "uet-merit-list.html",

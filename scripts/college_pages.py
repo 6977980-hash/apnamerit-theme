@@ -58,6 +58,21 @@ def fit(desc: str, extras: list[str]) -> str:
     return desc
 
 
+def newest_list(trail: list[dict], program: str, campus: str, after: int) -> dict | None:
+    """Newest list of a session newer than `after` (UHS list_trail/private_trail), or None."""
+    rows = [t for t in trail if t["program"] == program and t["campus"] == campus and t["year"] > after]
+    return max(rows, key=lambda t: (t["year"], t["list_no"]), default=None)
+
+
+def newest_head(s: str, nl: dict, x: float, year: int, kind: str = "") -> str:
+    """Description start: newest session's newest list, then last year's final list."""
+    ny, k = nl["year"], nl["list_no"]
+    head = f"{s} merit {ny}-{str(ny + 1)[2:]}: MBBS closed at {pct(nl['closing'])} in the {ordinal(k)} UHS{kind} list"
+    if len(head) > 95:  # long names: drop "MBBS"
+        head = head.replace(": MBBS closed at", ": closed at")
+    return head + f", {pct(x)} in the final {year} list"
+
+
 def build(uhs: dict) -> list[dict]:
     rows = [r for r in uhs["merit"] if r["program"] == "MBBS (public)" and r["category"] == "Open merit"]
     years = sorted({r["year"] for r in rows if r["list"] == "Final"})
@@ -131,8 +146,14 @@ def build(uhs: dict) -> list[dict]:
               f"Pehli list mein yeh {pct(y)} tha, yani aakhri list tak {drop:.2f} points neeche aaya.</p>"
               f"<p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban {m1}/180 chahiye. "
               f"Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>")
-        desc = fit(f"{s} MBBS closing merit {new}: {pct(x)} in the final UHS list, {pct(y)} in the 1st list",
-                   ([f", {pct(z)} in {old}"] if z is not None else []) + [". Every list, rank and MDCAT needed.", " Official UHS data.", " Updated."])
+        nl = newest_list(uhs.get("list_trail", []), "MBBS (public)", campus, new)
+        if nl:  # GSC audit 2026-12-06: lead with the newest session's newest list, searchers type 2026
+            head = newest_head(s, nl, x, new)
+            end = ". Every list, rank and MDCAT needed." if len(head) <= 119 else ". Every list and rank."
+            desc = fit(head, [end, " Official UHS data.", " Updated."])
+        else:
+            desc = fit(f"{s} MBBS closing merit {new}: {pct(x)} in the final UHS list, {pct(y)} in the 1st list",
+                       ([f", {pct(z)} in {old}"] if z is not None else []) + [". Every list, rank and MDCAT needed.", " Official UHS data.", " Updated."])
         f24 = prev.get(campus, {})
         sources = [
             {"label": f"UHS {ordinal(lists)} and final selection list, public MBBS {new} (open merit)", "url": final[campus]["source_url"], "fetched": "2026-10-31"},
@@ -281,6 +302,10 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
         first = ". Every list, rank and MDCAT needed." if not nums else ". Rank and MDCAT needed."
         # Long college names: a shorter sentence end when the first one does not fit (155 characters).
         alt = [". Every list and rank."] if len(desc_head) + len(first) > 155 else []
+        nl = None if nums else newest_list(trail, "MBBS (private)", campus, year)
+        if nl:  # GSC audit 2026-12-06: newest session's newest list first
+            desc_head = newest_head(s, nl, x, year, " private")
+            alt = [". Every list and rank."] if len(desc_head) + len(first) > 155 else []
         desc = fit(desc_head, [first] + alt + [" Official data.", " Updated."])
         if nums:
             sources = [{"label": f"NUMS newest {sess} MBBS selection list, {s}", "url": r["source_url"], "fetched": "2026-11-12"}]
@@ -326,6 +351,36 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
     return out
 
 
+def hub_descriptions(uhs: dict) -> dict[str, str]:
+    """GSC audit 2026-12-06: MDCAT hub and private hub descriptions lead with the newest list of the
+    newest season (the pages show it live via [am_merit_table] / [am_newest_list])."""
+    names = {**uhs.get("colleges", {}), **uhs.get("private_colleges", {})}
+
+    def short(c: str) -> str:
+        return names.get(c, {}).get("short") or c.split(",")[-1].strip()
+
+    out = {}
+    for path, program, trail in (("/mdcat-merit-list/", "MBBS (public)", "list_trail"), ("/mdcat-merit-list/private/", "MBBS (private)", "private_trail")):
+        rows = [t for t in uhs.get(trail, []) if t["program"] == program]
+        if not rows:
+            continue
+        y = max(t["year"] for t in rows)
+        k = max(t["list_no"] for t in rows if t["year"] == y)
+        r = sorted((t for t in rows if t["year"] == y and t["list_no"] == k), key=lambda t: -t["closing"])
+        sess = f"{y}-{str(y + 1)[2:]}"
+        if program == "MBBS (public)":
+            d = (f"MDCAT merit list {sess}: college-wise MBBS closing merit in the {ordinal(k)} UHS list, "
+                 f"{short(r[0]['campus'])} {pct(r[0]['closing'])} to {short(r[-1]['campus'])} {pct(r[-1]['closing'])}")
+            out[path] = fit(d, [", with 2025 final lists and BDS.", ", with 2025 and BDS.", " Official UHS data."])
+        else:
+            def bare(c: str) -> str:
+                return re.sub(r" Medical( & Dental)? College", "", short(c))
+            d = (f"Private MBBS merit list {sess}: {ordinal(k)} UHS list closing merit of all {len(r)} Punjab private colleges, "
+                 f"{bare(r[0]['campus'])} {pct(r[0]['closing'])} to {bare(r[-1]['campus'])} {pct(r[-1]['closing'])}")
+            out[path] = fit(d, [", with 2025.", "."])
+    return out
+
+
 def main() -> int:
     uhs = json.loads(UHS.read_text(encoding="utf-8"))
     data = json.loads(PAGES.read_text(encoding="utf-8"))
@@ -333,12 +388,16 @@ def main() -> int:
     nums = json.loads(NUMS.read_text(encoding="utf-8"))
     want = build(uhs) + build_private(uhs, uhs) + build_private(nums, uhs)
     have = [p for p in pages if p.get("college")]
+    hubs = hub_descriptions(uhs)
     if "--check" in sys.argv:
-        if have != want:
+        if have != want or any(p.get("description") != hubs[p["path"]] for p in pages if p.get("path") in hubs):
             print("college pages in data/pages.json differ from data/universities/uhs.json: run python3 scripts/college_pages.py")
             return 1
         return 0
     rest = [p for p in pages if not p.get("college")]
+    for p in rest:
+        if p.get("path") in hubs:
+            p["description"] = hubs[p["path"]]
     at = next(i for i, p in enumerate(rest) if p.get("path") == PREFIX) + 1
     data["pages"] = rest[:at] + want + rest[at:]
     PAGES.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

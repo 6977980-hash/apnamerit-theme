@@ -222,11 +222,40 @@ function am_sc_pcollege_links( $atts ): string {
 	return am_pcollege_links_html( am_uni( am_uni_attr( $atts ) ) );
 }
 
+/**
+ * [am_newest_list uni="uhs" program="MBBS (private)"] (GSC audit 2026-12-06): one sentence with the
+ * highest and lowest open-merit closing of the newest list of the newest `private_trail` /
+ * `list_trail` season, with its source. Follows the data, so a new list needs no text edit.
+ */
+function am_sc_newest_list( $atts ): string {
+	$atts    = shortcode_atts( array( 'uni' => '', 'program' => 'MBBS (private)' ), (array) $atts, 'am_newest_list' );
+	$uni     = am_uni( am_uni_attr( $atts ) );
+	$program = (string) $atts['program'];
+	$rows    = array_values( array_filter( array_merge( (array) ( $uni['list_trail'] ?? array() ), (array) ( $uni['private_trail'] ?? array() ) ), fn( $t ) => is_array( $t ) && ( $t['program'] ?? '' ) === $program && is_numeric( $t['closing'] ?? null ) ) );
+	if ( ! $rows ) {
+		return '';
+	}
+	$year = max( array_map( fn( $t ) => (int) $t['year'], $rows ) );
+	$rows = array_values( array_filter( $rows, fn( $t ) => (int) $t['year'] === $year ) );
+	$no   = max( array_map( fn( $t ) => (int) $t['list_no'], $rows ) );
+	$rows = array_values( array_filter( $rows, fn( $t ) => (int) $t['list_no'] === $no ) );
+	usort( $rows, fn( $a, $b ) => $b['closing'] <=> $a['closing'] );
+	$names = (array) ( $uni['private_colleges'] ?? array() ) + (array) ( $uni['colleges'] ?? array() );
+	$name  = fn( $t ) => (string) ( $names[ $t['campus'] ]['short'] ?? $t['campus'] );
+	$hi    = $rows[0];
+	$lo    = $rows[ count( $rows ) - 1 ];
+	$sess  = $year . '-' . substr( (string) ( $year + 1 ), 2 );
+	return '<p><strong>Newest: ' . esc_html( $sess . ' ' . am_ordinal( $no ) ) . ' list.</strong> In the ' . esc_html( am_ordinal( $no ) ) . ' UHS ' . esc_html( str_replace( array( 'MBBS (private)', 'MBBS (public)' ), array( 'private MBBS', 'public MBBS' ), $program ) ) . ' selection list of ' . esc_html( $sess ) . ' (open merit), '
+		. esc_html( $name( $hi ) ) . ' closed highest at <strong>' . esc_html( am_pct( $hi['closing'] ) ) . '</strong> and ' . esc_html( $name( $lo ) ) . ' lowest at <strong>' . esc_html( am_pct( $lo['closing'] ) ) . '</strong>, across '
+		. esc_html( (string) count( $rows ) ) . ' colleges. Each college page below has every list. Source: ' . am_source_link( (string) $hi['source_url'] ) . '.</p>';
+}
+
 add_action(
 	'init',
 	function () {
 		add_shortcode( 'am_pcollege', 'am_sc_pcollege' );
 		add_shortcode( 'am_pcollege_links', 'am_sc_pcollege_links' );
+		add_shortcode( 'am_newest_list', 'am_sc_newest_list' );
 	}
 );
 
