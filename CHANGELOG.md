@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.54.0 (2026-12-09)
+
+- NUMS aggregate calculator /nums-aggregate-calculator/ (owner lifted the no-new-calculator rule for NUMS only): 50% NUMS MDCAT (out of 200: 150 Paper I + 50 psychological test) + 40% FSc + 10% Matric, pass marks 55% MBBS / 50% BDS, FSc 60%, from the NUMS 2026-27 admission notice and MDCAT 2026 syllabus.
+- NUMS 2026-27 MBBS: 1st (1 Dec) and 3rd (8 Dec 2026) college-wise selection lists in nums.json (year 2026; QIMS rest-of-country + Baluchistan domicile). NUMS hub text/FAQ, college pages regenerated (newest list now 2026-27).
+- College pages: "marks needed" uses each university's own test (NUMS MDCAT /200 for NUMS pages; MDCAT /180 for UHS) in inc/pcolleges.php and scripts/college_pages.py.
+- Predictor and MDCAT passing marks: NUMS uses its own NUMS MDCAT (official 2026-27 pass marks).
+
 ## 0.53.0 (2026-12-09)
 
 - KU Admissions 2027 BS 1st year evening closing (official EP closing list of 8 Dec 2026): 16 open merit rows (category K) + BSCS 71.81% / BSSE 64.00% test-based, year 2026, shift Evening. KU page evening section, FAQ and calendar status updated.

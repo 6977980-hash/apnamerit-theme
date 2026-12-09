@@ -224,11 +224,14 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
         x, year = r["closing"], r["year"]
         i = order.index(campus)
         rank = "highest" if i == 0 else "lowest" if i == n - 1 else ordinal(i + 1) + " highest"
-        m0, m1 = mdcat_needed(uhs, x, 900), mdcat_needed(uhs, x, 1000)
-        floor = math.ceil(0.55 * 180 - 1e-9)  # MBBS pass mark, 55% (Punjab admission policy 2026-27, para 3)
+        fu = uni if uni.get("formulas") else uhs  # NUMS: NUMS MDCAT out of 200; UHS: PM&DC MDCAT out of 180
+        mp = next(p for p in fu["formulas"][0]["parts"] if p["key"] == "mdcat")
+        T, tn = mp["total"], mp["label"]
+        m0, m1 = mdcat_needed(fu, x, 900), mdcat_needed(fu, x, 1000)
+        floor = math.ceil(0.55 * T - 1e-9)  # MBBS pass mark, 55% (Punjab admission policy 2026-27, para 3; NUMS 2026-27 notice)
 
         def mr(m: int) -> str:
-            return f"{m}/180" if m >= floor else f"{floor}/180 (MBBS ke liye kam az kam 55%)"
+            return f"{m}/{T}" if m >= floor else f"{floor}/{T} (MBBS ke liye kam az kam 55%)"
         sess = f"{year}-{str(year + 1)[2:]}"
         tok = "{year:nums}" if nums else "{year:uhs}"
         nf = None
@@ -270,10 +273,10 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
                 faq.insert(0, {"q": f"What is the {s} merit in {nsess}?",
                                "a": f"{pct(nf['closing'])} on open merit in the 1st UHS private MBBS selection list of {nsess} (the {year} 1st list closed at {pct(y)}). Later lists usually close lower; in {year} the final list closed at {pct(x)}."})
                 ru_figs += f" {nsess} ki pehli list mein {s} ka merit <strong>{pct(nf['closing'])}</strong> raha."
-        faq.append({"q": f"How many MDCAT marks are needed for {s}?",
-                    "a": (f"With 1000/1100 in both FSc and Matric, about {m1}/180 in MDCAT reaches {pct(x)}, the {year} closing merit. With 900/1100 in both, about {m0}/180."
+        faq.append({"q": f"How many {tn} marks are needed for {s}?",
+                    "a": (f"With 1000/1100 in both FSc and Matric, about {m1}/{T} in {tn} reaches {pct(x)}, the {year} closing merit. With 900/1100 in both, about {m0}/{T}."
                           if m1 >= floor else
-                          f"The MDCAT pass mark is the real limit: at least {floor}/180 (55%) for MBBS. The {year} closing merit of {pct(x)} needed only about {m1}/180 with 1000/1100 in FSc and Matric, or {m0}/180 with 900/1100.")})
+                          f"The {tn} pass mark is the real limit: at least {floor}/{T} (55%) for MBBS. The {year} closing merit of {pct(x)} needed only about {m1}/{T} with 1000/1100 in FSc and Matric, or {m0}/{T} with 900/1100.")})
         nb = [f"{uni['private_colleges'].get(c, {}).get('short', c)} ({pct(newest[c]['closing'])})" for c in (order[i - 1] if i > 0 else None, order[i + 1] if i < n - 1 else None) if c]
         faq.append({"q": f"Where does {s} rank among private medical colleges?",
                     "a": f"{ordinal(i + 1)} of {n} {us} private MBBS colleges by {year} closing merit" + (f", between {' and '.join(nb)}." if len(nb) == 2 else f", next to {nb[0]}." if nb else ".")})
@@ -293,12 +296,12 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
         faq += [
             {"q": f"{s} ka merit kitna jata hai?", "lang": "ur-Latn",
              "a": re.sub(r"</?strong>", "", ru_figs)},
-            {"q": f"{s} ke liye MDCAT mein kitne number chahiye?", "lang": "ur-Latn",
-             "a": (f"FSc aur Matric dono 1000/1100 hon to taqreeban {m1}/180, aur dono 900/1100 hon to taqreeban {m0}/180 ({year} ke merit {pct(x)} ke hisaab se)."
-                   if m1 >= floor else f"MBBS ke liye MDCAT mein kam az kam {floor}/180 (55%) zaroori hain. {year} ka merit {pct(x)} is se kam number par bhi pura ho jata tha.")},
+            {"q": f"{s} ke liye {tn} mein kitne number chahiye?", "lang": "ur-Latn",
+             "a": (f"FSc aur Matric dono 1000/1100 hon to taqreeban {m1}/{T}, aur dono 900/1100 hon to taqreeban {m0}/{T} ({year} ke merit {pct(x)} ke hisaab se)."
+                   if m1 >= floor else f"MBBS ke liye {tn} mein kam az kam {floor}/{T} (55%) zaroori hain. {year} ka merit {pct(x)} is se kam number par bhi pura ho jata tha.")},
         ]
-        ru = (f"<p>{ru_figs}</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban {mr(m1)} chahiye. "
-              f"Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>")
+        ru = (f"<p>{ru_figs}</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye {tn} mein taqreeban {mr(m1)} chahiye. "
+              f"Apna aggregate <a href=\"{fu.get('calculator_path', '/mdcat-aggregate-calculator/')}\">{'NUMS' if nums else 'MDCAT'} aggregate calculator</a> se nikalein.</p>")
         first = ". Every list, rank and MDCAT needed." if not nums else ". Rank and MDCAT needed."
         # Long college names: a shorter sentence end when the first one does not fit (155 characters).
         alt = [". Every list and rank."] if len(desc_head) + len(first) > 155 else []

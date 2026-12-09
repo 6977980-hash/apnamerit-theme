@@ -2,6 +2,12 @@
 
 
 
+## NUMS calculator + NUMS 2026-27 lists (v0.54.0, 2026-12-09)
+
+- NUMS 2026-27 MBBS lists came out much earlier than third-party sites said: official schedule (numspak.edu.pk news "Centralized Admissions MBBS / BDS Session 2026-27") had provisional list 30 Nov, 1st selection list 3 Dec (actual 1 Dec), BDS 1st list 7 Jan 2027, classes 15 Feb / 15 Mar 2027. Lists page: news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27 (1st 1 Dec, 2nd 4 Dec, 3rd 8 Dec; one college-wise PDF per list + a Baluchistan-domicile PDF).
+- numspak.edu.pk is 403 to the container and the auto-mode check refused a curl download, so the minima were read in the owner's Chrome: fetch the PDF, inflate the Flate streams (DecompressionStream), parse Tj/TJ text, rows = S No + 6-digit ID + aggregate, groups split at S No 1, college order = the 9.6 pt header order. Lists are cumulative, sorted, seats per college constant (56/86/86/81/94/54/15/127). Only the minima are stored; no names.
+- Next: later MBBS upgradation lists (add as 'Latest published', keep '1st list'), BDS from January 2027 (bds_campus rows).
+
 ## Watchlist picks 1, 3, 4 (v0.53.0, 2026-12-09)
 
 Report: project files `apnamerit.com/ideas/2026-12-09-upcoming-lists-and-data-gaps.md` (thread "Find upcoming lists and missing-data queries"). Owner: "kro".

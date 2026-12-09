@@ -163,24 +163,33 @@ function am_sc_pcollege( $atts ): string {
 		$html .= '<p>For comparison, the lowest Punjab public MBBS college closed at ' . esc_html( am_pct( $low ) ) . ' in the final ' . esc_html( (string) $py ) . ' list, ' . esc_html( number_format( round( $low, 2 ) - round( (float) $row['closing'], 2 ), 2 ) ) . ' points above ' . esc_html( $short ) . '. All colleges are on the <a href="' . esc_url( home_url( '/mdcat-merit-list/' ) ) . '">MDCAT merit list</a>.</p>';
 	}
 
-	// 5. MDCAT needed (PM&DC formula, from the UHS data; NUMS uses the same weights).
+	// 5. MDCAT needed (the university's own formula: UHS = PM&DC MDCAT out of 180, NUMS = NUMS MDCAT out of 200).
 	$f     = ! empty( $uni['formulas'] ) ? $uni : am_uni( 'uhs' );
-	$floor = (int) ceil( 0.55 * 180 - 1e-9 ); // MBBS pass mark 55% (Punjab admission policy 2026-27, para 3; PM&DC)
+	$mpart = array();
+	foreach ( (array) ( $f['formulas'][0]['parts'] ?? array() ) as $p ) {
+		if ( 'mdcat' === ( $p['key'] ?? '' ) ) {
+			$mpart = $p;
+		}
+	}
+	$mtot  = (int) ( $mpart['total'] ?? 180 );
+	$test  = (string) ( $mpart['label'] ?? 'MDCAT' );
+	$calc  = (string) ( $f['calculator_path'] ?? '/mdcat-aggregate-calculator/' );
+	$floor = (int) ceil( 0.55 * $mtot - 1e-9 ); // MBBS pass mark 55% (Punjab admission policy 2026-27, para 3; PM&DC; NUMS 2026-27 notice)
 	$rows  = '';
 	$low   = false;
 	foreach ( array( 900, 1000, 1050 ) as $m ) {
 		$need  = am_college_mdcat_needed( $f, (float) $row['closing'], (float) $m );
-		$txt   = $need ? 'about ' . $need . ' / 180' : 'not reachable';
+		$txt   = $need ? 'about ' . $need . ' / ' . $mtot : 'not reachable';
 		if ( $need && $need < $floor ) {
-			$txt = $floor . ' / 180 (pass mark; ' . $need . ' reaches the aggregate)';
+			$txt = $floor . ' / ' . $mtot . ' (pass mark; ' . $need . ' reaches the aggregate)';
 			$low = true;
 		}
 		$rows .= '<tr><th scope="row">' . esc_html( $m . ' / 1100' ) . '</th><td>' . esc_html( $txt ) . '</td></tr>';
 	}
-	$html .= '<h2>MDCAT marks needed for ' . esc_html( $short ) . '</h2><p>The MDCAT score that would have reached ' . esc_html( am_pct( $row['closing'] ) ) . ' (the ' . esc_html( $list . ' ' . $year ) . ' closing merit) with the PM&amp;DC formula (50% MDCAT, 40% FSc, 10% Matric), for the same marks in FSc and Matric:</p>'
-		. '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( 'MDCAT score needed for ' . $short . ' at its ' . $year . ' closing merit' ) . '</caption><thead><tr><th scope="col">FSc and Matric</th><th scope="col">MDCAT needed</th></tr></thead><tbody>' . $rows . '</tbody></table></div>'
-		. ( $low ? '<p>Below the closing merit, the real limit is the MDCAT pass mark: at least 55% (' . $floor . '/180) for MBBS, whatever the aggregate (<a href="' . esc_url( home_url( '/mdcat-passing-marks/' ) ) . '">MDCAT passing marks</a>).</p>' : '' )
-		. '<p>Merit changes every year, so treat this as a guide. Work out your own aggregate with the <a href="' . esc_url( home_url( '/mdcat-aggregate-calculator/' ) ) . '">MDCAT aggregate calculator</a>. Private colleges set their own fee; check the college and the ' . esc_html( $us ) . ' admission notice for the current session.</p>';
+	$html .= '<h2>' . esc_html( $test . ' marks needed for ' . $short ) . '</h2><p>The ' . esc_html( $test ) . ' score that would have reached ' . esc_html( am_pct( $row['closing'] ) ) . ' (the ' . esc_html( $list . ' ' . $year ) . ' closing merit) with the ' . esc_html( $us ) . ' formula (50% ' . esc_html( $test ) . ', 40% FSc, 10% Matric), for the same marks in FSc and Matric:</p>'
+		. '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( $test . ' score needed for ' . $short . ' at its ' . $year . ' closing merit' ) . '</caption><thead><tr><th scope="col">FSc and Matric</th><th scope="col">' . esc_html( $test ) . ' needed</th></tr></thead><tbody>' . $rows . '</tbody></table></div>'
+		. ( $low ? '<p>Below the closing merit, the real limit is the ' . esc_html( $test ) . ' pass mark: at least 55% (' . $floor . '/' . $mtot . ') for MBBS, whatever the aggregate (<a href="' . esc_url( home_url( '/mdcat-passing-marks/' ) ) . '">MDCAT passing marks</a>).</p>' : '' )
+		. '<p>Merit changes every year, so treat this as a guide. Work out your own aggregate with the <a href="' . esc_url( home_url( $calc ) ) . '">' . esc_html( 'nums' === ( $uni['slug'] ?? '' ) ? 'NUMS aggregate calculator' : 'MDCAT aggregate calculator' ) . '</a>. Private colleges set their own fee; check the college and the ' . esc_html( $us ) . ' admission notice for the current session.</p>';
 
 	// 6. Other private college pages.
 	$links = am_pcollege_links_html( $uni, $campus );
