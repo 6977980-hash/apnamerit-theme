@@ -2268,7 +2268,7 @@
         },
         {
           "q": "Where does Shalamar Medical College rank among private medical colleges?",
-          "a": "3rd of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Sharif Medical College (88.70%) and FMH College of Medicine & Dentistry, Lahore (86.18%)."
+          "a": "3rd of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Sharif Medical College (88.70%) and FMH College of Medicine (86.18%)."
         },
         {
           "q": "Shalamar Medical College ka merit kitna jata hai?",
@@ -2526,7 +2526,7 @@
         },
         {
           "q": "Where does Independent Medical College rank among private medical colleges?",
-          "a": "26th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between University Medical & Dental College, Faisalabad (For Women Only) (University of Faisalabad) (68.36%) and Shahida Islam Medical College, Lodhran (67.57%)."
+          "a": "26th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between University Medical & Dental College, Faisalabad (For Women Only) (University of Faisalabad) (68.36%) and Shahida Islam Medical College (67.57%)."
         },
         {
           "q": "Independent Medical College ka merit kitna jata hai?",
@@ -2775,7 +2775,7 @@
         },
         {
           "q": "Where does Akhtar Saeed Medical College rank among private medical colleges?",
-          "a": "6th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Lahore Medical & Dental College, Lahore (83.76%) and Rahbar Medical College (79.54%)."
+          "a": "6th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Lahore Medical & Dental College (83.76%) and Rahbar Medical College (79.54%)."
         },
         {
           "q": "What was the BDS merit at Akhtar Saeed Medical College?",
@@ -2867,7 +2867,7 @@
         },
         {
           "q": "Where does Watim Medical College rank among private medical colleges?",
-          "a": "20th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Islam Medical College, Sialkot (72.34%) and Azra Naheed Medical College (Superior University), Lahore (70.94%)."
+          "a": "20th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Islam Medical College, Sialkot (72.34%) and Azra Naheed Medical College (70.94%)."
         },
         {
           "q": "What was the BDS merit at Watim Medical College?",
@@ -3066,6 +3066,798 @@
       ],
       "roman_urdu": "<p>2025 ki final UHS private list mein Aziz Fatima Medical College ka MBBS open merit <strong>76.42%</strong> par close hua. Pehli list mein yeh 83.15% tha. 2026-27 ki pehli list mein Aziz Fatima Medical College ka merit <strong>83.50%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 112/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Aziz Fatima Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/central-park/",
+      "keyword": "central park medical college merit list",
+      "title": "Central Park Medical College Merit List {season_year}: Closing Merit",
+      "description": "Central Park Medical College merit 2026-27: MBBS closed at 74.15% in the 3rd UHS private list, 75.02% in the final 2025 list. Every list and rank.",
+      "h1": "Central Park Medical College, Lahore Merit List {year:uhs}",
+      "crumb": "Central Park Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "central-park",
+      "answer": "Central Park Medical College, Lahore closed at 75.02% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 83.50% in the 1st list. It had the 14th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 82.51%, 0.99 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"central-park\"]",
+      "faq": [
+        {
+          "q": "What is the Central Park Medical College merit in 2026-27?",
+          "a": "82.51% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 83.50%). Later lists usually close lower; in 2025 the final list closed at 75.02%."
+        },
+        {
+          "q": "What was the Central Park Medical College merit in 2025?",
+          "a": "75.02% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 83.50%."
+        },
+        {
+          "q": "How much did Central Park Medical College merit drop from the 1st to the final list?",
+          "a": "8.48 points in 2025: from 83.50% in the 1st list to 75.02% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Central Park Medical College?",
+          "a": "With 1000/1100 in both FSc and Matric, about 107/180 in MDCAT reaches 75.02%, the 2025 closing merit. With 900/1100 in both, about 123/180."
+        },
+        {
+          "q": "Where does Central Park Medical College rank among private medical colleges?",
+          "a": "14th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between University College of Medicine & Dentistry, Lahore (University of Lahore) (75.94%) and Bakhtawar Amin Medical & Dental College, Multan (74.45%)."
+        },
+        {
+          "q": "Central Park Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Central Park Medical College ka MBBS open merit 75.02% par close hua. Pehli list mein yeh 83.50% tha. 2026-27 ki pehli list mein Central Park Medical College ka merit 82.51% raha."
+        },
+        {
+          "q": "Central Park Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 107/180, aur dono 900/1100 hon to taqreeban 123/180 (2025 ke merit 75.02% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Central Park Medical College ka MBBS open merit <strong>75.02%</strong> par close hua. Pehli list mein yeh 83.50% tha. 2026-27 ki pehli list mein Central Park Medical College ka merit <strong>82.51%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 107/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Central Park Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/avicenna/",
+      "keyword": "avicenna medical college merit list",
+      "title": "Avicenna Medical College Merit List {season_year}: MBBS Closing Merit",
+      "description": "Avicenna Medical College merit 2026-27: MBBS closed at 70.16% in the 3rd UHS private list, 72.40% in the final 2025 list. Every list and rank.",
+      "h1": "Avicenna Medical College, Lahore Merit List {year:uhs}",
+      "crumb": "Avicenna Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "avicenna",
+      "answer": "Avicenna Medical College, Lahore closed at 72.40% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 82.63% in the 1st list. It had the 17th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 81.44%, 1.19 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"avicenna\"]",
+      "faq": [
+        {
+          "q": "What is the Avicenna Medical College merit in 2026-27?",
+          "a": "81.44% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 82.63%). Later lists usually close lower; in 2025 the final list closed at 72.40%."
+        },
+        {
+          "q": "What was the Avicenna Medical College merit in 2025?",
+          "a": "72.40% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 82.63%."
+        },
+        {
+          "q": "How much did Avicenna Medical College merit drop from the 1st to the final list?",
+          "a": "10.23 points in 2025: from 82.63% in the 1st list to 72.40% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Avicenna Medical College?",
+          "a": "The MDCAT pass mark is the real limit: at least 99/180 (55%) for MBBS. The 2025 closing merit of 72.40% needed only about 97/180 with 1000/1100 in FSc and Matric, or 114/180 with 900/1100."
+        },
+        {
+          "q": "Where does Avicenna Medical College rank among private medical colleges?",
+          "a": "17th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Multan Medical & Dental College, Multan (73.99%) and RLKU Medical & Dental College, Lahore (72.35%)."
+        },
+        {
+          "q": "What was the BDS merit at Avicenna Medical College?",
+          "a": "65.65% in the 3rd UHS private BDS list of 2025 (Avicenna Dental College, Lahore), after 80.07% in the 1st list."
+        },
+        {
+          "q": "Avicenna Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Avicenna Medical College ka MBBS open merit 72.40% par close hua. Pehli list mein yeh 82.63% tha. 2026-27 ki pehli list mein Avicenna Medical College ka merit 81.44% raha."
+        },
+        {
+          "q": "Avicenna Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "MBBS ke liye MDCAT mein kam az kam 99/180 (55%) zaroori hain. 2025 ka merit 72.40% is se kam number par bhi pura ho jata tha."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Avicenna Medical College ka MBBS open merit <strong>72.40%</strong> par close hua. Pehli list mein yeh 82.63% tha. 2026-27 ki pehli list mein Avicenna Medical College ka merit <strong>81.44%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Avicenna Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        },
+        {
+          "label": "UHS 1st to 3rd selection lists, private BDS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/fmh/",
+      "keyword": "fmh college of medicine merit list",
+      "title": "FMH College of Medicine Merit List {season_year}: MBBS Closing Merit",
+      "description": "FMH College of Medicine merit 2026-27: MBBS closed at 84.49% in the 3rd UHS private list, 86.18% in the final 2025 list. Every list, rank and MDCAT needed.",
+      "h1": "FMH College of Medicine & Dentistry, Lahore Merit List {year:uhs}",
+      "crumb": "FMH College of Medicine merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "fmh",
+      "answer": "FMH College of Medicine & Dentistry, Lahore closed at 86.18% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 90.13% in the 1st list. It had the 4th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 89.72%, 0.41 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"fmh\"]",
+      "faq": [
+        {
+          "q": "What is the FMH College of Medicine merit in 2026-27?",
+          "a": "89.72% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 90.13%). Later lists usually close lower; in 2025 the final list closed at 86.18%."
+        },
+        {
+          "q": "What was the FMH College of Medicine merit in 2025?",
+          "a": "86.18% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 90.13%."
+        },
+        {
+          "q": "How much did FMH College of Medicine merit drop from the 1st to the final list?",
+          "a": "3.95 points in 2025: from 90.13% in the 1st list to 86.18% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for FMH College of Medicine?",
+          "a": "With 1000/1100 in both FSc and Matric, about 147/180 in MDCAT reaches 86.18%, the 2025 closing merit. With 900/1100 in both, about 163/180."
+        },
+        {
+          "q": "Where does FMH College of Medicine rank among private medical colleges?",
+          "a": "4th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Shalamar Medical College (86.34%) and Lahore Medical & Dental College (83.76%)."
+        },
+        {
+          "q": "What was the BDS merit at FMH College of Medicine?",
+          "a": "68.88% in the 3rd UHS private BDS list of 2025 (Dental Section, FMH College of Medicine & Dentistry, Lahore), after 86.18% in the 1st list."
+        },
+        {
+          "q": "FMH College of Medicine ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein FMH College of Medicine ka MBBS open merit 86.18% par close hua. Pehli list mein yeh 90.13% tha. 2026-27 ki pehli list mein FMH College of Medicine ka merit 89.72% raha."
+        },
+        {
+          "q": "FMH College of Medicine ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 147/180, aur dono 900/1100 hon to taqreeban 163/180 (2025 ke merit 86.18% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein FMH College of Medicine ka MBBS open merit <strong>86.18%</strong> par close hua. Pehli list mein yeh 90.13% tha. 2026-27 ki pehli list mein FMH College of Medicine ka merit <strong>89.72%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 147/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "FMH College of Medicine ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        },
+        {
+          "label": "UHS 1st to 3rd selection lists, private BDS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/abu-umara/",
+      "keyword": "abu umara medical college merit list",
+      "title": "Abu Umara Medical College Merit List {session:uhs}: Closing Merit",
+      "description": "Abu Umara Medical College merit 2026-27: MBBS closed at 69.77% in the 3rd UHS private list, 69.90% in the final 2025 list. Every list and rank.",
+      "h1": "Abu Umara Medical & Dental College, Lahore Merit List {year:uhs}",
+      "crumb": "Abu Umara Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "abu-umara",
+      "answer": "Abu Umara Medical & Dental College, Lahore closed at 69.90% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 80.85% in the 1st list. It had the 22nd highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 82.16%, 1.31 points higher than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"abu-umara\"]",
+      "faq": [
+        {
+          "q": "What is the Abu Umara Medical College merit in 2026-27?",
+          "a": "82.16% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 80.85%). Later lists usually close lower; in 2025 the final list closed at 69.90%."
+        },
+        {
+          "q": "What was the Abu Umara Medical College merit in 2025?",
+          "a": "69.90% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 80.85%."
+        },
+        {
+          "q": "How much did Abu Umara Medical College merit drop from the 1st to the final list?",
+          "a": "10.95 points in 2025: from 80.85% in the 1st list to 69.90% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Abu Umara Medical College?",
+          "a": "The MDCAT pass mark is the real limit: at least 99/180 (55%) for MBBS. The 2025 closing merit of 69.90% needed only about 89/180 with 1000/1100 in FSc and Matric, or 105/180 with 900/1100."
+        },
+        {
+          "q": "Where does Abu Umara Medical College rank among private medical colleges?",
+          "a": "22nd of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Azra Naheed Medical College (70.94%) and Pak Red Crescent Medical & Dental College, Lahore (69.39%)."
+        },
+        {
+          "q": "Abu Umara Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Abu Umara Medical College ka MBBS open merit 69.90% par close hua. Pehli list mein yeh 80.85% tha. 2026-27 ki pehli list mein Abu Umara Medical College ka merit 82.16% raha."
+        },
+        {
+          "q": "Abu Umara Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "MBBS ke liye MDCAT mein kam az kam 99/180 (55%) zaroori hain. 2025 ka merit 69.90% is se kam number par bhi pura ho jata tha."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Abu Umara Medical College ka MBBS open merit <strong>69.90%</strong> par close hua. Pehli list mein yeh 80.85% tha. 2026-27 ki pehli list mein Abu Umara Medical College ka merit <strong>82.16%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Abu Umara Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/lmdc/",
+      "keyword": "lahore medical & dental college merit list",
+      "title": "Lahore Medical & Dental College Merit {session:uhs}",
+      "description": "Lahore Medical & Dental College merit 2026-27: closed at 82.72% in the 3rd UHS private list, 83.76% in the final 2025 list. Every list and rank.",
+      "h1": "Lahore Medical & Dental College, Lahore Merit List {year:uhs}",
+      "crumb": "Lahore Medical & Dental College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "lmdc",
+      "answer": "Lahore Medical & Dental College, Lahore closed at 83.76% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 88.69% in the 1st list. It had the 5th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 88.65%, 0.04 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"lmdc\"]",
+      "faq": [
+        {
+          "q": "What is the Lahore Medical & Dental College merit in 2026-27?",
+          "a": "88.65% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 88.69%). Later lists usually close lower; in 2025 the final list closed at 83.76%."
+        },
+        {
+          "q": "What was the Lahore Medical & Dental College merit in 2025?",
+          "a": "83.76% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 88.69%."
+        },
+        {
+          "q": "How much did Lahore Medical & Dental College merit drop from the 1st to the final list?",
+          "a": "4.93 points in 2025: from 88.69% in the 1st list to 83.76% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Lahore Medical & Dental College?",
+          "a": "With 1000/1100 in both FSc and Matric, about 138/180 in MDCAT reaches 83.76%, the 2025 closing merit. With 900/1100 in both, about 155/180."
+        },
+        {
+          "q": "Where does Lahore Medical & Dental College rank among private medical colleges?",
+          "a": "5th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between FMH College of Medicine (86.18%) and Akhtar Saeed Medical College (82.44%)."
+        },
+        {
+          "q": "What was the BDS merit at Lahore Medical & Dental College?",
+          "a": "66.93% in the 3rd UHS private BDS list of 2025 (Dental Section, Lahore Medical & Dental College, Lahore), after 83.17% in the 1st list."
+        },
+        {
+          "q": "Lahore Medical & Dental College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Lahore Medical & Dental College ka MBBS open merit 83.76% par close hua. Pehli list mein yeh 88.69% tha. 2026-27 ki pehli list mein Lahore Medical & Dental College ka merit 88.65% raha."
+        },
+        {
+          "q": "Lahore Medical & Dental College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 138/180, aur dono 900/1100 hon to taqreeban 155/180 (2025 ke merit 83.76% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Lahore Medical & Dental College ka MBBS open merit <strong>83.76%</strong> par close hua. Pehli list mein yeh 88.69% tha. 2026-27 ki pehli list mein Lahore Medical & Dental College ka merit <strong>88.65%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 138/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Lahore Medical & Dental College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        },
+        {
+          "label": "UHS 1st to 3rd selection lists, private BDS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/sialkot-medical/",
+      "keyword": "sialkot medical college merit list",
+      "title": "Sialkot Medical College Merit List {season_year}: MBBS Closing Merit",
+      "description": "Sialkot Medical College merit 2026-27: MBBS closed at 75.72% in the 3rd UHS private list, 78.77% in the final 2025 list. Every list, rank and MDCAT needed.",
+      "h1": "Sialkot Medical College, Sialkot Merit List {year:uhs}",
+      "crumb": "Sialkot Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "sialkot-medical",
+      "answer": "Sialkot Medical College, Sialkot closed at 78.77% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 83.61% in the 1st list. It had the 9th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 81.42%, 2.19 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"sialkot-medical\"]",
+      "faq": [
+        {
+          "q": "What is the Sialkot Medical College merit in 2026-27?",
+          "a": "81.42% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 83.61%). Later lists usually close lower; in 2025 the final list closed at 78.77%."
+        },
+        {
+          "q": "What was the Sialkot Medical College merit in 2025?",
+          "a": "78.77% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 83.61%."
+        },
+        {
+          "q": "How much did Sialkot Medical College merit drop from the 1st to the final list?",
+          "a": "4.84 points in 2025: from 83.61% in the 1st list to 78.77% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Sialkot Medical College?",
+          "a": "With 1000/1100 in both FSc and Matric, about 120/180 in MDCAT reaches 78.77%, the 2025 closing merit. With 900/1100 in both, about 137/180."
+        },
+        {
+          "q": "Where does Sialkot Medical College rank among private medical colleges?",
+          "a": "9th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Rashid Latif Medical College, Lahore (79.27%) and Akhtar Saeed Medical College, Rawalpindi (76.99%)."
+        },
+        {
+          "q": "Sialkot Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Sialkot Medical College ka MBBS open merit 78.77% par close hua. Pehli list mein yeh 83.61% tha. 2026-27 ki pehli list mein Sialkot Medical College ka merit 81.42% raha."
+        },
+        {
+          "q": "Sialkot Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 120/180, aur dono 900/1100 hon to taqreeban 137/180 (2025 ke merit 78.77% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Sialkot Medical College ka MBBS open merit <strong>78.77%</strong> par close hua. Pehli list mein yeh 83.61% tha. 2026-27 ki pehli list mein Sialkot Medical College ka merit <strong>81.42%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 120/180 chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Sialkot Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/shahida-islam/",
+      "keyword": "shahida islam medical college merit list",
+      "title": "Shahida Islam Medical College Merit List {season_year}: Closing Merit",
+      "description": "Shahida Islam Medical College merit 2026-27: MBBS closed at 59.77% in the 3rd UHS private list, 67.57% in the final 2025 list. Every list and rank.",
+      "h1": "Shahida Islam Medical College, Lodhran Merit List {year:uhs}",
+      "crumb": "Shahida Islam Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "shahida-islam",
+      "answer": "Shahida Islam Medical College, Lodhran closed at 67.57% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 78.67% in the 1st list. It had the 27th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 75.79%, 2.88 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"shahida-islam\"]",
+      "faq": [
+        {
+          "q": "What is the Shahida Islam Medical College merit in 2026-27?",
+          "a": "75.79% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 78.67%). Later lists usually close lower; in 2025 the final list closed at 67.57%."
+        },
+        {
+          "q": "What was the Shahida Islam Medical College merit in 2025?",
+          "a": "67.57% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 78.67%."
+        },
+        {
+          "q": "How much did Shahida Islam Medical College merit drop from the 1st to the final list?",
+          "a": "11.10 points in 2025: from 78.67% in the 1st list to 67.57% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Shahida Islam Medical College?",
+          "a": "The MDCAT pass mark is the real limit: at least 99/180 (55%) for MBBS. The 2025 closing merit of 67.57% needed only about 80/180 with 1000/1100 in FSc and Matric, or 96/180 with 900/1100."
+        },
+        {
+          "q": "Where does Shahida Islam Medical College rank among private medical colleges?",
+          "a": "27th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Independent Medical College (68.31%) and Amna Inayat Medical College, Sheikhupura (67.13%)."
+        },
+        {
+          "q": "What was the BDS merit at Shahida Islam Medical College?",
+          "a": "55.87% in the 3rd UHS private BDS list of 2025 (Shahida Islam Dental College, Lodhran), after 75.00% in the 1st list."
+        },
+        {
+          "q": "Shahida Islam Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Shahida Islam Medical College ka MBBS open merit 67.57% par close hua. Pehli list mein yeh 78.67% tha. 2026-27 ki pehli list mein Shahida Islam Medical College ka merit 75.79% raha."
+        },
+        {
+          "q": "Shahida Islam Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "MBBS ke liye MDCAT mein kam az kam 99/180 (55%) zaroori hain. 2025 ka merit 67.57% is se kam number par bhi pura ho jata tha."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Shahida Islam Medical College ka MBBS open merit <strong>67.57%</strong> par close hua. Pehli list mein yeh 78.67% tha. 2026-27 ki pehli list mein Shahida Islam Medical College ka merit <strong>75.79%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Shahida Islam Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        },
+        {
+          "label": "UHS 1st to 3rd selection lists, private BDS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/azra-naheed/",
+      "keyword": "azra naheed medical college merit list",
+      "title": "Azra Naheed Medical College Merit List {season_year}: Closing Merit",
+      "description": "Azra Naheed Medical College merit 2026-27: MBBS closed at 68.53% in the 3rd UHS private list, 70.94% in the final 2025 list. Every list and rank.",
+      "h1": "Azra Naheed Medical College (Superior University), Lahore Merit List {year:uhs}",
+      "crumb": "Azra Naheed Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "azra-naheed",
+      "answer": "Azra Naheed Medical College (Superior University), Lahore closed at 70.94% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 81.40% in the 1st list. It had the 21st highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 80.22%, 1.18 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"azra-naheed\"]",
+      "faq": [
+        {
+          "q": "What is the Azra Naheed Medical College merit in 2026-27?",
+          "a": "80.22% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 81.40%). Later lists usually close lower; in 2025 the final list closed at 70.94%."
+        },
+        {
+          "q": "What was the Azra Naheed Medical College merit in 2025?",
+          "a": "70.94% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 81.40%."
+        },
+        {
+          "q": "How much did Azra Naheed Medical College merit drop from the 1st to the final list?",
+          "a": "10.46 points in 2025: from 81.40% in the 1st list to 70.94% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Azra Naheed Medical College?",
+          "a": "The MDCAT pass mark is the real limit: at least 99/180 (55%) for MBBS. The 2025 closing merit of 70.94% needed only about 92/180 with 1000/1100 in FSc and Matric, or 109/180 with 900/1100."
+        },
+        {
+          "q": "Where does Azra Naheed Medical College rank among private medical colleges?",
+          "a": "21st of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Watim Medical College (71.52%) and Abu Umara Medical College (69.90%)."
+        },
+        {
+          "q": "What was the BDS merit at Azra Naheed Medical College?",
+          "a": "62.52% in the 3rd UHS private BDS list of 2025 (Azra Naheed Dental College, Lahore), after 78.28% in the 1st list."
+        },
+        {
+          "q": "Azra Naheed Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein Azra Naheed Medical College ka MBBS open merit 70.94% par close hua. Pehli list mein yeh 81.40% tha. 2026-27 ki pehli list mein Azra Naheed Medical College ka merit 80.22% raha."
+        },
+        {
+          "q": "Azra Naheed Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "MBBS ke liye MDCAT mein kam az kam 99/180 (55%) zaroori hain. 2025 ka merit 70.94% is se kam number par bhi pura ho jata tha."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein Azra Naheed Medical College ka MBBS open merit <strong>70.94%</strong> par close hua. Pehli list mein yeh 81.40% tha. 2026-27 ki pehli list mein Azra Naheed Medical College ka merit <strong>80.22%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Azra Naheed Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        },
+        {
+          "label": "UHS 5th and final selection list, private MBBS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st to 5th selection lists, private MBBS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private MBBS 2025",
+          "url": "https://www.uhs.edu.pk/finalommbbsmlprivate25.php",
+          "fetched": "2026-11-05"
+        },
+        {
+          "label": "UHS 1st to 3rd selection lists, private BDS 2025",
+          "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/uhs-mbbs-admission/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/mdcat-merit-list/m-islam/",
+      "keyword": "m. islam medical college merit list",
+      "title": "M. Islam Medical College Merit List {season_year}: MBBS Closing Merit",
+      "description": "M. Islam Medical College merit 2026-27: MBBS closed at 62.88% in the 3rd UHS private list, 69.06% in the final 2025 list. Every list and rank.",
+      "h1": "M. Islam Medical College, Gujranwala Merit List {year:uhs}",
+      "crumb": "M. Islam Medical College merit",
+      "parents": [
+        "/mdcat-merit-list/private/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "m-islam",
+      "answer": "M. Islam Medical College, Gujranwala closed at 69.06% on open merit in the 5th and final 2025 UHS private MBBS selection list, after 79.43% in the 1st list. It had the 24th highest closing merit of the 33 private medical colleges in Punjab. In the 2026-27 1st list it closed at 76.25%, 3.18 points lower than the 2025 1st list.",
+      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"m-islam\"]",
+      "faq": [
+        {
+          "q": "What is the M. Islam Medical College merit in 2026-27?",
+          "a": "76.25% on open merit in the 1st UHS private MBBS selection list of 2026-27 (the 2025 1st list closed at 79.43%). Later lists usually close lower; in 2025 the final list closed at 69.06%."
+        },
+        {
+          "q": "What was the M. Islam Medical College merit in 2025?",
+          "a": "69.06% on open merit in the 5th and final UHS private MBBS selection list (2025-26 session). The 1st list closed at 79.43%."
+        },
+        {
+          "q": "How much did M. Islam Medical College merit drop from the 1st to the final list?",
+          "a": "10.37 points in 2025: from 79.43% in the 1st list to 69.06% in the 5th list."
+        },
+        {
+          "q": "How many MDCAT marks are needed for M. Islam Medical College?",
+          "a": "The MDCAT pass mark is the real limit: at least 99/180 (55%) for MBBS. The 2025 closing merit of 69.06% needed only about 85/180 with 1000/1100 in FSc and Matric, or 102/180 with 900/1100."
+        },
+        {
+          "q": "Where does M. Islam Medical College rank among private medical colleges?",
+          "a": "24th of 33 UHS Punjab private MBBS colleges by 2025 closing merit, between Pak Red Crescent Medical & Dental College, Lahore (69.39%) and University Medical & Dental College, Faisalabad (For Women Only) (University of Faisalabad) (68.36%)."
+        },
+        {
+          "q": "M. Islam Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki final UHS private list mein M. Islam Medical College ka MBBS open merit 69.06% par close hua. Pehli list mein yeh 79.43% tha. 2026-27 ki pehli list mein M. Islam Medical College ka merit 76.25% raha."
+        },
+        {
+          "q": "M. Islam Medical College ke liye MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "MBBS ke liye MDCAT mein kam az kam 99/180 (55%) zaroori hain. 2025 ka merit 69.06% is se kam number par bhi pura ho jata tha."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki final UHS private list mein M. Islam Medical College ka MBBS open merit <strong>69.06%</strong> par close hua. Pehli list mein yeh 79.43% tha. 2026-27 ki pehli list mein M. Islam Medical College ka merit <strong>76.25%</strong> raha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban 99/180 (MBBS ke liye kam az kam 55%) chahiye. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "M. Islam Medical College ka merit kitna jata hai?",
       "sources": [
         {
           "label": "UHS 1st selection list, private MBBS 2026-27 (open merit)",
@@ -6028,7 +6820,7 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
-      "updated": "2026-11-12",
+      "updated": "2026-12-09",
       "answer": "In KU's official closing list for Admissions 2027 (19 October 2026), Pharm-D closed at 84.27% (morning), BS Computer Science at 80.00%, Artificial Intelligence at 79.73% and Software Engineering at 78.82%, for candidates with at least 50 in the entrance test. BBA closed at 73.82% and BE Chemical Engineering at 63.64%.",
       "answer_source": "https://uokadmission.edu.pk/uploads/links/closing-percentages-test-based-and-pharm-d-admissions-2027-20261019144818.pdf",
       "content_file": "ku-merit-list.html",
@@ -6055,7 +6847,7 @@
         },
         {
           "q": "What is the KU evening closing percentage?",
-          "a": "Evening seats close well below morning seats. In the Admissions 2026 evening lists, BS Computer Science closed at 68.82% (morning 77.91%), Software Engineering at 62.18% and BBA at 66.82%. Pharm-D evening closed at 80.00% in 2026."
+          "a": "Evening seats close well below morning seats. In KU's Admissions 2027 evening list (8 December 2026), BS Computer Science closed at 71.81% (morning 80.00%), Software Engineering at 64.00%, BBA at 60.09% and Psychology at 56.82%. Pharm-D evening closed at 80.00%."
         },
         {
           "q": "How is the Visual Studies merit calculated at KU?",
@@ -6091,7 +6883,7 @@
         {
           "q": "KU evening program ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "Evening ka merit morning se kaafi kam hota hai. Admissions 2026 mein evening BSCS 68.82% aur BBA 66.82% par close hua, jabke morning BSCS 77.91% tha."
+          "a": "Evening ka merit morning se kaafi kam hota hai. Admissions 2027 (8 December 2026) mein evening BSCS 71.81%, BSSE 64.00% aur BBA 60.09% par close hua, jabke morning BSCS 80.00% tha."
         }
       ],
       "roman_urdu": "<p>Karachi University test-based programs mein pehle <strong>test ka minimum score</strong> (aam taur par 50) dekhti hai, phir academic percentage ke hisaab se admission deti hai. Table mein woh academic % hai jis par aakhri admission hua.</p><p>Pharm-D 84.27%, BSCS 80.00%, BSAI 79.73%, BSSE 78.82% aur BBA 73.82% par close hue. Punjab ke liye <a href=\"/pu-merit-list/\">PU merit list</a> dekhein.</p>",
@@ -7174,7 +7966,7 @@
       "path": "/merit-list/computer-science/",
       "keyword": "bs computer science merit list",
       "title": "BS Computer Science Merit List {season_year}: 6 Universities",
-      "description": "BS Computer Science closing merit at 6 universities in one table: COMSATS, PU, UET Lahore, ITU, KU and UET Taxila. Highest 88.26%, lowest 68.82%",
+      "description": "BS Computer Science closing merit at 6 universities in one table: COMSATS, PU, UET Lahore, ITU, KU and UET Taxila. Highest 88.26%, lowest 71.46%",
       "h1": "BS Computer Science Merit List {season_year}: 6 Universities Compared",
       "crumb": "BS CS merit",
       "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, highest first",
@@ -7187,7 +7979,7 @@
       "updated_from_data": true,
       "generated": true,
       "program": "computer-science",
-      "answer": "Official BS Computer Science closing merits at 6 universities: highest COMSATS (Islamabad campus, Spring intake), 88.26% in the 2025 final list; lowest KU (Main campus, Karachi, Evening), 68.82% in the 2025 test-based list. By university: COMSATS 85.00% to 88.26% (2025-2026); PU 71.88% to 87.18% (2024-2025); UET Lahore 71.46% to 85.37% (2026); ITU 81.27% (2025); KU 68.82% to 80.00% (2025-2026); UET Taxila 77.98% to 78.18% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer": "Official BS Computer Science closing merits at 6 universities: highest COMSATS (Islamabad campus, Spring intake), 88.26% in the 2025 final list; lowest UET Lahore (RCET Gujranwala, Morning), 71.46% in the 2026 4th list. By university: COMSATS 85.00% to 88.26% (2025-2026); PU 71.88% to 87.18% (2024-2025); UET Lahore 71.46% to 85.37% (2026); ITU 81.27% (2025); KU 71.81% to 80.00% (2026); UET Taxila 77.98% to 78.18% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
       "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]",
       "faq": [
@@ -7197,7 +7989,7 @@
         },
         {
           "q": "Which university has the lowest merit for BS Computer Science?",
-          "a": "KU (Main campus, Karachi, Evening): 68.82% in the 2025 test-based list. Its aggregate uses KU's own formula, so check your aggregate with the KU calculator before comparing."
+          "a": "UET Lahore (RCET Gujranwala, Morning): 71.46% in the 2026 4th list. Its aggregate uses UET Lahore's own formula, so check your aggregate with the UET Lahore calculator before comparing."
         },
         {
           "q": "What is the BS Computer Science merit at COMSATS?",
@@ -7217,7 +8009,7 @@
         },
         {
           "q": "What is the BS Computer Science merit at KU?",
-          "a": "From 80.00% at Main campus, Karachi, Morning (2026) down to 68.82% at Main campus, Karachi, Evening (2025), test score ≥ 50, test-based list."
+          "a": "From 80.00% at Main campus, Karachi, Morning (2026) down to 71.81% at Main campus, Karachi, Evening (2026), test score ≥ 50, test-based list."
         },
         {
           "q": "What is the BS Computer Science merit at UET Taxila?",
@@ -7230,15 +8022,15 @@
         {
           "q": "BS Computer Science ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "Official lists mein BS Computer Science ka closing merit 68.82% (KU) se 88.26% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+          "a": "Official lists mein BS Computer Science ka closing merit 71.46% (UET Lahore) se 88.26% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
         },
         {
           "q": "Kam merit par BS Computer Science kahan milta hai?",
           "lang": "ur-Latn",
-          "a": "Is table mein sab se kam closing merit KU (Main campus, Karachi, Evening) ka tha: 68.82% (2025). Lekin yeh KU ke apne formula par hai."
+          "a": "Is table mein sab se kam closing merit UET Lahore (RCET Gujranwala, Morning) ka tha: 71.46% (2026). Lekin yeh UET Lahore ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan BS Computer Science ka <strong>official closing merit</strong> 6 universities (COMSATS, PU, UET Lahore, ITU, KU aur UET Taxila) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 88.26% (COMSATS) aur sab se kam 68.82% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan BS Computer Science ka <strong>official closing merit</strong> 6 universities (COMSATS, PU, UET Lahore, ITU, KU aur UET Taxila) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 88.26% (COMSATS) aur sab se kam 71.46% (UET Lahore) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "BS Computer Science ka merit kitna jata hai?",
       "sources": [
         {
@@ -7282,8 +8074,8 @@
           "fetched": "2026-10-31"
         },
         {
-          "label": "University of Karachi (KU): official closing merit, 2025",
-          "url": "https://uokadmission.edu.pk/uploads/links/last-year-closing-and-this-year-fee-for-guidance-2027-20261002094627.pdf",
+          "label": "University of Karachi (KU): official closing merit, 2026",
+          "url": "https://uokadmission.edu.pk/uploads/links/ep-bs-1st-year-closing-2027-20261208161847.pdf",
           "fetched": "2026-10-31"
         }
       ],
@@ -7301,6 +8093,7 @@
         "/merit-list/artificial-intelligence/",
         "/merit-list/electrical-engineering/",
         "/merit-list/pharm-d/",
+        "/merit-list/cyber-security/",
         "/merit-list/"
       ]
     },
@@ -7308,7 +8101,7 @@
       "path": "/merit-list/software-engineering/",
       "keyword": "bs software engineering merit list",
       "title": "BS Software Engineering Merit List {season_year}: 5 Universities",
-      "description": "BS Software Engineering closing merit at 5 universities in one table: COMSATS, PU, UET Lahore, UET Taxila and KU. Highest 87.20%, lowest 62.18%",
+      "description": "BS Software Engineering closing merit at 5 universities in one table: COMSATS, PU, UET Lahore, UET Taxila and KU. Highest 87.20%, lowest 64.00%",
       "h1": "BS Software Engineering Merit List {season_year}: 5 Universities Compared",
       "crumb": "Software Engineering merit",
       "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, UET Taxila and KU, highest first",
@@ -7321,7 +8114,7 @@
       "updated_from_data": true,
       "generated": true,
       "program": "software-engineering",
-      "answer": "Official BS Software Engineering closing merits at 5 universities: highest COMSATS (Islamabad campus, Spring intake), 87.20% in the 2025 final list; lowest KU (Main campus, Karachi, Evening), 62.18% in the 2025 test-based list. By university: COMSATS 82.00% to 87.20% (2025-2026); PU 80.35% to 85.60% (2024-2025); UET Lahore 80.20% (2026); UET Taxila 79.44% (2024); KU 62.18% to 78.82% (2025-2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer": "Official BS Software Engineering closing merits at 5 universities: highest COMSATS (Islamabad campus, Spring intake), 87.20% in the 2025 final list; lowest KU (Main campus, Karachi, Evening), 64.00% in the 2026 test-based list. By university: COMSATS 82.00% to 87.20% (2025-2026); PU 80.35% to 85.60% (2024-2025); UET Lahore 80.20% (2026); UET Taxila 79.44% (2024); KU 64.00% to 78.82% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
       "content": "<p>BS Software Engineering closing merits from the official lists of COMSATS, PU, UET Lahore, UET Taxila and KU, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"software-engineering\"]",
       "faq": [
@@ -7331,7 +8124,7 @@
         },
         {
           "q": "Which university has the lowest merit for BS Software Engineering?",
-          "a": "KU (Main campus, Karachi, Evening): 62.18% in the 2025 test-based list. Its aggregate uses KU's own formula, so check your aggregate with the KU calculator before comparing."
+          "a": "KU (Main campus, Karachi, Evening): 64.00% in the 2026 test-based list. Its aggregate uses KU's own formula, so check your aggregate with the KU calculator before comparing."
         },
         {
           "q": "What is the BS Software Engineering merit at COMSATS?",
@@ -7351,7 +8144,7 @@
         },
         {
           "q": "What is the BS Software Engineering merit at KU?",
-          "a": "From 78.82% at Main campus, Karachi, Morning (2026) down to 62.18% at Main campus, Karachi, Evening (2025), test score ≥ 50, test-based list."
+          "a": "From 78.82% at Main campus, Karachi, Morning (2026) down to 64.00% at Main campus, Karachi, Evening (2026), test score ≥ 50, test-based list."
         },
         {
           "q": "Can I compare BS Software Engineering merits of different universities directly?",
@@ -7360,15 +8153,15 @@
         {
           "q": "Software Engineering ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "Official lists mein Software Engineering ka closing merit 62.18% (KU) se 87.20% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+          "a": "Official lists mein Software Engineering ka closing merit 64.00% (KU) se 87.20% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
         },
         {
           "q": "Kam merit par Software Engineering kahan milta hai?",
           "lang": "ur-Latn",
-          "a": "Is table mein sab se kam closing merit KU (Main campus, Karachi, Evening) ka tha: 62.18% (2025). Lekin yeh KU ke apne formula par hai."
+          "a": "Is table mein sab se kam closing merit KU (Main campus, Karachi, Evening) ka tha: 64.00% (2026). Lekin yeh KU ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan Software Engineering ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, UET Lahore, UET Taxila aur KU) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 87.20% (COMSATS) aur sab se kam 62.18% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan Software Engineering ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, UET Lahore, UET Taxila aur KU) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 87.20% (COMSATS) aur sab se kam 64.00% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "Software Engineering ka merit kitna jata hai?",
       "sources": [
         {
@@ -7407,8 +8200,8 @@
           "fetched": "2026-10-31"
         },
         {
-          "label": "University of Karachi (KU): official closing merit, 2025",
-          "url": "https://uokadmission.edu.pk/uploads/links/last-year-closing-and-this-year-fee-for-guidance-2027-20261002094627.pdf",
+          "label": "University of Karachi (KU): official closing merit, 2026",
+          "url": "https://uokadmission.edu.pk/uploads/links/ep-bs-1st-year-closing-2027-20261208161847.pdf",
           "fetched": "2026-10-31"
         }
       ],
@@ -7425,6 +8218,7 @@
         "/merit-list/artificial-intelligence/",
         "/merit-list/electrical-engineering/",
         "/merit-list/pharm-d/",
+        "/merit-list/cyber-security/",
         "/merit-list/"
       ]
     },
@@ -7534,6 +8328,7 @@
         "/merit-list/software-engineering/",
         "/merit-list/electrical-engineering/",
         "/merit-list/pharm-d/",
+        "/merit-list/cyber-security/",
         "/merit-list/"
       ]
     },
@@ -7633,6 +8428,7 @@
         "/merit-list/software-engineering/",
         "/merit-list/artificial-intelligence/",
         "/merit-list/pharm-d/",
+        "/merit-list/cyber-security/",
         "/merit-list/"
       ]
     },
@@ -7722,6 +8518,97 @@
         "/merit-list/software-engineering/",
         "/merit-list/artificial-intelligence/",
         "/merit-list/electrical-engineering/",
+        "/merit-list/cyber-security/",
+        "/merit-list/"
+      ]
+    },
+    {
+      "path": "/merit-list/cyber-security/",
+      "keyword": "bs cyber security merit list",
+      "title": "BS Cyber Security Merit List {season_year}: COMSATS, UET Lahore, PU",
+      "description": "BS Cyber Security closing merit at 3 universities in one table: COMSATS, UET Lahore and PU. Highest 86.74%, lowest 74.38%. Official lists only.",
+      "h1": "BS Cyber Security Merit List {season_year}: 3 Universities Compared",
+      "crumb": "Cyber Security merit",
+      "subtitle": "Official closing merits of COMSATS, UET Lahore and PU, highest first",
+      "parents": [
+        "/merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-12-03",
+      "updated_from_data": true,
+      "generated": true,
+      "program": "cyber-security",
+      "answer": "Official BS Cyber Security closing merits at 3 universities: highest COMSATS (Islamabad campus, Spring intake), 86.74% in the 2025 final list; lowest UET Lahore (Faisalabad, Morning), 74.38% in the 2026 4th list. By university: COMSATS 86.74% (2025); UET Lahore 74.38% to 85.60% (2026); PU 78.72% (2025). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
+      "content": "<p>BS Cyber Security closing merits from the official lists of COMSATS, UET Lahore and PU, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"cyber-security\"]",
+      "faq": [
+        {
+          "q": "Which university has the highest merit for BS Cyber Security?",
+          "a": "COMSATS (Islamabad campus, Spring intake): 86.74% in the 2025 final list. Among the universities with official closing merits on this page, it was the hardest BS Cyber Security seat to get."
+        },
+        {
+          "q": "Which university has the lowest merit for BS Cyber Security?",
+          "a": "UET Lahore (Faisalabad, Morning): 74.38% in the 2026 4th list. Its aggregate uses UET Lahore's own formula, so check your aggregate with the UET Lahore calculator before comparing."
+        },
+        {
+          "q": "What is the BS Cyber Security merit at COMSATS?",
+          "a": "86.74% at Islamabad campus, Spring intake in the 2025 final list (open merit)."
+        },
+        {
+          "q": "What is the BS Cyber Security merit at UET Lahore?",
+          "a": "From 85.60% at Lahore (main), Morning (2026) down to 74.38% at Faisalabad, Morning (2026), A1 open merit, 4th list."
+        },
+        {
+          "q": "What is the BS Cyber Security merit at PU?",
+          "a": "78.72% at Lahore, Evening / Replica / Self-support in the 2025 last merit list (open merit)."
+        },
+        {
+          "q": "Can I compare BS Cyber Security merits of different universities directly?",
+          "a": "Not one to one. Each university has its own formula: UET uses ECAT 33%, FSc 50% and Matric 17%; COMSATS uses NTS NAT 50%, FSc 40% and Matric 10%; KU ranks by Intermediate marks after its entrance test. The same marks give a different aggregate at each, so work out your aggregate for each university and compare it with that university's row."
+        },
+        {
+          "q": "Cyber Security ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "Official lists mein Cyber Security ka closing merit 74.38% (UET Lahore) se 86.74% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+        },
+        {
+          "q": "Kam merit par Cyber Security kahan milta hai?",
+          "lang": "ur-Latn",
+          "a": "Is table mein sab se kam closing merit UET Lahore (Faisalabad, Morning) ka tha: 74.38% (2026). Lekin yeh UET Lahore ke apne formula par hai."
+        }
+      ],
+      "roman_urdu": "<p>Yahan Cyber Security ka <strong>official closing merit</strong> 3 universities (COMSATS, UET Lahore aur PU) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 86.74% (COMSATS) aur sab se kam 74.38% (UET Lahore) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "ru_heading": "Cyber Security ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "COMSATS, Islamabad campus: Spring 2025 Undergraduate Closing Merits (Admission Office)",
+          "url": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "UET Lahore, Merit List No. 4, Undergraduate Fall 2026: closing merit report",
+          "url": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
+          "fetched": "2026-11-02"
+        },
+        {
+          "label": "PU, Undergraduate Programs Merit of Last Year 2025 (basic criteria and closing merit)",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/comsats-merit-list/",
+        "/uet-merit-list/",
+        "/pu-merit-list/",
+        "/aggregate-calculator/",
+        "/predictor/",
+        "/compare/",
+        "/merit-list/computer-science/",
+        "/merit-list/software-engineering/",
+        "/merit-list/artificial-intelligence/",
+        "/merit-list/electrical-engineering/",
+        "/merit-list/pharm-d/",
         "/merit-list/"
       ]
     },

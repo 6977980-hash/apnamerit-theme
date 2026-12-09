@@ -2,6 +2,14 @@
 
 
 
+## Watchlist picks 1, 3, 4 (v0.53.0, 2026-12-09)
+
+Report: project files `apnamerit.com/ideas/2026-12-09-upcoming-lists-and-data-gaps.md` (thread "Find upcoming lists and missing-data queries"). Owner: "kro".
+- KU evening Admissions 2027 closing (8 Dec 2026, uokadmission.edu.pk/links "EP BS 1ST YEAR CLOSING 2027") in ku.json; S/P and BS 3rd year evening not stored.
+- 9 more UHS private college pages via `private_colleges` + `scripts/college_pages.py` + `scripts/og.py`. Margalla (dental only, 19 GSC impr) not built: `build_private` needs an MBBS campus; a BDS-only page needs code.
+- `/merit-list/cyber-security/` via data/programs.json + `scripts/program_pages.py`.
+- Watches: NUMS 2026-27 (provisional 10 Dec, 1st MBBS selection 17 Dec, 1st BDS 21 Jan; numspak.edu.pk 403 to container), COMSATS Spring 2027 UG lists (Isb 6 Jan, Lahore 15 Jan, Attock/Wah 19 Jan, Abbottabad/Vehari 20 Jan, Sahiwal 25 Jan).
+
 ## GSC audit #4 P0 (v0.51.0, 2026-12-06)
 
 Report: project files `apnamerit.com/gsc/gsc-audit-2026-12-06.md`. Owner approved P0 ("kro").

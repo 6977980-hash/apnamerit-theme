@@ -6,6 +6,7 @@
     {"slug": "software-engineering", "name": "BS Software Engineering", "short": "Software Engineering", "ru": "Software Engineering", "match": "^(BS |BSc )?Software Engineering\\b"},
     {"slug": "artificial-intelligence", "name": "BS Artificial Intelligence", "short": "BS AI", "ru": "BS AI", "match": "^(BS |BSc )?Artificial Intelligence\\b"},
     {"slug": "electrical-engineering", "name": "Electrical Engineering", "short": "Electrical Engineering", "ru": "Electrical Engineering", "match": "^(BS |BSc )?Electrical Engineering\\b"},
-    {"slug": "pharm-d", "name": "Pharm-D", "short": "Pharm-D", "ru": "Pharm-D", "match": "Pharm[- .]?D\\b|Doctor of Pharmacy"}
+    {"slug": "pharm-d", "name": "Pharm-D", "short": "Pharm-D", "ru": "Pharm-D", "match": "Pharm[- .]?D\\b|Doctor of Pharmacy"},
+    {"slug": "cyber-security", "name": "BS Cyber Security", "short": "Cyber Security", "ru": "Cyber Security", "match": "^(BS |BSc )?Cyber ?Security\\b"}
   ]
 }

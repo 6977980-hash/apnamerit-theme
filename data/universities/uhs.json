@@ -130,6 +130,56 @@
    "slug": "aziz-fatima",
    "short": "Aziz Fatima Medical College",
    "path": "/mdcat-merit-list/aziz-fatima/"
+  },
+  "Central Park Medical College, Lahore": {
+   "slug": "central-park",
+   "short": "Central Park Medical College",
+   "path": "/mdcat-merit-list/central-park/"
+  },
+  "Avicenna Medical College, Lahore": {
+   "slug": "avicenna",
+   "short": "Avicenna Medical College",
+   "path": "/mdcat-merit-list/avicenna/",
+   "bds_campus": "Avicenna Dental College, Lahore"
+  },
+  "FMH College of Medicine & Dentistry, Lahore": {
+   "slug": "fmh",
+   "short": "FMH College of Medicine",
+   "path": "/mdcat-merit-list/fmh/",
+   "bds_campus": "Dental Section, FMH College of Medicine & Dentistry, Lahore"
+  },
+  "Abu Umara Medical & Dental College, Lahore": {
+   "slug": "abu-umara",
+   "short": "Abu Umara Medical College",
+   "path": "/mdcat-merit-list/abu-umara/"
+  },
+  "Lahore Medical & Dental College, Lahore": {
+   "slug": "lmdc",
+   "short": "Lahore Medical & Dental College",
+   "path": "/mdcat-merit-list/lmdc/",
+   "bds_campus": "Dental Section, Lahore Medical & Dental College, Lahore"
+  },
+  "Sialkot Medical College, Sialkot": {
+   "slug": "sialkot-medical",
+   "short": "Sialkot Medical College",
+   "path": "/mdcat-merit-list/sialkot-medical/"
+  },
+  "Shahida Islam Medical College, Lodhran": {
+   "slug": "shahida-islam",
+   "short": "Shahida Islam Medical College",
+   "path": "/mdcat-merit-list/shahida-islam/",
+   "bds_campus": "Shahida Islam Dental College, Lodhran"
+  },
+  "Azra Naheed Medical College (Superior University), Lahore": {
+   "slug": "azra-naheed",
+   "short": "Azra Naheed Medical College",
+   "path": "/mdcat-merit-list/azra-naheed/",
+   "bds_campus": "Azra Naheed Dental College, Lahore"
+  },
+  "M. Islam Medical College, Gujranwala": {
+   "slug": "m-islam",
+   "short": "M. Islam Medical College",
+   "path": "/mdcat-merit-list/m-islam/"
   }
  },
  "colleges": {

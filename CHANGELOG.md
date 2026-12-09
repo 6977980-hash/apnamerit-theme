@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.53.0 (2026-12-09)
+
+- KU Admissions 2027 BS 1st year evening closing (official EP closing list of 8 Dec 2026): 16 open merit rows (category K) + BSCS 71.81% / BSSE 64.00% test-based, year 2026, shift Evening. KU page evening section, FAQ and calendar status updated.
+- Nine UHS private college pages from rows already in uhs.json: central-park, avicenna, fmh, abu-umara, lmdc, sialkot-medical, shahida-islam, azra-naheed, m-islam (2025 finals re-verified on uhs.edu.pk 5th private list). OG images added.
+- Program page /merit-list/cyber-security/ (COMSATS, UET Lahore, PU), linked from /merit-list/.
+
 ## 0.52.0 (2026-12-06)
 
 - College pages /mdcat-merit-list/watim/, /mdcat-merit-list/sharif/, /mdcat-merit-list/aziz-fatima/ (UHS private, 2025 five lists + 2026-27 lists 1-3) and /nums-merit-list/cmh-bahawalpur/ (NUMS 2025-26 and 2024-25), from rows already in uhs.json/nums.json; 2025 finals re-verified on uhs.edu.pk (88.70%, 71.52%, 76.42%) and the NUMS CMH Bahawalpur 6th list PDF (84.80%). OG images added.
