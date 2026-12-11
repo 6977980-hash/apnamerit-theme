@@ -480,7 +480,13 @@ def main() -> int:
     pages = data["pages"]
     nums = json.loads(NUMS.read_text(encoding="utf-8"))
     want = build(uhs) + build_private(uhs, uhs) + build_bds(uhs) + build_private(nums, uhs)
+    profiles = json.loads((ROOT / "data/college_profiles.json").read_text(encoding="utf-8"))
     for p in want:
+        prof = profiles.get(p["college"], {})
+        if prof:  # AdSense review 2026-12-10: hand-written college facts, their FAQ and sources
+            ru_at = next((i for i, q in enumerate(p["faq"]) if q.get("lang") == "ur-Latn"), len(p["faq"]))
+            p["faq"][ru_at:ru_at] = [q for q in prof.get("faq", []) if q not in p["faq"]]
+            p["sources"] += [s for s in prof.get("sources", []) if s["url"] not in {x["url"] for x in p["sources"]}]
         # AdSense review 2026-12-10 (low value content): the Roman Urdu section under ru_heading already
         # gives these two answers, so they are not repeated in the FAQ.
         # The FAQ keeps the Roman Urdu merit answer; the Roman Urdu section now answers the marks

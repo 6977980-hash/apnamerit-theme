@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.60.0 (2026-12-11)
+
+AdSense "Low value content" P1, college pages.
+- data/college_profiles.json: hand-written "About <college>" text for all 46 college pages: teaching hospitals (PM&DC list of recognised institutes with attached hospitals, 7 Nov 2025), PM&DC seat allocation (and the UHS 2026-27 seat table where it differs), Queens (UHS corrigendum, LHC order) and Watim (PM&DC court-order note), and what the lists show for that college (same-stage 2026-27 vs 2025, list-to-list fall). Each entry has its own FAQ and sources, merged into pages.json by scripts/college_pages.py.
+- inc/college-about.php: renders the section on [am_college] and [am_pcollege] pages; adds a live "newest list vs same list last year" line once UHS publishes a list newer than the text's `as_of`.
+- BDS-only college page links heading.
+
 ## 0.59.0 (2026-12-11)
 
 AdSense "Low value content" P0 (review 2026-12-10; owner picked P0+P1+P2).

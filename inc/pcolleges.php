@@ -149,6 +149,9 @@ function am_sc_pcollege( $atts ): string {
 		}
 	}
 
+	// About the college (AdSense review 2026-12-10): hand-written, sourced (data/college_profiles.json).
+	$html .= am_college_about_html( $uni, (string) ( $meta['slug'] ?? '' ), $campus, $short, $prog );
+
 	// 4. Rank among the university's private colleges.
 	$names = array_keys( $all );
 	$pos   = (int) array_search( $campus, $names, true );
@@ -204,7 +207,7 @@ function am_sc_pcollege( $atts ): string {
 	// closing merit instead of every college; the hubs link all of them).
 	$links = am_pcollege_links_html( $uni, $campus );
 	if ( $links ) {
-		$html .= '<h2>Private colleges with a similar merit</h2>' . $links;
+		$html .= '<h2>' . ( 'BDS' === $pw ? 'Private medical college pages' : 'Private colleges with a similar merit' ) . '</h2>' . $links;
 	}
 	return $html;
 }

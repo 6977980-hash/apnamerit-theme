@@ -1,0 +1,1118 @@
+{
+ "_note": "Hand-written 'About' section per college page (AdSense review 2026-12-10). Facts only from the sources listed with each entry; merit figures quoted as of the list in as_of. Rendered by inc/college-about.php; FAQ and sources merged by scripts/college_pages.py.",
+ "checked": "2026-12-11",
+ "kemu": {
+  "about": "<p>KEMU is a university in its own right, King Edward Medical University at Nila Gumbad in central Lahore, and its MBBS college is the one Punjab students rank first. Its own teaching hospital is <strong>Mayo Hospital</strong>. PM&amp;DC's list of recognised institutes also names Lady Willingdon, Lady Aitchison, Said Mitha, Mian Munshi (DHQ Teaching) and Nawaz Sharif hospitals as affiliated teaching sites, so clinical years are spread over six Lahore hospitals.</p><p>PM&amp;DC lists KEMU with 350 MBBS seats, the same total as the UHS 2026-27 seat table. In every public list we hold it closes highest, and it barely moves inside a season: in 2025 it went from 94.92% in the 1st list to 94.87% after 13 lists. If KEMU is your first preference, plan on the 1st-list figure, not on seats opening later.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is KEMU attached to?",
+    "a": "Mayo Hospital, Lahore is KEMU's own teaching hospital. PM&DC also lists Lady Willingdon, Lady Aitchison, Said Mitha, Mian Munshi and Nawaz Sharif hospitals as affiliated."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "aimc": {
+  "about": "<p>Allama Iqbal Medical College sits on Allama Shabbir Ahmad Usmani Road in Lahore, and its teaching hospital is <strong>Jinnah Hospital</strong>, which PM&amp;DC lists as the college's own. Unlike KEMU or RMC, AIMC trains in one large hospital rather than a group of them.</p><p>The seat count needs care: PM&amp;DC's recognised-college list shows 250 MBBS seats, while the UHS 2026-27 seat table allocates 325 (UHS marks some seats as subject to PM&amp;DC approval). AIMC has been the 2nd highest public college in 2024, 2025 and the 2026-27 lists so far, a step behind KEMU and ahead of SIMS.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is AIMC attached to?",
+    "a": "Jinnah Hospital, Lahore, listed by PM&DC as AIMC's own teaching hospital."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "sims": {
+  "about": "<p>Services Institute of Medical Sciences is built around <strong>Services Hospital</strong> on Jail Road, Lahore, which PM&amp;DC lists as its own and only teaching hospital.</p><p>PM&amp;DC lists 250 MBBS seats for SIMS; the UHS 2026-27 seat table allocates 270. SIMS has closed 3rd among public colleges in each year we hold. Its 2025 merit fell only 0.04 points from the 1st to the 13th list, so students who miss SIMS in the 1st list rarely get it later.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is SIMS attached to?",
+    "a": "Services Hospital, Jail Road, Lahore (PM&DC lists it as the college's own hospital)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "nishtar": {
+  "about": "<p>Nishtar Medical College on Nishtar Road, Multan, trains at <strong>Nishtar Hospital</strong> (its own teaching hospital in the PM&amp;DC list). It is the only college outside Lahore in the public top four of 2024 and 2025.</p><p>PM&amp;DC and the UHS 2026-27 seat table both give Nishtar 350 MBBS seats, among the largest intakes in Punjab. In the 2026-27 1st list it closed at 94.19%, almost exactly its 2025 1st-list figure (94.20%), so Multan students can read last year's numbers as a close guide.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Nishtar Medical College attached to?",
+    "a": "Nishtar Hospital, Multan, its own teaching hospital (PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "amc": {
+  "about": "<p>Ameer-ud-Din Medical College is the undergraduate college of the Postgraduate Medical Institute (PGMI) and is housed in <strong>Lahore General Hospital</strong>, which PM&amp;DC lists as its own teaching hospital. Students therefore train in a hospital that also runs postgraduate training.</p><p>PM&amp;DC shows 150 MBBS seats; the UHS 2026-27 seat table allocates 160. AMC and RMC swap places from year to year: AMC was 6th in 2024 and 5th in 2025, with both colleges within 0.1 points of each other.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Ameer-ud-Din Medical College attached to?",
+    "a": "Lahore General Hospital (PGMI), listed by PM&DC as its own hospital."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "rmc": {
+  "about": "<p>Rawalpindi Medical College is the only public MBBS college in the Rawalpindi-Islamabad area that admits through UHS. PM&amp;DC lists three teaching hospitals as its own: <strong>Holy Family Hospital</strong> (where the college's teaching block is), <strong>Benazir Bhutto Hospital</strong> and <strong>Rawalpindi Teaching Hospital (DHQ)</strong>.</p><p>RMC has 350 MBBS seats in both the PM&amp;DC list and the UHS 2026-27 seat table. In the 2026-27 1st list it closed at 94.01%, above Ameer-ud-Din and only behind the four colleges above it, a little higher than its 2025 1st list (94.00%).</p>",
+  "faq": [
+   {
+    "q": "Which hospitals is RMC attached to?",
+    "a": "Holy Family Hospital, Benazir Bhutto Hospital and Rawalpindi Teaching Hospital (DHQ), all listed by PM&DC as RMC's own."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "fjmc": {
+  "about": "<p>Fatima Jinnah Medical College on Queens Road, Lahore, is part of Fatima Jinnah Medical University and admits women only. Its clinical training is at <strong>Sir Ganga Ram Hospital</strong>, with Government Teaching Hospital Shahdara and Government Mozang Teaching Hospital as further affiliated sites (PM&amp;DC list).</p><p>FJMC has 300 MBBS seats in the PM&amp;DC list and the UHS 2026-27 seat table. It closes below the four mixed-gender Lahore public colleges: 93.81% in the final 2025 list, 7th in Punjab.</p>",
+  "faq": [
+   {
+    "q": "Is FJMC only for girls?",
+    "a": "Yes. Fatima Jinnah Medical College (Fatima Jinnah Medical University) admits female students only. Its teaching hospital is Sir Ganga Ram Hospital, Lahore."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "pmc": {
+  "about": "<p>Punjab Medical College on Sargodha Road, Faisalabad, trains at <strong>Allied Hospital</strong> and the <strong>DHQ Hospital</strong> on Mall Road, both listed by PM&amp;DC as the college's own. It is the only public MBBS college in Faisalabad.</p><p>PMC has 350 MBBS seats (PM&amp;DC list and UHS 2026-27 seat table). In 2025 it closed 0.02 points below FJMC; in the 2026-27 1st list the two were level at 93.71%. For a Faisalabad student the practical question is usually PMC versus a Lahore college, and the gap is small.</p>",
+  "faq": [
+   {
+    "q": "Which hospitals is Punjab Medical College attached to?",
+    "a": "Allied Hospital and DHQ Hospital, Faisalabad (both own hospitals, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "qamc": {
+  "about": "<p>Quaid-e-Azam Medical College is in the <strong>Bahawal Victoria Hospital</strong> complex on Circular Road, Bahawalpur; BVH is its own teaching hospital in the PM&amp;DC list.</p><p>QAMC is one of four Punjab public colleges with 350 MBBS seats (PM&amp;DC and UHS 2026-27). Its closing merit has stayed in the middle of the table, 9th in both 2024 and 2025. In the 2026-27 1st list it closed 0.25 points below its 2025 1st list.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is QAMC attached to?",
+    "a": "Bahawal Victoria Hospital, Bahawalpur (own teaching hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "gmc": {
+  "about": "<p>Gujranwala Medical College, Satellite Town, trains at <strong>Gujranwala Teaching Hospital (DHQ)</strong>, which PM&amp;DC lists as an affiliated (not college-owned) hospital.</p><p>PM&amp;DC lists 150 MBBS seats; the UHS 2026-27 seat table allocates 170. GMC was 10th of 17 in 2024 and 2025, and its 2026-27 1st list (93.50%) was 0.29 points below the 2025 1st list, the same drop as D.G. Khan.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Gujranwala Medical College attached to?",
+    "a": "Gujranwala Teaching Hospital (DHQ), affiliated (PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "slmc": {
+  "about": "<p>Sahiwal Medical College trains at <strong>Sahiwal Teaching Hospital (DHQ)</strong> and <strong>Government Haji Qayyum Hospital</strong>, both listed by PM&amp;DC as its own.</p><p>PM&amp;DC shows 150 MBBS seats; the UHS 2026-27 seat table allocates 170. Sahiwal closed 11th of 17 in 2025, just 0.01 points below Gujranwala, so the two are effectively the same merit.</p>",
+  "faq": [
+   {
+    "q": "Which hospitals is Sahiwal Medical College attached to?",
+    "a": "Sahiwal Teaching Hospital (DHQ) and Government Haji Qayyum Hospital, Sahiwal (PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "kmsmc": {
+  "about": "<p>Khawaja Muhammad Safdar Medical College on Commissioner Road, Sialkot, trains at <strong>Allama Iqbal Memorial Hospital</strong> and <strong>Sardar Begum Hospital</strong>; PM&amp;DC lists both as affiliated hospitals.</p><p>PM&amp;DC shows 150 MBBS seats; the UHS 2026-27 seat table allocates 140, of which 115 are open merit. KMSMC was 12th of 17 in 2025. Sialkot students also see Islam Medical College and Sialkot Medical College (both private) in the same city.</p>",
+  "faq": [
+   {
+    "q": "Which hospitals is KMSMC attached to?",
+    "a": "Allama Iqbal Memorial Hospital and Sardar Begum Hospital, Sialkot (affiliated, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "nsmc": {
+  "about": "<p>Nawaz Sharif Medical College is on the Hafiz Hayat campus of the University of Gujrat. Its teaching hospital is <strong>Aziz Bhatti Shaheed Hospital (DHQ)</strong> on Bhimber Road, listed by PM&amp;DC as its own.</p><p>It is the smallest public college on this site: PM&amp;DC lists 50 MBBS seats and the UHS 2026-27 seat table 61 (49 open merit). Fewer seats mean one or two students can move the closing merit, yet NSMC has stayed 13th in both 2024 and 2025.</p>",
+  "faq": [
+   {
+    "q": "How many seats does Nawaz Sharif Medical College have?",
+    "a": "61 MBBS seats in the UHS 2026-27 seat table, 49 of them open merit; PM&DC's list shows 50."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "smc": {
+  "about": "<p>Sargodha Medical College, Johar Block on University Road, trains at <strong>Dr. Faisal Masood Teaching Hospital (DHQ)</strong>, its own hospital in the PM&amp;DC list.</p><p>PM&amp;DC shows 150 MBBS seats; the UHS 2026-27 seat table allocates 145 (120 open merit). SMC closed 14th of 17 in 2025 at 93.59%, only 0.01 points below Nawaz Sharif Medical College.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Sargodha Medical College attached to?",
+    "a": "Dr. Faisal Masood Teaching Hospital (DHQ), Sargodha (PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "szmc": {
+  "about": "<p>Sheikh Zayed Medical College trains at <strong>Shaikh Zayed Hospital, Rahim Yar Khan</strong>, listed by PM&amp;DC as its own. Do not confuse it with Shaikh Khalifa Bin Zayed Al-Nahyan Medical &amp; Dental College in Lahore, a different college.</p><p>PM&amp;DC lists 200 MBBS seats; the UHS 2026-27 seat table allocates 210, of which 180 are open merit (the rest are reserved categories). SZMC closed 15th of 17 in 2025.</p>",
+  "faq": [
+   {
+    "q": "Is Sheikh Zayed Medical College in Lahore?",
+    "a": "No. Sheikh Zayed Medical College (SZMC) is in Rahim Yar Khan, attached to Shaikh Zayed Hospital there. The Lahore college with a similar name is Shaikh Khalifa Bin Zayed Al-Nahyan Medical & Dental College."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "dgmc": {
+  "about": "<p>D.G. Khan Medical College trains at <strong>Allama Iqbal Teaching Hospital (DHQ)</strong>, Dera Ghazi Khan, its own hospital in the PM&amp;DC list.</p><p>PM&amp;DC and UHS both give it 150 MBBS seats; 115 are open merit in the 2026-27 seat table, a smaller open share than most colleges because more seats go to reserved categories. DGMC closed 16th of 17 in 2025, 0.02 points above Narowal.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is D.G. Khan Medical College attached to?",
+    "a": "Allama Iqbal Teaching Hospital (DHQ), Dera Ghazi Khan (PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "narowal": {
+  "about": "<p>Narowal Medical College trains at the <strong>DHQ Hospital, Narowal</strong> (its own), with THQ Teaching Hospitals at Shakargarh and Zafarwal as affiliated sites (PM&amp;DC list).</p><p>It has 100 MBBS seats (PM&amp;DC and UHS 2026-27), 99 of them open merit. Narowal was the lowest-closing public college in 2024 and 2025. In 2026-27 two new public colleges (Mianwali and Mandi Bahauddin) closed below it in the 1st list, so it is no longer the last seat in Punjab.</p>",
+  "faq": [
+   {
+    "q": "Which hospitals is Narowal Medical College attached to?",
+    "a": "DHQ Hospital Narowal (own), plus THQ Teaching Hospitals Shakargarh and Zafarwal (affiliated), per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Public medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PublicMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "al-aleem": {
+  "about": "<p>Al-Aleem Medical College is in the Gulab Devi Education Complex on Ferozepur Road, Lahore. Its own teaching hospital is <strong>Gulab Devi Teaching Hospital</strong> (PM&amp;DC list). PM&amp;DC allows it 150 MBBS seats a year.</p><p>It is the hardest private seat in Punjab, and the steadiest: in 2025 its closing merit fell only 1.87 points from the 1st to the 5th list, the smallest drop of all 33 private colleges (the median college fell about 10 points). Waiting for a later list helps much less here than at most private colleges.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Al-Aleem Medical College attached to?",
+    "a": "Gulab Devi Teaching Hospital, Ferozepur Road, Lahore (own hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "shalamar": {
+  "about": "<p>Shalamar Medical &amp; Dental College is on Shalamar Link Road, Lahore, next to its own <strong>Shalamar Hospital</strong>; PM&amp;DC also lists Fauji Foundation Hospital, Lahore as an affiliated teaching hospital. It has 150 MBBS seats in the PM&amp;DC list.</p><p>Shalamar is one of only three private colleges that are running <em>higher</em> in 2026-27 than at the same point last year (3rd list 87.88% against 87.18% in 2025). Its 1st list of 2026-27 (91.48%) was also above Sharif's, which closed higher than Shalamar in 2025.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Shalamar Medical College attached to?",
+    "a": "Shalamar Hospital, Lahore (own) and Fauji Foundation Hospital, Lahore (affiliated), per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "rahbar": {
+  "about": "<p>Rahbar Medical &amp; Dental College, Lahore, trains at <strong>Punjab Rangers Teaching Hospital</strong>, listed by PM&amp;DC as its own. It has 150 MBBS seats, and its dental wing (Rahbar College of Dentistry) admits BDS students through the same UHS private lists.</p><p>Rahbar closed 7th of 33 private colleges in 2025 (79.54%). In 2026-27 it is running lower: its 3rd list closed at 75.85%, 4.72 points below the 2025 3rd list, a bigger fall than most colleges ranked near it.</p>",
+  "faq": [
+   {
+    "q": "Does Rahbar Medical College offer BDS?",
+    "a": "Yes. Rahbar College of Dentistry, Lahore admits BDS students through the UHS private-sector lists; both share Punjab Rangers Teaching Hospital (PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "continental": {
+  "about": "<p>Continental Medical College is at 2-Civic Centre, Township, Lahore. Its own teaching hospital is <strong>Hayat Memorial Teaching Hospital</strong> in DHA, Lahore (PM&amp;DC list). PM&amp;DC allows it 100 MBBS seats, fewer than most Lahore private colleges, which have 150.</p><p>The 2026-27 season is running clearly lower here: the 3rd list closed at 70.98%, against 77.94% at the same stage of 2025, a 6.96-point gap. Its 1st list was also 4.16 points lower than in 2025, the largest 1st-list fall among the Lahore private colleges on this site.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Continental Medical College attached to?",
+    "a": "Hayat Memorial Teaching Hospital, DHA, Lahore (own hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "independent": {
+  "about": "<p>Independent Medical College, Faisalabad, trains at its own <strong>Independent University Hospital</strong> (PM&amp;DC list) and is allowed 100 MBBS seats. Faisalabad has three private colleges in the UHS lists: Independent, Aziz Fatima and Abwa, plus the women-only University Medical &amp; Dental College.</p><p>In 2025 its merit fell 11.51 points from the 1st list (79.82%) to the 5th (68.31%). The 2026-27 lists are lower again: the 3rd list closed at 65.56%, 6.11 points below the 2025 3rd list, while Aziz Fatima in the same city is running higher than last year.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Independent Medical College attached to?",
+    "a": "Independent University Hospital, Faisalabad (own hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "sahara": {
+  "about": "<p>Sahara Medical College, Narowal, trains at <strong>Sughra Shafi Medical Complex</strong>, its own hospital in the PM&amp;DC list, and is allowed 150 MBBS seats. Narowal also has the public Narowal Medical College, which closes about 30 points higher.</p><p>Sahara had the second largest list-to-list fall in 2025 (14.65 points, 77.80% to 63.15%), so a student well below the 1st-list figure still had a real chance by the 5th list. The 2026-27 3rd list (61.03%) is 7.93 points below the same list of 2025.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Sahara Medical College attached to?",
+    "a": "Sughra Shafi Medical Complex, Narowal (own hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "queens": {
+  "about": "<p>Queens Medical College, Kasur, admits girls only. It joined the UHS private admission portal in December 2025, after PM&amp;DC and UHS inspections and a Lahore High Court order of 20 November 2025 (Writ Petition 66396 of 2025); UHS said admission there stays subject to the court's final decision. It does not yet appear in PM&amp;DC's published seat or hospital lists.</p><p>It had the lowest closing merit of the 33 private colleges in 2025 (61.00%) and the largest list-to-list fall (14.95 points). In 2026-27 the 3rd list closed at 58.49%, 8.31 points below the same list of 2025. Check the court case status with UHS before you choose it.</p>",
+  "faq": [
+   {
+    "q": "Is Queens Medical College Kasur recognised?",
+    "a": "UHS added it to the private MBBS portal for 2025-26 after PM&DC and UHS inspections and a Lahore High Court order (20 Nov 2025, WP 66396/2025), saying admission stays subject to the court's final decision. It is not yet in PM&DC's published seat list, so confirm its status with UHS and PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "UHS corrigendum: inclusion of Queens Medical College Kasur (girls only), private MBBS 2025-26",
+    "url": "https://www.uhs.edu.pk/downloads/10-CorrigendumQueensMwdicalCollege.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "akhtar-saeed": {
+  "about": "<p>Akhtar Saeed Medical &amp; Dental College has two Punjab campuses in the UHS lists, Lahore and Rawalpindi; this page is the Lahore one. PM&amp;DC lists three of its own Lahore hospitals: <strong>Akhtar Saeed Trust Teaching Hospital</strong> (DHA sector, Multan Road) and <strong>Farooq Teaching Hospital</strong> in Allama Iqbal Town and its Westwood branch. The Lahore campus has 150 MBBS seats and also a BDS dental section.</p><p>Lahore closes several points above the Rawalpindi campus (82.44% against 76.99% in the final 2025 list) even though their 1st lists were almost equal (87.98% and 88.09%). Rawalpindi simply fell further over the later lists.</p>",
+  "faq": [
+   {
+    "q": "Is Akhtar Saeed Lahore merit the same as Rawalpindi?",
+    "a": "No. In 2025 the Lahore campus closed at 82.44% and the Rawalpindi campus at 76.99% in the final UHS private list, although both 1st lists were near 88%."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "watim": {
+  "about": "<p>Watim Medical College is at T-Chowk, Rawat, Rawalpindi, and trains at its own <strong>Watim Dental &amp; General Hospital</strong>. PM&amp;DC lists it with 100 MBBS seats and adds a note: admissions for 2026-27 are allowed under a court order dated 14 October 2026 (W.P. 5385/2026). PM&amp;DC's hospital list also says its notification by the Ministry of National Health Services was still awaited.</p><p>Watim fell 13.75 points from the 1st to the 5th list in 2025, the third largest drop of any private college. In 2026-27 its 3rd list (71.82%) is close to last year's (73.64%).</p>",
+  "faq": [
+   {
+    "q": "Is Watim Medical College allowed to admit students in 2026-27?",
+    "a": "PM&DC's private college list says admissions for session 2026-27 are allowed under a court order dated 14.10.2026 in W.P. No. 5385/2026. Check the latest PM&DC notice before you pay."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "sharif": {
+  "about": "<p>Sharif Medical &amp; Dental College is at Jati Umra on Raiwind Road, Lahore. PM&amp;DC lists two own hospitals: <strong>Sharif Medical City Hospital</strong> next to the college and <strong>Ittefaq Hospital Trust</strong>, Lahore. It has 150 MBBS seats and a dental section for BDS.</p><p>Sharif was the 2nd highest private college in the final 2025 list (88.70%) with only a 2.96-point fall over five lists. 2026-27 is running lower: its 1st list (90.09%) closed below Shalamar's, and its 3rd list is 3.67 points under the 2025 3rd list.</p>",
+  "faq": [
+   {
+    "q": "Which hospitals is Sharif Medical College attached to?",
+    "a": "Sharif Medical City Hospital and Ittefaq Hospital Trust, Lahore (both own, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "aziz-fatima": {
+  "about": "<p>Aziz Fatima Medical &amp; Dental College is on West Canal Road, Faisalabad. It trains at its own <strong>Aziz Fatimah Trust Hospital</strong>, with Surriya Majeed Trust Hospital as an affiliated site (PM&amp;DC list), and has 150 MBBS seats.</p><p>Aziz Fatima is the college running most <em>above</em> last year: its 2026-27 3rd list closed at 79.57%, 2.74 points higher than the same list of 2025, the largest rise of any private college. It is now well above the other Faisalabad private colleges (Independent 65.56%, Abwa 59.62% in the same list).</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Aziz Fatima Medical College attached to?",
+    "a": "Aziz Fatimah Trust Hospital, Faisalabad (own) and Surriya Majeed Trust Hospital (affiliated), per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "central-park": {
+  "about": "<p>Central Park Medical College is at 21-km Ferozepur Road (Kahna Nau), on the southern edge of Lahore, with its own <strong>Central Park Teaching Hospital</strong> (PM&amp;DC lists it as Central Parks Medical College). It has 150 MBBS seats.</p><p>Its merit is holding up better than most this year: the 2026-27 3rd list closed at 74.15%, only 1.89 points below the 2025 3rd list, while colleges that closed near it in 2025, such as Continental and Avicenna, are running 3 to 7 points lower.</p>",
+  "faq": [
+   {
+    "q": "Where is Central Park Medical College?",
+    "a": "21-km Ferozepur Road (Kahna Nau), Lahore, with its own Central Park Teaching Hospital (PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "avicenna": {
+  "about": "<p>Avicenna Medical College is on Bedian Road link, DHA Phase IX, Lahore. PM&amp;DC lists two own hospitals: <strong>Avicenna Hospital</strong> (DHA Phase IV) and <strong>Aadil Hospital</strong> on the DHA Main Boulevard. It has 150 MBBS seats and a dental college for BDS.</p><p>In 2025 Avicenna fell 10.24 points over five lists (82.63% to 72.40%). The 2026-27 3rd list closed at 70.16%, 3.39 points below the same list of 2025, so expect the final figure to land under last year's.</p>",
+  "faq": [
+   {
+    "q": "Which hospitals is Avicenna Medical College attached to?",
+    "a": "Avicenna Hospital, DHA Phase IV and Aadil Hospital, DHA, Lahore (both own, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "fmh": {
+  "about": "<p>FMH College of Medicine &amp; Dentistry is in Shadman, Lahore, beside its own <strong>Fatima Memorial Hospital</strong>. PM&amp;DC also lists Khizar Hospital (own) and Hijaz Hospital, Gulberg (affiliated). It has 150 MBBS seats and a dental section.</p><p>FMH was 4th of 33 private colleges in 2025 and fell only 3.96 points across five lists. Its dental section had the 2nd highest 1st private BDS list in 2025 (86.18%), after Sharif (88.12%).</p>",
+  "faq": [
+   {
+    "q": "Which hospital is FMH College of Medicine attached to?",
+    "a": "Fatima Memorial Hospital, Shadman, Lahore (own), with Khizar Hospital (own) and Hijaz Hospital (affiliated), per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "abu-umara": {
+  "about": "<p>Abu Umara Medical &amp; Dental College is at 9-km Main Raiwind Road (Bhobatian Chowk), Lahore, and trains at its own <strong>Ali Fatima Hospital</strong> (PM&amp;DC list). PM&amp;DC allows it 100 MBBS seats.</p><p>Its 1st list of 2026-27 (82.16%) was 1.31 points <em>above</em> 2025's, but the later lists have fallen back: the 3rd list closed at 69.77%, 2.42 points under the 2025 3rd list. A high 1st list is not a sign that the final list will be high too.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Abu Umara Medical College attached to?",
+    "a": "Ali Fatima Hospital, Lahore (own hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "lmdc": {
+  "about": "<p>Lahore Medical &amp; Dental College is on Canal Bank North, Tulspura, Lahore. PM&amp;DC lists <strong>Doctors Hospital</strong> and <strong>Surgimed Hospital</strong> as its own and Ghurki Trust Teaching Hospital as affiliated. It has 150 MBBS seats and a dental college.</p><p>LMDC was 5th of 33 private colleges in 2025 (83.76%). Its 2026-27 1st list (88.65%) was almost identical to 2025's (88.69%), and its 3rd list is only 2.01 points lower than last year's, one of the steadier records among private colleges.</p>",
+  "faq": [
+   {
+    "q": "Which hospitals is LMDC attached to?",
+    "a": "Doctors Hospital and Surgimed Hospital, Lahore (own) and Ghurki Trust Teaching Hospital (affiliated), per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "sialkot-medical": {
+  "about": "<p>Sialkot Medical College trains at its own <strong>Idrees Teaching Hospital</strong> in Sialkot Cantt; PM&amp;DC lists Al-Shaikh Jinnah Welfare Trust Hospital and Cheema Medical Complex, Daska as affiliated. It has 100 MBBS seats.</p><p>It is the highest-closing private college outside Lahore (9th of 33 in 2025, 78.77%), clearly above Islam Medical College in the same city (72.34%). The 2026-27 3rd list (75.72%) is 3.66 points under the 2025 3rd list.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Sialkot Medical College attached to?",
+    "a": "Idrees Teaching Hospital, Sialkot Cantt (own), plus Al-Shaikh Jinnah Welfare Trust Hospital and Cheema Medical Complex, Daska (affiliated), per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "shahida-islam": {
+  "about": "<p>Shahida Islam Medical College is in Lodhran, south Punjab, with its own <strong>Shahida Islam Teaching Hospital</strong> (PM&amp;DC list). It has 150 MBBS seats and a dental college for BDS.</p><p>This year it is running far below last year: the 2026-27 3rd list closed at 59.77%, 10.74 points under the 2025 3rd list, the second largest gap of any private college. If your aggregate is in the 60s, it is one of the colleges to keep in your preference list.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Shahida Islam Medical College attached to?",
+    "a": "Shahida Islam Teaching Hospital, Lodhran (own hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "azra-naheed": {
+  "about": "<p>Azra Naheed Medical College belongs to the Superior University on Main Raiwind Road, Lahore. Its own hospital is <strong>Ch. Muhammad Akram Research and Teaching Hospital</strong>; PM&amp;DC also lists Punjab Social Security hospitals and Surrya Azeem Hospital as affiliated. It has 150 MBBS seats and a dental college.</p><p>It fell 10.46 points across the five 2025 lists (81.40% to 70.94%). In 2026-27 the 3rd list closed at 68.53%, 3.63 points under the 2025 3rd list.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Azra Naheed Medical College attached to?",
+    "a": "Ch. Muhammad Akram Research and Teaching Hospital, Lahore (own), per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "m-islam": {
+  "about": "<p>M. Islam Medical College, Gujranwala, trains at its own <strong>M. Islam Teaching Hospital</strong>, with Saddique Sadiq Memorial Trust Hospital as an affiliated site (PM&amp;DC list). It has 150 MBBS seats and is the only private MBBS college in Gujranwala in the UHS lists.</p><p>Its 2026-27 1st list (76.25%) was 3.18 points below 2025's, the second biggest 1st-list fall among the colleges on this site after Continental, and the 3rd list (62.88%) is 8.56 points under the same list of 2025.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is M. Islam Medical College attached to?",
+    "a": "M. Islam Teaching Hospital, Gujranwala (own) and Saddique Sadiq Memorial Trust Hospital (affiliated), per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ],
+  "as_of": {
+   "year": 2026,
+   "list": 3
+  }
+ },
+ "margalla": {
+  "about": "<p>Margalla Institute of Health Sciences, Rawalpindi, appears in the UHS lists for BDS only; PM&amp;DC lists its dental college as Margalla College of Dentistry with 75 BDS seats. It trains at its own <strong>Margalla Teaching Hospital</strong> (Pirwadhai Road) and <strong>Margalla Dental Hospital</strong> (Quaid-e-Azam Avenue).</p><p>Private BDS merit falls quickly: Margalla went from 81.46% in the 1st 2025 BDS list to 65.69% in the 3rd, a 15.77-point fall in three lists. Watim Dental College, also in Rawalpindi, closed at 67.28% in the same list.</p>",
+  "faq": [
+   {
+    "q": "Does Margalla offer MBBS?",
+    "a": "No. In the UHS lists and in PM&DC's dental college list it admits BDS only (Margalla College of Dentistry, 75 seats)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private dental colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateDentalColleges",
+    "fetched": "2026-12-11"
+   }
+  ]
+ },
+ "cmh-multan": {
+  "about": "<p>CMH Multan Institute of Medical Sciences (CIMS) is in Multan Cantt and trains at <strong>CMH Multan</strong>, which PM&amp;DC lists as an affiliated (not owned) hospital. It has 150 MBBS seats and admits through NUMS, not UHS.</p><p>CIMS closed highest of the eight NUMS private colleges in the newest 2026-27 list (88.75%), 2.21 points above its 2025-26 figure. NUMS merit uses the NUMS MDCAT, so do not compare it directly with UHS figures.</p>",
+  "faq": [
+   {
+    "q": "Does CMH Multan admit through UHS?",
+    "a": "No. CMH Multan Institute of Medical Sciences admits through NUMS (National University of Medical Sciences) with its own MDCAT."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ]
+ },
+ "cmh-kharian": {
+  "about": "<p>CMH Kharian Medical College is in Kharian Cantt and trains at its own <strong>CMH Kharian</strong> (PM&amp;DC list). It has 150 MBBS seats and admits through NUMS.</p><p>It sits mid-table among NUMS colleges (5th of 8 in the newest 2026-27 list, 87.85%), but rose 3.37 points from 2025-26, one of the larger rises in the NUMS group.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is CMH Kharian Medical College attached to?",
+    "a": "CMH Kharian (own hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ]
+ },
+ "cmh-lahore": {
+  "about": "<p>CMH Lahore Medical College is on Abdul Rehman Road, Lahore Cantt, and trains at the <strong>Combined Military Hospital, Lahore</strong>, its own hospital (PM&amp;DC list). It has 150 MBBS seats and its Institute of Dentistry admits BDS students; both go through NUMS.</p><p>It was 3rd of the 8 NUMS private colleges in the newest 2026-27 list (88.31%), tied with QIMS Quetta to two decimals, and 2.99 points above 2025-26.</p>",
+  "faq": [
+   {
+    "q": "Does CMH Lahore Medical College admit through UHS?",
+    "a": "No, through NUMS. It has 150 MBBS seats (PM&DC) and trains at CMH Lahore."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ]
+ },
+ "kims": {
+  "about": "<p>Karachi Institute of Medical Sciences (KIMS) is in Malir Cantt, Karachi, and trains at its own <strong>CMH Malir</strong> (PM&amp;DC list). It is the only Sindh college among the NUMS private colleges on this site and has 100 MBBS seats in PM&amp;DC's Sindh list.</p><p>KIMS had the lowest closing merit of the eight NUMS colleges in the newest 2026-27 list (87.40%), but that is still 3.55 points above its own 2025-26 figure.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is KIMS Karachi attached to?",
+    "a": "CMH Malir Cantt, Karachi (own hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ]
+ },
+ "cmh-bahawalpur": {
+  "about": "<p>CMH Institute of Medical Sciences, Bahawalpur, trains at its own <strong>CMH Bahawalpur</strong> (PM&amp;DC list) and has 100 MBBS seats, admitting through NUMS. Do not confuse it with Quaid-e-Azam Medical College, the public college in Bahawalpur that admits through UHS.</p><p>It closed 4th of 8 NUMS colleges in the newest 2026-27 list (88.01%), 3.21 points higher than 2025-26.</p>",
+  "faq": [
+   {
+    "q": "Is CMH Bahawalpur the same as QAMC?",
+    "a": "No. CMH Institute of Medical Sciences Bahawalpur is a NUMS private college; Quaid-e-Azam Medical College (QAMC) is the public college admitting through UHS."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ]
+ },
+ "wah-medical-college": {
+  "about": "<p>Wah Medical College is at the P.O.F. Wah Hospital in Wah Cantt. PM&amp;DC lists the <strong>POF Hospital</strong> as its own teaching hospital and Izzat Ali Shah Hospital as affiliated. It has 150 MBBS seats and admits through NUMS.</p><p>It closed 6th of 8 NUMS colleges in the newest 2026-27 list (87.47%), 0.02 points above HITEC in nearby Taxila.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is Wah Medical College attached to?",
+    "a": "POF Hospital, Wah Cantt (own) and Izzat Ali Shah Hospital (affiliated), per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ]
+ },
+ "hitec": {
+  "about": "<p>HITEC Institute of Medical Sciences, Taxila Cantt, trains at its own <strong>Heavy Industries Taxila (HIT) Hospital</strong>; PM&amp;DC also lists Margalla Hospital, Taxila and Islamabad Medical Complex (NESCOM) as affiliated. It has 150 MBBS seats and a dental college, and admits through NUMS.</p><p>HITEC and Wah are almost the same merit: 87.45% and 87.47% in the newest 2026-27 lists, both about 3.5 points above 2025-26.</p>",
+  "faq": [
+   {
+    "q": "Which hospital is HITEC IMS attached to?",
+    "a": "Heavy Industries Taxila (HIT) Hospital (own), with Margalla Hospital Taxila and Islamabad Medical Complex (NESCOM) affiliated, per PM&DC."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ]
+ },
+ "qims": {
+  "about": "<p>Quetta Institute of Medical Sciences is next to CMH on Shar-e-Chiltan Road, Quetta Cantt, and trains at its own <strong>CMH Quetta</strong> (PM&amp;DC list). PM&amp;DC lists it under Balochistan with 150 MBBS seats; it admits through NUMS.</p><p>QIMS closed 2nd of 8 NUMS colleges in the newest 2026-27 list (88.31%), with the smallest rise over 2025-26 in the group (1.58 points).</p>",
+  "faq": [
+   {
+    "q": "Which hospital is QIMS Quetta attached to?",
+    "a": "CMH Quetta (own hospital, PM&DC list)."
+   }
+  ],
+  "sources": [
+   {
+    "label": "PM&DC, Recognised institutes with attached teaching hospitals (final list, 7 Nov 2025)",
+    "url": "https://pmdc.pk/Documents/Others/Recognised%20Institutes%20with%20attached%20Hospitals%20(Final%20List%20)%20%2007-11-2025%20for%20web%20-.pdf",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC, Private medical colleges: seat allocation",
+    "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   }
+  ]
+ }
+}

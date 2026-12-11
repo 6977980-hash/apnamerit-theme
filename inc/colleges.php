@@ -122,6 +122,9 @@ function am_sc_college( $atts ): string {
 			. '<thead><tr><th scope="col">List</th><th scope="col">Closing merit</th><th scope="col">Change</th><th scope="col">Source</th></tr></thead><tbody>' . $rows . '</tbody></table></div>';
 	}
 
+	// About the college (AdSense review 2026-12-10): hand-written, sourced (data/college_profiles.json).
+	$html .= am_college_about_html( $uni, (string) ( $meta['slug'] ?? '' ), $campus, $short, 'MBBS (public)' );
+
 	// 3. Rank and neighbours in the newest final list.
 	$all = $finals[ $new ];
 	uasort( $all, fn( $a, $b ) => (float) $b['closing'] <=> (float) $a['closing'] );
