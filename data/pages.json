@@ -2966,6 +2966,11 @@
           "label": "PM&DC, Private medical colleges: seat allocation",
           "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
           "fetched": "2026-12-11"
+        },
+        {
+          "label": "PM&DC tuition fee notification (1 Dec 2026)",
+          "url": "https://pmdc.pk/Documents/Others/Tuition%20Fee%20Notification%201-12-2026.pdf",
+          "fetched": "2026-12-11"
         }
       ],
       "related": [
@@ -3883,6 +3888,11 @@
         {
           "label": "PM&DC, Private medical colleges: seat allocation",
           "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+          "fetched": "2026-12-11"
+        },
+        {
+          "label": "PM&DC tuition fee notification (1 Dec 2026)",
+          "url": "https://pmdc.pk/Documents/Others/Tuition%20Fee%20Notification%201-12-2026.pdf",
           "fetched": "2026-12-11"
         }
       ],
@@ -10601,6 +10611,432 @@
       ],
       "published": "2026-11-12",
       "updated": "2026-12-01"
+    },
+    {
+      "type": "content",
+      "template": "default",
+      "parents": [
+        "/guides/"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "path": "/guides/private-mbbs-merit-trend/",
+      "keyword": "private medical college merit trend 2026",
+      "title": "Private MBBS Merit 2026-27: Lower Than Last Year?",
+      "description": "All 33 Punjab private medical colleges: 3rd UHS list of 2026-27 against the same list of 2025. 30 are lower, 3 higher. Table and what it means.",
+      "h1": "Private MBBS Merit 2026-27 Against 2025, College by College",
+      "crumb": "Private MBBS merit trend",
+      "subtitle": "Same list, same stage: the 3rd UHS private list of 2026-27 and of 2025",
+      "answer": "At the same stage (the 3rd UHS private MBBS list), 30 of 33 Punjab private colleges closed lower in 2026-27 than in 2025, with a median change of -3.66 points. The biggest falls were at the lowest colleges (Rai -11.12, Shahida Islam, Abwa); only Shalamar Medical &amp; Dental College, University College of Medicine &amp; Dentistry, Aziz Fatima Medical &amp; Dental College are running higher.",
+      "answer_source": "https://privatembbs.uhs.edu.pk/merit-lists/4",
+      "content_file": "guide-private-mbbs-merit-trend.html",
+      "faq": [
+        {
+          "q": "Is private MBBS merit lower in 2026-27 than in 2025?",
+          "a": "At the same stage, yes for most colleges: in the 3rd UHS private list 30 of 33 colleges closed lower than in the 3rd list of 2025 (median -3.66 points)."
+        },
+        {
+          "q": "Which private medical colleges are running higher than last year?",
+          "a": "Shalamar Medical &amp; Dental College, Lahore, University College of Medicine &amp; Dentistry, Lahore, Aziz Fatima Medical &amp; Dental College, Faisalabad: their 3rd list of 2026-27 closed above the 3rd list of 2025."
+        },
+        {
+          "q": "Why not compare with last year's final merit?",
+          "a": "Because private merit falls in every list. Comparing a 3rd list with a 5th (final) list mixes two stages; comparing the same list number shows whether this year is really higher or lower."
+        },
+        {
+          "q": "Private medical college ka merit is saal kam hai?",
+          "lang": "ur-Latn",
+          "a": "Teesri list tak 33 mein se 30 colleges ka merit pichhle saal ki teesri list se kam hai; sab se zyada kami neeche wale colleges mein hai."
+        }
+      ],
+      "roman_urdu": "<p>Is saal (2026-27) ki teesri UHS private list ka muqabla pichhle saal ki teesri list se kiya gaya hai. 33 mein se 30 colleges ka merit kam hai, aur neeche wale colleges mein 9 se 11 points tak kam.</p><p>Is liye agar aap ka aggregate kisi college ke 2025 final merit ke qareeb hai to us college ko preference list mein zaroor rakhein.</p>",
+      "ru_heading": "Is saal private MBBS ka merit kam hai ya zyada?",
+      "sources": [
+        {
+          "label": "UHS private MBBS 2026-27, 3rd selection list (list portal)",
+          "url": "https://privatembbs.uhs.edu.pk/merit-lists/4",
+          "fetched": "2026-12-11"
+        },
+        {
+          "label": "UHS private MBBS 2025, 3rd selection list (open merit)",
+          "url": "https://uhs.edu.pk/3selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS private MBBS 2025, 5th and final selection list (open merit)",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS private MBBS 2026-27, 1st selection list (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom26.php",
+          "fetched": "2026-11-20"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/private/",
+        "/mdcat-merit-list/",
+        "/guides/not-selected-in-first-merit-list/",
+        "/guides/uhs-college-preference-order/",
+        "/predictor/"
+      ]
+    },
+    {
+      "type": "content",
+      "template": "default",
+      "parents": [
+        "/guides/"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "path": "/guides/public-vs-private-mbbs-punjab/",
+      "keyword": "public vs private medical college punjab",
+      "title": "Public vs Private MBBS in Punjab: Merit, Fee, Seats",
+      "description": "Public vs private MBBS in Punjab: in 2025 the lowest public college closed at 93.51%, the highest private at 90.84%. Merit, fee, seats compared.",
+      "h1": "Public vs Private MBBS in Punjab: Merit, Fee and Seats",
+      "crumb": "Public vs private MBBS",
+      "subtitle": "What the official UHS lists, prospectus and PM&DC fee caps show",
+      "answer": "In 2025 every Punjab public medical college closed above every private one: the lowest public college closed at 93.51% and the highest private college at 90.84%. Public merit barely moves between lists (0.04 to 0.13 points), private merit falls 1.87 to 14.95 points. Public MBBS costs Rs 53,030 in the first year; private colleges charge their own fee within a PM&DC cap.",
+      "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
+      "content_file": "guide-public-vs-private-mbbs.html",
+      "faq": [
+        {
+          "q": "What aggregate is needed for a public medical college in Punjab?",
+          "a": "In 2025 the lowest public college closed at 93.51% in the final UHS list, so about 93.5% or more on the UHS formula."
+        },
+        {
+          "q": "What is the fee of public MBBS in Punjab?",
+          "a": "Rs 53,030 in the first year (Rs 50,000 tuition plus charges), session 2026-27, the same at every public college (UHS prospectus)."
+        },
+        {
+          "q": "How much is private MBBS fee in Punjab?",
+          "a": "Each private college sets its own fee within a cap approved by PM&DC. The PM&DC notification of 1 December 2026 lists caps of about Rs 1.8 to 2.2 million tuition for the colleges it names, e.g. Rs 2,026,341 for Abu Umara, Lahore."
+        },
+        {
+          "q": "Can I apply to public and private colleges at the same time?",
+          "a": "Yes. UHS takes a public preference list and a separate private preference list in the same application cycle."
+        },
+        {
+          "q": "Government aur private medical college mein kya farq hai?",
+          "lang": "ur-Latn",
+          "a": "Government college ka merit 2025 mein 93.51% se upar tha aur fee saal ki taqreeban Rs 53,030; private college ka merit 61.00% tak gaya lekin fee lakhon mein hai."
+        }
+      ],
+      "roman_urdu": "<p>2025 mein har government medical college ka merit har private college se zyada tha. Sab se kam government college 93.51% par aur sab se upar wala private college 90.84% par close hua.</p><p>Government fee pehle saal Rs 53,030 hai, private college apni fee PM&amp;DC ki cap ke andar rakhte hain.</p>",
+      "ru_heading": "Government ya private MBBS: kya farq hai?",
+      "sources": [
+        {
+          "label": "UHS public MBBS 2025, 13th and final selection list",
+          "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "UHS public MBBS 2025, 1st selection list",
+          "url": "https://uhs.edu.pk/1selecionlistpublicom25.php",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "UHS private MBBS 2025, 5th and final selection list",
+          "url": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS private MBBS 2025, 1st selection list",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS MBBS/BDS Prospectus 2026-27: seat allocation (p. 38) and fee (p. 61)",
+          "url": "https://www.uhs.edu.pk/images/Prospectus2026.pdf",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "PM&DC tuition fee notification (1 Dec 2026)",
+          "url": "https://pmdc.pk/Documents/Others/Tuition%20Fee%20Notification%201-12-2026.pdf",
+          "fetched": "2026-12-11"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/",
+        "/mdcat-merit-list/private/",
+        "/uhs-mbbs-admission/",
+        "/guides/private-mbbs-merit-trend/",
+        "/nums-merit-list/"
+      ]
+    },
+    {
+      "type": "content",
+      "template": "default",
+      "parents": [
+        "/guides/"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "path": "/guides/nums-vs-uhs-merit/",
+      "keyword": "nums vs uhs merit",
+      "title": "NUMS vs UHS Merit: Why the Numbers Differ",
+      "description": "NUMS vs UHS merit: the 8 NUMS private colleges closed between 87.40% and 88.75% in 2026-27. Different tests, same weights. Should you apply to both?",
+      "h1": "NUMS vs UHS Merit: Different Tests, Different Numbers",
+      "crumb": "NUMS vs UHS merit",
+      "subtitle": "Why a NUMS aggregate and a UHS aggregate are not the same thing",
+      "answer": "NUMS and UHS both weigh the test 50%, FSc 40% and Matric 10%, but NUMS uses its own NUMS MDCAT (out of 200) and UHS the PM&DC MDCAT (out of 180), so the aggregates are not comparable. In the newest 2026-27 lists the eight NUMS private colleges closed between 87.40% and 88.75%, all above 2025-26.",
+      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "content_file": "guide-nums-vs-uhs-merit.html",
+      "faq": [
+        {
+          "q": "Is NUMS merit higher than UHS merit?",
+          "a": "The numbers are not comparable: NUMS uses its own NUMS MDCAT and UHS uses the PM&DC MDCAT. Compare your NUMS aggregate only with NUMS closing merits and your UHS aggregate only with UHS closing merits."
+        },
+        {
+          "q": "Which colleges admit through NUMS?",
+          "a": "On this site: CMH Lahore, CMH Multan, CMH Kharian, CMH Bahawalpur, Wah Medical College, HITEC IMS Taxila, QIMS Quetta and KIMS Karachi."
+        },
+        {
+          "q": "Can I apply to NUMS and UHS in the same year?",
+          "a": "Yes, they are separate admissions with separate tests and lists."
+        },
+        {
+          "q": "NUMS aur UHS ke merit mein kya farq hai?",
+          "lang": "ur-Latn",
+          "a": "Dono ka formula 50/40/10 hai lekin test alag hai (NUMS MDCAT 200 mein se, PM&DC MDCAT 180 mein se), is liye dono ke aggregate ka seedha muqabla nahi ho sakta."
+        }
+      ],
+      "roman_urdu": "<p>NUMS aur UHS dono test ko 50%, FSc ko 40% aur Matric ko 10% dete hain, lekin NUMS apna test leta hai. Is liye NUMS ka 88% aur UHS ka 88% aik cheez nahi.</p><p>Dono jagah apply kar sakte hain; har aggregate ko usi system ke merit se milayein.</p>",
+      "ru_heading": "NUMS aur UHS ka merit alag kyun hai?",
+      "sources": [
+        {
+          "label": "NUMS 2026-27, 3rd merit list college-wise (8 Dec 2026)",
+          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+          "fetched": "2026-12-09"
+        },
+        {
+          "label": "NUMS 2026-27, 1st provisional merit list college-wise",
+          "url": "https://numspak.edu.pk/upload/media/2026-1st-Provisional-Merit-list-College-wise-2026-12-1_1796114782.pdf",
+          "fetched": "2026-12-09"
+        },
+        {
+          "label": "NUMS centralized admissions MBBS/BDS 2026-27 (merit formula)",
+          "url": "https://numspak.edu.pk/news-detail/centralized-admissions-mbbs-bds-session-2026-27",
+          "fetched": "2026-12-09"
+        },
+        {
+          "label": "PM&DC admissions regulations 2026 (MDCAT, aggregate weights)",
+          "url": "https://pmdc.pk/Documents/law/PM%26DC%20%28ADMISSIONS%2C%20CURRICULUM%20AND%20CONDUCT%29%20POLICY%20AND%20REGULATIONS%202026.pdf",
+          "fetched": "2026-12-11"
+        },
+        {
+          "label": "UHS private MBBS 2026-27, 3rd selection list (list portal)",
+          "url": "https://privatembbs.uhs.edu.pk/merit-lists/4",
+          "fetched": "2026-12-11"
+        }
+      ],
+      "related": [
+        "/nums-merit-list/",
+        "/nums-aggregate-calculator/",
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/guides/public-vs-private-mbbs-punjab/"
+      ]
+    },
+    {
+      "type": "content",
+      "template": "default",
+      "parents": [
+        "/guides/"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "path": "/guides/morning-vs-evening-merit/",
+      "keyword": "evening self support merit",
+      "title": "Morning vs Evening Merit: How Much Lower? (PU, KU)",
+      "description": "PU 2025: in 80 programs with both shifts, the evening / self-supporting seat closed a median 9.85 points below the morning seat. Tables and advice.",
+      "h1": "Morning vs Evening (Self-Support) Merit: How Much Lower?",
+      "crumb": "Morning vs evening merit",
+      "subtitle": "Punjab University and Karachi University, from their official closing lists",
+      "answer": "In Punjab University's official 2025 list, the evening / replica / self-supporting seat closed lower than the morning seat of the same program in 75 of 80 programs, by a median of 9.85 points. At KU the morning-evening gap in 2026 ranged up to 20.36 points.",
+      "answer_source": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+      "content_file": "guide-morning-vs-evening-merit.html",
+      "faq": [
+        {
+          "q": "Is evening merit lower than morning merit at PU?",
+          "a": "Usually yes: in 2025 the evening / self-supporting seat closed lower in 75 of 80 programs that have both, by a median of 9.85 points."
+        },
+        {
+          "q": "Is the self-supporting degree different?",
+          "a": "It is the same university's degree; the seat, fee and class timings can differ. Check the program's admission notice."
+        },
+        {
+          "q": "Evening program ka merit kitna kam hota hai?",
+          "lang": "ur-Latn",
+          "a": "PU mein 2025 mein evening/self-support seat ka merit morning se aam tor par taqreeban 9.8 points kam tha."
+        }
+      ],
+      "roman_urdu": "<p>PU ki 2025 ki official list mein evening ya self-support seat ka merit morning seat se aam tor par 9.8 points kam tha. Degree aik hi university ki hoti hai, fee aur timing alag ho sakti hai.</p><p>Agar aap morning merit se thora neeche hain to usi program ki evening seat bhi preference mein rakhein.</p>",
+      "ru_heading": "Evening ya self-support seat ka merit kam kyun hota hai?",
+      "sources": [
+        {
+          "label": "PU, Undergraduate Programs Merit of Last Year 2025",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "KU, closing percentages BS 1st year open merit, admissions 2027 (morning)",
+          "url": "https://uokadmission.edu.pk/uploads/links/closing-bs-1st-year-open-merit-admissions-2027-20261101145545.pdf",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "KU, BS 1st year evening closing, admissions 2027",
+          "url": "https://uokadmission.edu.pk/uploads/links/ep-bs-1st-year-closing-2027-20261208161847.pdf",
+          "fetched": "2026-12-09"
+        }
+      ],
+      "related": [
+        "/pu-merit-list/",
+        "/ku-merit-list/",
+        "/pu-aggregate-calculator/",
+        "/merit-list/computer-science/",
+        "/merit-list/"
+      ]
+    },
+    {
+      "type": "content",
+      "template": "default",
+      "parents": [
+        "/guides/"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "path": "/guides/does-merit-go-up-every-year/",
+      "keyword": "will merit go up this year",
+      "title": "Does Merit Go Up Every Year? What Official Lists Show",
+      "description": "Does merit go up every year? PU 2024 to 2025: 76 of 107 programs closed lower. KU and UHS barely moved. Year-to-year tables from official lists.",
+      "h1": "Does Merit Go Up Every Year? What the Official Lists Show",
+      "crumb": "Does merit go up?",
+      "subtitle": "PU, KU and UHS: how much closing merits really changed from year to year",
+      "answer": "Not always. From 2024 to 2025, 76 of 107 Punjab University morning programs closed lower (median -3.08 points); KU's median program closed at the same figure in 2026 as in 2025; and UHS public MBBS 1st lists moved by a few tenths (median -0.25).",
+      "answer_source": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+      "content_file": "guide-does-merit-go-up.html",
+      "faq": [
+        {
+          "q": "Will merit go up in 2027?",
+          "a": "No one can say before the lists. In recent official lists merits moved both ways: PU mostly down from 2024 to 2025, KU flat from 2025 to 2026, UHS public within a few tenths."
+        },
+        {
+          "q": "How much does merit change from one year to the next?",
+          "a": "For the median program: PU -3.08 points (2024 to 2025), KU +0.00 (2025 to 2026), UHS public MBBS 1st list -0.25 (2025 to 2026)."
+        },
+        {
+          "q": "Kya har saal merit barhta hai?",
+          "lang": "ur-Latn",
+          "a": "Nahi. PU mein 2024 se 2025 tak zyada tar programs ka merit kam hua, KU mein taqreeban wohi raha, aur UHS government MBBS mein sirf point ke hisson ka farq aaya."
+        }
+      ],
+      "roman_urdu": "<p>Har saal merit nahi barhta. Official lists ke mutabiq PU mein 2025 mein zyada tar programs ka merit 2024 se kam tha, KU mein 2026 mein wohi raha, aur UHS government MBBS mein bohat thora farq aaya.</p><p>Pichhle saal ke merit se 1 point (UHS mein 0.3) ke andar ho to isay borderline samjhein.</p>",
+      "ru_heading": "Kya har saal merit barhta hai?",
+      "sources": [
+        {
+          "label": "PU, Merit of Last Year 2025",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+          "fetched": "2026-10-31"
+        },
+        {
+          "label": "PU, Merit of Last Year 2024",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "PU, Merit of Last Year 2023",
+          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "KU, closing percentages BS 1st year open merit, admissions 2027",
+          "url": "https://uokadmission.edu.pk/uploads/links/closing-bs-1st-year-open-merit-admissions-2027-20261101145545.pdf",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "UHS public MBBS 2025, 1st selection list",
+          "url": "https://uhs.edu.pk/1selecionlistpublicom25.php",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "UHS public MBBS 2026-27, 1st selection list",
+          "url": "https://uhs.edu.pk/1selecionlistpublicomnall26.php",
+          "fetched": "2026-11-20"
+        }
+      ],
+      "related": [
+        "/predictor/",
+        "/pu-merit-list/",
+        "/ku-merit-list/",
+        "/mdcat-merit-list/",
+        "/guides/what-is-closing-merit/"
+      ]
+    },
+    {
+      "type": "content",
+      "template": "default",
+      "parents": [
+        "/guides/"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "path": "/guides/mbbs-vs-bds-merit/",
+      "keyword": "bds merit vs mbbs merit",
+      "title": "MBBS vs BDS Merit at the Same College (UHS 2025)",
+      "description": "MBBS vs BDS merit at the same private college: in the 3rd UHS list of 2025, BDS closed 6.4 to 18.2 points below MBBS. College-by-college table and why.",
+      "h1": "MBBS vs BDS Merit at the Same Private College",
+      "crumb": "MBBS vs BDS merit",
+      "subtitle": "UHS private-sector lists 2025, side by side",
+      "answer": "At the same private college in Punjab, BDS closed 6.36 to 18.15 points below MBBS in the 3rd UHS private list of 2025 (median 15.84). The gap is small in the 1st list and widens because BDS students move to MBBS seats in later lists.",
+      "answer_source": "https://uhs.edu.pk/3selecionlistprivatebdsom25.php",
+      "content_file": "guide-mbbs-vs-bds-merit.html",
+      "faq": [
+        {
+          "q": "Is BDS merit lower than MBBS?",
+          "a": "Yes. At the same private college in 2025, BDS closed 6.36 to 18.15 points below MBBS by the 3rd UHS list."
+        },
+        {
+          "q": "What is the MDCAT passing mark for BDS?",
+          "a": "50% (90/180) for BDS, against 55% (99/180) for MBBS, under the PM&DC regulations."
+        },
+        {
+          "q": "BDS ka merit MBBS se kitna kam hota hai?",
+          "lang": "ur-Latn",
+          "a": "2025 mein usi private college mein teesri list tak BDS ka merit MBBS se 6 se 18 points kam tha."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki UHS private lists mein aik hi college mein BDS ka merit teesri list tak MBBS se 6 se 18 points kam tha. Pehli list mein farq kam hota hai, baad ki lists mein barh jata hai.</p><p>Agar MBBS bohat door hai to usi college ka BDS preference mein rakhein.</p>",
+      "ru_heading": "BDS ka merit MBBS se kitna kam hota hai?",
+      "sources": [
+        {
+          "label": "UHS private BDS 2025, 1st selection list",
+          "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS private BDS 2025, 3rd selection list",
+          "url": "https://uhs.edu.pk/3selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS private MBBS 2025, 1st selection list",
+          "url": "https://uhs.edu.pk/1selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS private MBBS 2025, 3rd selection list",
+          "url": "https://uhs.edu.pk/3selecionlistprivateom25.php",
+          "fetched": "2026-11-12"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/bds/",
+        "/mdcat-merit-list/private/",
+        "/mdcat-passing-marks/",
+        "/guides/public-vs-private-mbbs-punjab/",
+        "/mdcat-aggregate-calculator/"
+      ]
     },
     {
       "path": "/updates/",

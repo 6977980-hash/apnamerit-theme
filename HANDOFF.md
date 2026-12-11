@@ -8,7 +8,8 @@ AdSense review 10 Dec: Needs attention, Low value content. Diagnosis: /mnt/proje
 - P0 live: trust label per page (`trust_label`: NUMS pages "Figures from official NUMS lists", program pages name their universities); author box on generated pages "Compiled from the official lists and checked by"; college pages link 3 neighbours above/below by closing merit (`am_near_keys`) instead of all colleges; Roman Urdu section on college pages answers the marks question only (FAQ keeps the merit question, no duplicate). Author page predictor wording.
 - v0.60.0: P1 college part live: `data/college_profiles.json` + `inc/college-about.php` (About section, hospitals/seats from PM&DC, per-college FAQ + sources).
 - v0.61.0: program pages explainer (`data/programs.json` `explainer`, re-read figures when rows change).
-- Next: P2 6-8 analysis guides; owner photo/background for author page. Re-review ~5-8 Jan 2027.
+- v0.62.0 author photo + facts; v0.63.0 six analysis guides (static figures as of 2026-12-12; refresh private-mbbs-merit-trend when the 4th/5th UHS private list is out).
+- Next: Re-review ~5-8 Jan 2027.
 
 ## ChatGPT audit cross-check fixes (v0.55.0, 2026-12-11)
 

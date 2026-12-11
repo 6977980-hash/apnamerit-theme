@@ -552,7 +552,7 @@
   }
  },
  "sahara": {
-  "about": "<p>Sahara Medical College, Narowal, trains at <strong>Sughra Shafi Medical Complex</strong>, its own hospital in the PM&amp;DC list, and is allowed 150 MBBS seats. Narowal also has the public Narowal Medical College, which closes about 30 points higher.</p><p>Sahara had the second largest list-to-list fall in 2025 (14.65 points, 77.80% to 63.15%), so a student well below the 1st-list figure still had a real chance by the 5th list. The 2026-27 3rd list (61.03%) is 7.93 points below the same list of 2025.</p>",
+  "about": "<p>Sahara Medical College, Narowal, trains at <strong>Sughra Shafi Medical Complex</strong>, its own hospital in the PM&amp;DC list, and is allowed 150 MBBS seats. PM&amp;DC's tuition fee notification of 1 December 2026 caps its tuition fee at Rs 1,800,000 for 2024-25 and Rs 1,890,000 for 2025-26. Narowal also has the public Narowal Medical College, which closes about 30 points higher.</p><p>Sahara had the second largest list-to-list fall in 2025 (14.65 points, 77.80% to 63.15%), so a student well below the 1st-list figure still had a real chance by the 5th list. The 2026-27 3rd list (61.03%) is 7.93 points below the same list of 2025.</p>",
   "faq": [
    {
     "q": "Which hospital is Sahara Medical College attached to?",
@@ -568,6 +568,11 @@
    {
     "label": "PM&DC, Private medical colleges: seat allocation",
     "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC tuition fee notification (1 Dec 2026)",
+    "url": "https://pmdc.pk/Documents/Others/Tuition%20Fee%20Notification%201-12-2026.pdf",
     "fetched": "2026-12-11"
    }
   ],
@@ -777,7 +782,7 @@
   }
  },
  "abu-umara": {
-  "about": "<p>Abu Umara Medical &amp; Dental College is at 9-km Main Raiwind Road (Bhobatian Chowk), Lahore, and trains at its own <strong>Ali Fatima Hospital</strong> (PM&amp;DC list). PM&amp;DC allows it 100 MBBS seats.</p><p>Its 1st list of 2026-27 (82.16%) was 1.31 points <em>above</em> 2025's, but the later lists have fallen back: the 3rd list closed at 69.77%, 2.42 points under the 2025 3rd list. A high 1st list is not a sign that the final list will be high too.</p>",
+  "about": "<p>Abu Umara Medical &amp; Dental College is at 9-km Main Raiwind Road (Bhobatian Chowk), Lahore, and trains at its own <strong>Ali Fatima Hospital</strong> (PM&amp;DC list). PM&amp;DC allows it 100 MBBS seats, and its tuition fee notification of 1 December 2026 caps Abu Umara's tuition fee at Rs 2,026,341.</p><p>Its 1st list of 2026-27 (82.16%) was 1.31 points <em>above</em> 2025's, but the later lists have fallen back: the 3rd list closed at 69.77%, 2.42 points under the 2025 3rd list. A high 1st list is not a sign that the final list will be high too.</p>",
   "faq": [
    {
     "q": "Which hospital is Abu Umara Medical College attached to?",
@@ -793,6 +798,11 @@
    {
     "label": "PM&DC, Private medical colleges: seat allocation",
     "url": "https://pmdc.pk/Colleges/PrivateMedicalColleges",
+    "fetched": "2026-12-11"
+   },
+   {
+    "label": "PM&DC tuition fee notification (1 Dec 2026)",
+    "url": "https://pmdc.pk/Documents/Others/Tuition%20Fee%20Notification%201-12-2026.pdf",
     "fetched": "2026-12-11"
    }
   ],

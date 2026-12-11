@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.63.0 (2026-12-12)
+
+AdSense P2: six original analysis guides from the site's official data (content/guide-*.html, built once from the data; figures and sources as of 2026-12-12):
+- /guides/private-mbbs-merit-trend/ (3rd UHS private list 2026-27 vs 2025, all colleges)
+- /guides/public-vs-private-mbbs-punjab/ (merit, fall per list, seats, UHS fee, PM&DC fee caps)
+- /guides/nums-vs-uhs-merit/
+- /guides/morning-vs-evening-merit/ (PU 2025 pairs, KU 2026)
+- /guides/does-merit-go-up-every-year/ (PU 2023-25, KU 2025-26, UHS 1st list 2025-26)
+- /guides/mbbs-vs-bds-merit/ (same college, UHS private 2025)
+College profiles: PM&DC tuition fee caps for Abu Umara and Sahara.
+
 ## 0.62.0 (2026-12-12)
 
 AdSense P2 trust: author page and About page now have the owner's photo (assets/img/ali-ahmad.webp/.jpg), city (Okara), education (BS Sociology), that he runs the site alongside a government job, and why he started it (owner's own reasons, 2026-12-12). Person schema gets image and city.
