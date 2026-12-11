@@ -1,12 +1,78 @@
 {
-  "_note": "Program pages (/merit-list/<slug>/): one cross-university table per popular program, from each university's default list and category (the same rows as the predictor: am_predict_rows). `match` is a case-insensitive regex on the program name. A page is built only when at least `min_unis` universities have rows. Page text in data/pages.json is written by scripts/program_pages.py (check.py fails when it drifts).",
+  "_note": "Program pages (/merit-list/<slug>/): one cross-university table per popular program, from each university's default list and category (the same rows as the predictor: am_predict_rows). `match` is a case-insensitive regex on the program name. A page is built only when at least `min_unis` universities have rows. Page text in data/pages.json is written by scripts/program_pages.py (check.py fails when it drifts). explainer: hand-written analysis of the program's rows (AdSense review 2026-12-10); figures as of 'checked', re-read them when the rows change.",
   "min_unis": 3,
   "programs": [
-    {"slug": "computer-science", "name": "BS Computer Science", "short": "BS CS", "ru": "BS Computer Science", "match": "^(BS |BSc )?Computer Science\\b"},
-    {"slug": "software-engineering", "name": "BS Software Engineering", "short": "Software Engineering", "ru": "Software Engineering", "match": "^(BS |BSc )?Software Engineering\\b"},
-    {"slug": "artificial-intelligence", "name": "BS Artificial Intelligence", "short": "BS AI", "ru": "BS AI", "match": "^(BS |BSc )?Artificial Intelligence\\b"},
-    {"slug": "electrical-engineering", "name": "Electrical Engineering", "short": "Electrical Engineering", "ru": "Electrical Engineering", "match": "^(BS |BSc )?Electrical Engineering\\b"},
-    {"slug": "pharm-d", "name": "Pharm-D", "short": "Pharm-D", "ru": "Pharm-D", "match": "Pharm[- .]?D\\b|Doctor of Pharmacy"},
-    {"slug": "cyber-security", "name": "BS Cyber Security", "short": "Cyber Security", "ru": "Cyber Security", "match": "^(BS |BSc )?Cyber ?Security\\b"}
+    {
+      "slug": "computer-science",
+      "name": "BS Computer Science",
+      "short": "BS CS",
+      "ru": "BS Computer Science",
+      "match": "^(BS |BSc )?Computer Science\\b",
+      "explainer": {
+        "heading": "What the BS CS table shows",
+        "html": "<p>Computer science has the most rows of any program on this site: 18 campus and shift combinations at six universities. Three things stand out.</p><p><strong>The same degree closes 14 points apart inside one university.</strong> UET Lahore's main campus closed at 85.37% in the 2026 4th list, while its Narowal and RCET Gujranwala campuses closed at 72.70% and 71.46% with the same ECAT-based formula. PU shows the same pattern: PUCIT New Campus 87.18%, Gujranwala 81.77%, Jhelum 71.88%. If your aggregate is in the low 70s, a sub-campus is the realistic CS seat, and it is the same university's degree.</p><p><strong>Whether the entry test counts changes who gets in.</strong> PU has no entry test in the aggregate (80% FSc, 20% Matric), so PUCIT is decided by board marks alone. At UET (ECAT 33%), COMSATS (NAT 50%) and ITU (own test 50%) a strong test can make up for weaker FSc marks. KU ranks by Intermediate marks among students who pass its entrance test, so KU's 80% means 80% in Inter.</p><p><strong>Evening and self-supporting seats close lower.</strong> PUCIT New Campus closed at 87.18% (morning) against 83.33% (evening / replica / self-support) in 2025; KU's BSCS at 80.00% (morning) against 71.81% (evening) in 2026.</p>",
+        "checked": "2026-12-11"
+      }
+    },
+    {
+      "slug": "software-engineering",
+      "name": "BS Software Engineering",
+      "short": "Software Engineering",
+      "ru": "Software Engineering",
+      "match": "^(BS |BSc )?Software Engineering\\b",
+      "explainer": {
+        "heading": "Software engineering against computer science",
+        "html": "<p>At most universities software engineering closes a little below computer science, so SE is often the next preference after CS rather than a separate choice.</p><p>The gaps in the newest official lists: PUCIT New Campus morning SE 85.60% against CS 87.18% (2025); PUCIT Old Campus morning 83.55% against 86.02%; COMSATS Lahore 82.00% against 85.00% (2026); KU morning BSSE 78.82% against BSCS 80.00% (2026). KU's evening shift has the biggest gap: BSSE 64.00% against BSCS 71.81%.</p><p>UET's KSK campus is the exception: SE closed at 80.20% there in the 2026 4th list, slightly above CS on the same campus (79.75%). COMSATS Islamabad lists SE as a non-engineering BS (87.20%, Spring intake), so check whether a program is the engineering or the computing version before you compare it with another university.</p>",
+        "checked": "2026-12-11"
+      }
+    },
+    {
+      "slug": "artificial-intelligence",
+      "name": "BS Artificial Intelligence",
+      "short": "BS AI",
+      "ru": "BS AI",
+      "match": "^(BS |BSc )?Artificial Intelligence\\b",
+      "explainer": {
+        "heading": "Is BS AI easier to get than BS CS?",
+        "html": "<p>No. In every university with both programs, BS Artificial Intelligence closed within about half a point of BS Computer Science in the newest official list:</p><ul><li>COMSATS Islamabad (Spring intake, 2025): AI 87.69%, CS 88.26%</li><li>PUCIT Old Campus morning (2025): AI 85.51%, CS 86.02%</li><li>ITU (2025): AI 80.81%, CS 81.27%</li><li>UET KSK (2026 4th list): AI 79.83%, CS 79.75%</li><li>KU morning (2026): AI 79.73%, CS 80.00%</li></ul><p>So treat AI and CS at the same university as one level of competition. Fewer universities publish AI closing merits (5 here against 18 CS rows), because AI is a newer program and most campuses offer it in one shift only.</p>",
+        "checked": "2026-12-11"
+      }
+    },
+    {
+      "slug": "electrical-engineering",
+      "name": "Electrical Engineering",
+      "short": "Electrical Engineering",
+      "ru": "Electrical Engineering",
+      "match": "^(BS |BSc )?Electrical Engineering\\b",
+      "explainer": {
+        "heading": "Electrical engineering merits fell behind computing",
+        "html": "<p>Electrical engineering shows the widest spread of any program on this site: from 83.33% at UET Lahore's main campus to 62.87% at UET Narowal in the same 2026 4th list, a 20-point gap for the same UET degree and the same ECAT formula.</p><p>It also closes well below computing programs at the same campus. At COMSATS Lahore, EE closed at 67.89% in the 2026 final list while CS closed at 85.00%. At UET Lahore's main campus EE (83.33%) was about two points below CS (85.37%), and at KSK 76.02% against 79.75%.</p><p>For an engineering aggregate in the 60s, UET's Faisalabad, RCET Gujranwala and Narowal campuses and COMSATS Lahore are where EE seats were within reach in the newest lists. PU's BSc Electrical Engineering (76.69% in 2025) uses PU's own aggregate, so compare it only with your PU aggregate.</p>",
+        "checked": "2026-12-11"
+      }
+    },
+    {
+      "slug": "pharm-d",
+      "name": "Pharm-D",
+      "short": "Pharm-D",
+      "ru": "Pharm-D",
+      "match": "Pharm[- .]?D\\b|Doctor of Pharmacy",
+      "explainer": {
+        "heading": "Pharm-D: the morning seat is the hard one",
+        "html": "<p>PU's morning Pharm-D closed at 91.34% in the 2025 last merit list, the highest figure on any program page of this site. The evening / replica / self-supporting seat at PU closed ten points lower, at 81.00%. KU shows a smaller gap: 84.27% morning against 80.00% evening in 2026.</p><p>COMSATS Lahore closed at 67.60% in its 2026 final list, but COMSATS weighs the NTS NAT at 50%, so that figure is not comparable with PU's, which is FSc and Matric only (80/20). A pre-medical student with high board marks has the best chance at PU; a student with a strong NAT score and average board marks at COMSATS.</p>",
+        "checked": "2026-12-11"
+      }
+    },
+    {
+      "slug": "cyber-security",
+      "name": "BS Cyber Security",
+      "short": "Cyber Security",
+      "ru": "Cyber Security",
+      "match": "^(BS |BSc )?Cyber ?Security\\b",
+      "explainer": {
+        "heading": "Cyber security against computer science",
+        "html": "<p>Cyber security is not a fallback from CS at UET Lahore: on the main campus it closed at 85.60% in the 2026 4th list, slightly above Computer Science (85.37%). On the KSK and Faisalabad campuses it closed about one to one and a half points below CS (78.71% against 79.75%, and 74.38% against 75.79%).</p><p>COMSATS Islamabad's Spring intake closed at 86.74%, under its CS (88.26%). At PU, cyber security is offered on the evening / replica / self-supporting side only in the 2025 list (78.72%), so there is no PU morning figure to compare.</p>",
+        "checked": "2026-12-11"
+      }
+    }
   ]
 }

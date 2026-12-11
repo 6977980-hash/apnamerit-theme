@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.61.0 (2026-12-11)
+
+AdSense "Low value content" P1, program pages: hand-written analysis section on the 6 program pages (data/programs.json `explainer`, added by scripts/program_pages.py): campus spread, test vs no-test formulas, morning vs evening, SE/AI/Cyber against CS at the same university, EE against computing.
+
 ## 0.60.0 (2026-12-11)
 
 AdSense "Low value content" P1, college pages.

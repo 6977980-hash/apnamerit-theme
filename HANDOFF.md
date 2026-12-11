@@ -7,7 +7,8 @@
 AdSense review 10 Dec: Needs attention, Low value content. Diagnosis: /mnt/project-files/apnamerit.com/adsense/adsense-low-value-content-2026-12-11.md. Owner picked P0+P1+P2.
 - P0 live: trust label per page (`trust_label`: NUMS pages "Figures from official NUMS lists", program pages name their universities); author box on generated pages "Compiled from the official lists and checked by"; college pages link 3 neighbours above/below by closing merit (`am_near_keys`) instead of all colleges; Roman Urdu section on college pages answers the marks question only (FAQ keeps the merit question, no duplicate). Author page predictor wording.
 - v0.60.0: P1 college part live: `data/college_profiles.json` + `inc/college-about.php` (About section, hospitals/seats from PM&DC, per-college FAQ + sources).
-- Next: P1 rest (program explainers); P2 6-8 analysis guides; owner photo/background for author page. Re-review ~5-8 Jan 2027.
+- v0.61.0: program pages explainer (`data/programs.json` `explainer`, re-read figures when rows change).
+- Next: P2 6-8 analysis guides; owner photo/background for author page. Re-review ~5-8 Jan 2027.
 
 ## ChatGPT audit cross-check fixes (v0.55.0, 2026-12-11)
 

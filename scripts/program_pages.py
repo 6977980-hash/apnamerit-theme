@@ -201,7 +201,8 @@ def build(cfg: dict, unis: dict, data_year: int, source_labels: dict) -> list[di
             "program": prog["slug"],
             "answer": answer,
             "answer_source": hi.get("source_url", ""),
-            "content": f"<p>{name} closing merits from the official lists of {joined}, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"{prog['slug']}\"]",
+            "content": f"<p>{name} closing merits from the official lists of {joined}, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"{prog['slug']}\"]"
+                       + (f"<h2>{prog['explainer']['heading']}</h2>{prog['explainer']['html']}" if prog.get("explainer") else ""),
             "faq": faq,
             "roman_urdu": ru_html,
             "ru_heading": f"{ru} ka merit kitna jata hai?",
