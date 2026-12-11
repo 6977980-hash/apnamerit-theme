@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.56.0 (2026-12-11)
+
+GSC recheck 2026-12-11 P1 (report: project files `apnamerit.com/gsc/gsc-recheck-2026-12-11.md`), owner chose "Poora P1".
+- `[am_bands]` (inc/bands.php): aggregate bands (2-point) of the newest year's programs by closing merit, with programs cleared at the top of each band, on UET (4th list, A1), COMSATS (open merit) and KU (open merit, K) merit pages. Computed from data.
+- /uet-merit-list/ title and description (1st to 4th list drop; ADP season over), /uhs-mbbs-admission/ description (current status: 3 MBBS lists out, BDS dates), /merit-list/ description (2026-27 UHS/NUMS and program pages).
+
 ## 0.55.0 (2026-12-11)
 
 Fixes from the ChatGPT audit cross-check (report: project files `apnamerit.com/audit/2026-12-11-chatgpt-crosscheck/`), owner approved R-01 to R-05 and R-11.

@@ -24,6 +24,12 @@ Report: project files `apnamerit.com/ideas/2026-12-09-upcoming-lists-and-data-ga
 - `/merit-list/cyber-security/` via data/programs.json + `scripts/program_pages.py`.
 - Watches: NUMS 2026-27 (provisional 10 Dec, 1st MBBS selection 17 Dec, 1st BDS 21 Jan; numspak.edu.pk 403 to container), COMSATS Spring 2027 UG lists (Isb 6 Jan, Lahore 15 Jan, Attock/Wah 19 Jan, Abbottabad/Vehari 20 Jan, Sahiwal 25 Jan).
 
+## GSC recheck P1 (v0.56.0, 2026-12-11)
+
+Report: project files `apnamerit.com/gsc/gsc-recheck-2026-12-11.md` (7-10 Dec 206 clicks vs 110, CTR 2.0%). Owner chose full P1.
+- `[am_bands uni list category width]` (inc/bands.php) on UET, COMSATS, KU pages: follows the data (newest year).
+- Titles/descriptions changed: /uet-merit-list/ (title + description), /uhs-mbbs-admission/ description (hand-written status: update after BDS 1st list 11 Jan 2027), /merit-list/ description. Next CTR recheck ~24 Dec; do not change these before then.
+
 ## GSC audit #4 P0 (v0.51.0, 2026-12-06)
 
 Report: project files `apnamerit.com/gsc/gsc-audit-2026-12-06.md`. Owner approved P0 ("kro").
