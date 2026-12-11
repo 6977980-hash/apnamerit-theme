@@ -24,6 +24,11 @@ Report: project files `apnamerit.com/ideas/2026-12-09-upcoming-lists-and-data-ga
 - `/merit-list/cyber-security/` via data/programs.json + `scripts/program_pages.py`.
 - Watches: NUMS 2026-27 (provisional 10 Dec, 1st MBBS selection 17 Dec, 1st BDS 21 Jan; numspak.edu.pk 403 to container), COMSATS Spring 2027 UG lists (Isb 6 Jan, Lahore 15 Jan, Attock/Wah 19 Jan, Abbottabad/Vehari 20 Jan, Sahiwal 25 Jan).
 
+## COMSATS Spring 2026 (v0.58.0, 2026-12-11)
+
+- Islamabad Spring 2026 images: admissionoffice/assets/images/Closing-merit-SP26.jpg (1st) and 3rd-merit-list.jpg (3rd, linked from admissionoffice/Merit.aspx). Found via Wayback CDX prefix search of admissionoffice/assets/images/ (container cannot reach web.archive.org; use owner's Chrome). Lahore, Wah, Abbottabad Spring 2026: no official figures found (Lahore merit.aspx now shows Fall 2026; Wayback has only a Dec 2026 copy; Wah 403).
+- Spring 2027 lists (from 6 Jan 2027): add as year 2027 with list "Spring <n>" and shift "Spring intake", `predict: false`, so the default Fall view, the predictor and the COMSATS bands (shift="Fall intake") stay on Fall figures. Update the #spring-2026 section text then.
+
 ## GSC gap queries 1-5 (v0.57.0, 2026-12-11)
 
 Report: project files `apnamerit.com/gsc/gsc-gap-queries-2026-12-11.md`. Owner chose "1 se 5 sab".

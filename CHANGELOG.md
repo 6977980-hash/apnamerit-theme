@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.58.0 (2026-12-11)
+
+COMSATS Spring 2026 (GSC gap item 6, Bing check; owner: "han theek he dhondo").
+- comsats.json: Islamabad campus Spring 2026 1st closing merit (20 programs) and 3rd closing merit (16 figures; CS, AI, Cyber Security, SE "Closed"), lists "Spring 1st"/"Spring 3rd", shift "Spring intake", not in the predictor. Official admission-office images.
+- /comsats-merit-list/: Spring 2026 section (#spring-2026) with 1st vs 3rd table, Spring 2026 column in the program-wise table, at-a-glance bullet, FAQ, sources, description.
+- `[am_bands]` takes `shift`; COMSATS bands stay on Fall intake.
+
 ## 0.57.0 (2026-12-11)
 
 GSC gap queries 2026-12-11 (report: project files `apnamerit.com/gsc/gsc-gap-queries-2026-12-11.md`), owner chose items 1 to 5.

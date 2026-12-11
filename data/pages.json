@@ -6811,7 +6811,7 @@
       "path": "/comsats-merit-list/",
       "keyword": "comsats merit list",
       "title": "COMSATS Merit List {season_year}: Fall {year:comsats} Closing Merit by Program",
-      "description": "COMSATS closing merit Fall 2026: Lahore BS CS 85%, Islamabad Cyber Security 84.34% (3rd list), plus Spring 2025 and Fall 2023 for every program.",
+      "description": "COMSATS closing merit Fall 2026: Lahore BS CS 85%, Islamabad Cyber Security 84.34% (3rd list), plus Spring 2026 (CS 86.48%), Spring 2025 and Fall 2023.",
       "h1": "COMSATS Merit List {season_year} & Closing Merit by Campus",
       "crumb": "COMSATS merit list",
       "subtitle": "Official closing aggregates: Lahore Fall 2026, Islamabad Fall 2026 (3rd list), Spring 2025 and Fall 2023",
@@ -6835,6 +6835,10 @@
         {
           "q": "What was the COMSATS Islamabad closing merit for Computer Science?",
           "a": "88.26% in Spring 2025, the final closing merit published by the Islamabad Admission Office."
+        },
+        {
+          "q": "What was the COMSATS Spring 2026 merit?",
+          "a": "At the Islamabad campus, the Spring 2026 1st list closed at 86.48% for Computer Science, 86.01% for AI, 84.92% for Cyber Security, 84.64% for Software Engineering and 84.43% for Data Science. By the 3rd list those computing seats were closed; BBA fell to 50.10% and Accounting & Finance to 65.31%."
         },
         {
           "q": "What was COMSATS Islamabad's Fall 2023 closing merit?",
@@ -6897,6 +6901,16 @@
           "label": "COMSATS Islamabad Admission Office: Fall 2023 Undergraduate 2nd Closing Merit (archived 19 Aug 2024)",
           "url": "https://web.archive.org/web/20240819013553/https://ww2.comsats.edu.pk/admissionoffice/assets/images/FA23%20UG%202nd%20Closing%20Merit.jpg",
           "fetched": "2026-11-01"
+        },
+        {
+          "label": "COMSATS Islamabad, Spring 2026 1st closing merit (Admission Office image)",
+          "url": "https://ww2.comsats.edu.pk/admissionoffice/assets/images/Closing-merit-SP26.jpg",
+          "fetched": "2026-12-11"
+        },
+        {
+          "label": "COMSATS Islamabad, Spring 2026 3rd closing merit (Admission Office image)",
+          "url": "https://ww2.comsats.edu.pk/admissionoffice/assets/images/3rd-merit-list.jpg",
+          "fetched": "2026-12-11"
         }
       ],
       "related": [

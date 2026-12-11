@@ -1,6 +1,6 @@
 <?php
 /**
- * [am_bands uni="" list="" category=""] — aggregate bands (GSC recheck 2026-12-11, idea #6).
+ * [am_bands uni="" list="" category="" shift=""] (shift: e.g. "Fall intake" keeps Spring lists out) — aggregate bands (GSC recheck 2026-12-11, idea #6).
  *
  * "If your aggregate is X–Y%, these programs closed in that range": newest year of the
  * university, one row per program/campus/shift (lowest closing of the chosen list and
@@ -17,10 +17,10 @@ defined( 'ABSPATH' ) || exit;
  *
  * @return array<int, array{name: string, closing: float, source_url: string}>
  */
-function am_band_rows( array $uni, string $list, string $cat ): array {
+function am_band_rows( array $uni, string $list, string $cat, string $shift = '' ): array {
 	$rows = array_filter(
 		(array) ( $uni['merit'] ?? array() ),
-		fn( $r ) => is_numeric( $r['closing'] ?? null ) && ( '' === $list || ( $r['list'] ?? '' ) === $list ) && ( '' === $cat || ( $r['category'] ?? '' ) === $cat )
+		fn( $r ) => is_numeric( $r['closing'] ?? null ) && ( '' === $list || ( $r['list'] ?? '' ) === $list ) && ( '' === $cat || ( $r['category'] ?? '' ) === $cat ) && ( '' === $shift || ( $r['shift'] ?? '' ) === $shift )
 	);
 	if ( ! $rows ) {
 		return array();
@@ -58,9 +58,9 @@ function am_band_rows( array $uni, string $list, string $cat ): array {
 
 /** Shortcode handler. */
 function am_sc_bands( $atts ): string {
-	$atts = shortcode_atts( array( 'uni' => '', 'list' => '', 'category' => '', 'width' => '2' ), (array) $atts, 'am_bands' );
+	$atts = shortcode_atts( array( 'uni' => '', 'list' => '', 'category' => '', 'shift' => '', 'width' => '2' ), (array) $atts, 'am_bands' );
 	$uni  = am_uni( am_uni_attr( $atts ) );
-	$rows = am_band_rows( $uni, (string) $atts['list'], (string) $atts['category'] );
+	$rows = am_band_rows( $uni, (string) $atts['list'], (string) $atts['category'], (string) $atts['shift'] );
 	if ( count( $rows ) < 3 ) {
 		return '';
 	}
