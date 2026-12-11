@@ -200,18 +200,11 @@ function am_sc_pcollege( $atts ): string {
 		. ( $low ? '<p>Below the closing merit, the real limit is the ' . esc_html( $test ) . ' pass mark: at least ' . ( 'BDS' === $pw ? '50' : '55' ) . '% (' . $floor . '/' . $mtot . ') for ' . esc_html( $pw ) . ', whatever the aggregate (<a href="' . esc_url( home_url( '/mdcat-passing-marks/' ) ) . '">MDCAT passing marks</a>).</p>' : '' )
 		. '<p>Merit changes every year, so treat this as a guide. Work out your own aggregate with the <a href="' . esc_url( home_url( $calc ) ) . '">' . esc_html( 'nums' === ( $uni['slug'] ?? '' ) ? 'NUMS aggregate calculator' : 'MDCAT aggregate calculator' ) . '</a>. Private colleges set their own fee; check the college and the ' . esc_html( $us ) . ' admission notice for the current session.</p>';
 
-	// 6. Other private college pages.
+	// 6. Neighbouring private college pages (AdSense review 2026-12-10: 3 above and 3 below by
+	// closing merit instead of every college; the hubs link all of them).
 	$links = am_pcollege_links_html( $uni, $campus );
 	if ( $links ) {
-		$html .= '<h2>Other private college merit pages</h2>' . $links;
-	}
-	// GSC audit 2026-11-21: private college pages get the most clicks; link the public college
-	// pages from them so Google crawls those (still "discovered - not indexed").
-	if ( 'uhs' === ( $uni['slug'] ?? '' ) && function_exists( 'am_college_links_html' ) ) {
-		$public = am_college_links_html( $uni, '', false );
-		if ( $public ) {
-			$html .= '<h2>Public MBBS college merit pages</h2>' . $public;
-		}
+		$html .= '<h2>Private colleges with a similar merit</h2>' . $links;
 	}
 	return $html;
 }
@@ -219,7 +212,11 @@ function am_sc_pcollege( $atts ): string {
 /** One line of links to the private college pages of a university (current campus left out). */
 function am_pcollege_links_html( array $uni, string $current = '' ): string {
 	$links = array();
-	foreach ( array_keys( am_pcollege_newest( $uni, 'MBBS (private)' ) ) as $campus ) {
+	$keys  = array_values( array_filter( array_keys( am_pcollege_newest( $uni, 'MBBS (private)' ) ), fn( $c ) => $c === $current || ( ! empty( $uni['private_colleges'][ $c ]['path'] ) && am_find_page( (string) $uni['private_colleges'][ $c ]['path'] ) ) ) );
+	if ( '' !== $current && function_exists( 'am_near_keys' ) ) {
+		$keys = am_near_keys( $keys, $current );
+	}
+	foreach ( $keys as $campus ) {
 		$m = (array) ( $uni['private_colleges'][ $campus ] ?? array() );
 		if ( $campus !== $current && ! empty( $m['path'] ) && am_find_page( (string) $m['path'] ) ) {
 			$links[] = '<a href="' . esc_url( home_url( (string) $m['path'] ) ) . '">' . esc_html( (string) ( $m['short'] ?? $campus ) ) . '</a>';
@@ -231,6 +228,9 @@ function am_pcollege_links_html( array $uni, string $current = '' ): string {
 	}
 	if ( $links && '' !== $current && $hub && am_find_page( $hub ) ) {
 		$links[] = '<a href="' . esc_url( home_url( $hub ) ) . '">' . esc_html( 'All ' . ( $uni['short'] ?? '' ) . ' private colleges' ) . '</a>';
+	}
+	if ( $links && '' !== $current && 'uhs' === ( $uni['slug'] ?? '' ) && am_find_page( '/mdcat-merit-list/' ) ) {
+		$links[] = '<a href="' . esc_url( home_url( '/mdcat-merit-list/' ) ) . '">Public MBBS colleges</a>';
 	}
 	return $links ? '<p class="am-links">' . implode( ' · ', $links ) . '</p>' : '';
 }

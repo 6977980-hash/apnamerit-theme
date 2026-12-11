@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.59.0 (2026-12-11)
+
+AdSense "Low value content" P0 (review 2026-12-10; owner picked P0+P1+P2).
+- Trust line label from `trust_label`: NUMS college pages "Figures from official NUMS lists", program pages name their universities (were "Figures from official UHS lists").
+- Author box on generated pages: "Compiled from the official lists and checked by".
+- College pages link the 3 colleges above and 3 below by closing merit (`am_near_keys`) plus the hubs, instead of every college.
+- College pages: the Roman Urdu section answers the marks question only; the FAQ keeps the merit question (same answer was printed twice).
+- Author page: predictor wording.
+
 ## 0.58.0 (2026-12-11)
 
 COMSATS Spring 2026 (GSC gap item 6, Bing check; owner: "han theek he dhondo").

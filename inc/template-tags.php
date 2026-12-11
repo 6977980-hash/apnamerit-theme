@@ -247,7 +247,7 @@ function am_author_box_html( array $page = array() ): string {
 	if ( '' === $name ) {
 		return '';
 	}
-	$lead = am_page_generated( $page ) ? 'Text generated from the official data; figures checked by' : 'Written and checked by';
+	$lead = am_page_generated( $page ) ? 'Compiled from the official lists and checked by' : 'Written and checked by';
 	return '<aside class="am-author" aria-label="Author"><p><strong>' . esc_html( $lead ) . ' <a href="' . esc_url( (string) am_site( 'author.url', home_url( '/about/#author' ) ) ) . '" rel="author">' . esc_html( $name ) . '</a></strong>, ' . esc_html( (string) am_site( 'author.role' ) ) . ' of ' . esc_html( (string) am_site( 'brand' ) ) . '.</p><p>' . esc_html( (string) am_site( 'author.bio' ) ) . ' <a href="' . esc_url( home_url( '/editorial-policy/' ) ) . '">Editorial policy</a>.</p></aside>';
 }
 

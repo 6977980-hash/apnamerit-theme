@@ -480,6 +480,22 @@ def main() -> int:
     pages = data["pages"]
     nums = json.loads(NUMS.read_text(encoding="utf-8"))
     want = build(uhs) + build_private(uhs, uhs) + build_bds(uhs) + build_private(nums, uhs)
+    for p in want:
+        # AdSense review 2026-12-10 (low value content): the Roman Urdu section under ru_heading already
+        # gives these two answers, so they are not repeated in the FAQ.
+        # The FAQ keeps the Roman Urdu merit answer; the Roman Urdu section now answers the marks
+        # question only (it repeated the FAQ's figures under the same heading).
+        need = next((q for q in p["faq"] if q.get("lang") == "ur-Latn" and "kitne number chahiye" in q["q"]), None)
+        if need:
+            p["faq"].remove(need)
+            p["ru_heading"] = need["q"] if len(need["q"]) <= 70 else need["q"].replace(" mein kitne number chahiye?", " mein kitne number?")
+        else:
+            p["ru_heading"] = p["ru_heading"].replace(" ka merit kitna jata hai?", " ke liye MDCAT mein kitne number chahiye?")
+        paras = re.findall(r"<p>.*?</p>", p["roman_urdu"], flags=re.S)
+        if len(paras) > 1:
+            p["roman_urdu"] = "".join(paras[1:]).replace("is merit tak", "upar diye gaye closing merit tak")
+        if 'uni="nums"' in p.get("content", ""):
+            p["trust_label"] = "Figures from official NUMS lists"
     have = [p for p in pages if p.get("college")]
     hubs = hub_descriptions(uhs)
     if "--check" in sys.argv:

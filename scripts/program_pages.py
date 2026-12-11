@@ -197,6 +197,7 @@ def build(cfg: dict, unis: dict, data_year: int, source_labels: dict) -> list[di
             "published": TODAY,
             "updated_from_data": True,
             "generated": True,
+            "trust_label": f"Figures from official {joined} lists",
             "program": prog["slug"],
             "answer": answer,
             "answer_source": hi.get("source_url", ""),

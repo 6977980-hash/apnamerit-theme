@@ -322,14 +322,18 @@ function am_college_links_html( array $uni, string $current, bool $heading = tru
 	$all = $finals[ array_key_first( $finals ) ];
 	uasort( $all, fn( $a, $b ) => (float) $b['closing'] <=> (float) $a['closing'] );
 	$links = array();
-	foreach ( array_keys( $all ) as $campus ) {
+	// AdSense review 2026-12-10 (low value content): a college page links its 3 neighbours above and
+	// below by closing merit, not all 37 colleges; the hubs still link every college.
+	$keys = array_values( array_filter( array_keys( $all ), fn( $c ) => $c === $current || ( ! empty( $uni['colleges'][ $c ]['path'] ) && am_find_page( (string) $uni['colleges'][ $c ]['path'] ) ) ) );
+	$keys = '' !== $current ? am_near_keys( $keys, $current ) : $keys;
+	foreach ( $keys as $campus ) {
 		$m = (array) ( $uni['colleges'][ $campus ] ?? array() );
 		if ( $campus === $current || empty( $m['path'] ) || ! am_find_page( (string) $m['path'] ) ) {
 			continue;
 		}
 		$links[] = '<a href="' . esc_url( home_url( (string) $m['path'] ) ) . '">' . esc_html( (string) ( $m['short'] ?? $campus ) ) . '</a>';
 	}
-	foreach ( ( $heading ? array( '/mdcat-merit-list/private/' => 'Private MBBS colleges', '/mdcat-merit-list/bds/' => 'BDS colleges' ) : array() ) as $path => $label ) {
+	foreach ( ( $heading ? array( '/mdcat-merit-list/' => 'All public MBBS colleges', '/mdcat-merit-list/private/' => 'Private MBBS colleges', '/mdcat-merit-list/bds/' => 'BDS colleges' ) : array() ) as $path => $label ) {
 		if ( am_find_page( $path ) ) {
 			$links[] = '<a href="' . esc_url( home_url( $path ) ) . '">' . esc_html( $label ) . '</a>';
 		}
@@ -337,7 +341,18 @@ function am_college_links_html( array $uni, string $current, bool $heading = tru
 	if ( ! $links ) {
 		return '';
 	}
-	return ( $heading ? '<h2>Other medical college merit pages</h2>' : '' ) . '<p class="am-links">' . implode( ' · ', $links ) . '</p>';
+	return ( $heading ? '<h2>Colleges with a similar merit</h2>' : '' ) . '<p class="am-links">' . implode( ' · ', $links ) . '</p>';
+}
+
+/** Up to $k keys on each side of $current in an ordered list (the current key left out). */
+function am_near_keys( array $keys, string $current, int $k = 3 ): array {
+	$keys = array_values( $keys );
+	$i    = array_search( $current, $keys, true );
+	if ( false === $i ) {
+		return array_slice( $keys, 0, 2 * $k );
+	}
+	$from = max( 0, min( $i - $k, count( $keys ) - 2 * $k - 1 ) );
+	return array_values( array_diff( array_slice( $keys, $from, 2 * $k + 1 ), array( $current ) ) );
 }
 
 // [am_college_links uni="uhs"]: one line of links to every public college page (private/BDS pages, UHS admission).
