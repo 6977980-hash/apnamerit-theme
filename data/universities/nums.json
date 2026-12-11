@@ -36,6 +36,23 @@
    "slug": "cmh-bahawalpur",
    "short": "CMH Bahawalpur",
    "path": "/nums-merit-list/cmh-bahawalpur/"
+  },
+  "Wah Medical College, Wah Cantt": {
+   "slug": "wah",
+   "short": "Wah Medical College",
+   "path": "/nums-merit-list/wah-medical-college/"
+  },
+  "HITEC Institute of Medical Sciences, Taxila Cantt": {
+   "slug": "hitec",
+   "short": "HITEC IMS Taxila",
+   "path": "/nums-merit-list/hitec/",
+   "bds_campus": "HITEC Dental College, Taxila Cantt"
+  },
+  "Quetta Institute of Medical Sciences, Quetta Cantt": {
+   "slug": "qims",
+   "short": "QIMS Quetta",
+   "path": "/nums-merit-list/qims/",
+   "bds_campus": "Quetta College of Dentistry (QCD), Quetta"
   }
  },
  "defaults": {

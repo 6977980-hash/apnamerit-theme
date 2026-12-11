@@ -182,11 +182,20 @@
    "path": "/mdcat-merit-list/m-islam/"
   }
  },
+ "bds_colleges": {
+  "Margalla Institute of Health Sciences, Rawalpindi": {
+   "slug": "margalla",
+   "short": "Margalla Institute",
+   "path": "/mdcat-merit-list/margalla/",
+   "program": "BDS (private)"
+  }
+ },
  "colleges": {
   "Allama Iqbal Medical College (AIMC), Lahore": {
    "slug": "aimc",
    "short": "AIMC",
-   "path": "/mdcat-merit-list/aimc/"
+   "path": "/mdcat-merit-list/aimc/",
+   "title_name": "Allama Iqbal (AIMC)"
   },
   "Ameer-ud-Din Medical College (AMC), Lahore": {
    "slug": "amc",
@@ -201,7 +210,8 @@
   "Fatima Jinnah Medical College (FJMC), Lahore": {
    "slug": "fjmc",
    "short": "FJMC",
-   "path": "/mdcat-merit-list/fjmc/"
+   "path": "/mdcat-merit-list/fjmc/",
+   "title_name": "Fatima Jinnah (FJMC)"
   },
   "Gujranwala Medical College (GMC), Gujranwala": {
    "slug": "gmc",
@@ -211,12 +221,14 @@
   "Khawaja Muhammad Safdar Medical College, Sialkot (KMSMC)": {
    "slug": "kmsmc",
    "short": "KMSMC Sialkot",
-   "path": "/mdcat-merit-list/kmsmc/"
+   "path": "/mdcat-merit-list/kmsmc/",
+   "title_name": "Khawaja Safdar Medical College"
   },
   "King Edward Medical University (KEMC), Lahore": {
    "slug": "kemu",
    "short": "KEMU",
-   "path": "/mdcat-merit-list/kemu/"
+   "path": "/mdcat-merit-list/kemu/",
+   "title_name": "King Edward (KEMU)"
   },
   "Narowal Medical College, Narowal": {
    "slug": "narowal",
@@ -236,17 +248,20 @@
   "Punjab Medical College (PMC), Faisalabad": {
    "slug": "pmc",
    "short": "PMC Faisalabad",
-   "path": "/mdcat-merit-list/pmc/"
+   "path": "/mdcat-merit-list/pmc/",
+   "title_name": "Punjab Medical College"
   },
   "Quaid-e-Azam Medical College (QAMC), Bahawalpur": {
    "slug": "qamc",
    "short": "QAMC Bahawalpur",
-   "path": "/mdcat-merit-list/qamc/"
+   "path": "/mdcat-merit-list/qamc/",
+   "title_name": "Quaid-e-Azam (QAMC)"
   },
   "Rawalpindi Medical College (RMC), Rawalpindi": {
    "slug": "rmc",
    "short": "RMC Rawalpindi",
-   "path": "/mdcat-merit-list/rmc/"
+   "path": "/mdcat-merit-list/rmc/",
+   "title_name": "Rawalpindi Medical College"
   },
   "Sahiwal Medical College (SLMC), Sahiwal": {
    "slug": "slmc",
@@ -261,12 +276,14 @@
   "Services Institute of Medical Sciences (SIMS), Lahore": {
    "slug": "sims",
    "short": "SIMS",
-   "path": "/mdcat-merit-list/sims/"
+   "path": "/mdcat-merit-list/sims/",
+   "title_name": "Services (SIMS) Lahore"
   },
   "Sheikh Zayed Medical College (SZMC), Rahim Yar Khan": {
    "slug": "szmc",
    "short": "SZMC Rahim Yar Khan",
-   "path": "/mdcat-merit-list/szmc/"
+   "path": "/mdcat-merit-list/szmc/",
+   "title_name": "Sheikh Zayed (SZMC) RYK"
   }
  },
  "seats": {

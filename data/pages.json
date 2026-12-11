@@ -453,7 +453,7 @@
     {
       "path": "/mdcat-merit-list/kemu/",
       "keyword": "kemu merit",
-      "title": "KEMU Merit {session:uhs}: MBBS Closing Merit by List",
+      "title": "King Edward (KEMU) Merit List {session:uhs}: MBBS Closing Merit",
       "description": "KEMU merit 2026-27: MBBS closed at 95.37% in the 3rd UHS list, 94.87% in the final 2025 list. Every list, rank and MDCAT needed. Official UHS data.",
       "h1": "King Edward Medical University (KEMC), Lahore MBBS Merit {session:uhs}",
       "crumb": "KEMU merit",
@@ -557,7 +557,7 @@
     {
       "path": "/mdcat-merit-list/aimc/",
       "keyword": "aimc merit",
-      "title": "AIMC Merit {session:uhs}: MBBS Closing Merit by List",
+      "title": "Allama Iqbal (AIMC) Merit List {session:uhs}: MBBS Closing Merit",
       "description": "AIMC merit 2026-27: MBBS closed at 94.87% in the 3rd UHS list, 94.45% in the final 2025 list. Every list, rank and MDCAT needed. Official UHS data.",
       "h1": "Allama Iqbal Medical College (AIMC), Lahore MBBS Merit {session:uhs}",
       "crumb": "AIMC merit",
@@ -662,7 +662,7 @@
     {
       "path": "/mdcat-merit-list/sims/",
       "keyword": "sims merit",
-      "title": "SIMS Merit {session:uhs}: MBBS Closing Merit by List",
+      "title": "Services (SIMS) Lahore Merit List {session:uhs}: Closing Merit",
       "description": "SIMS merit 2026-27: MBBS closed at 94.38% in the 3rd UHS list, 94.23% in the final 2025 list. Every list, rank and MDCAT needed. Official UHS data.",
       "h1": "Services Institute of Medical Sciences (SIMS), Lahore MBBS Merit {session:uhs}",
       "crumb": "SIMS merit",
@@ -767,7 +767,7 @@
     {
       "path": "/mdcat-merit-list/nishtar/",
       "keyword": "nishtar medical college merit",
-      "title": "Nishtar Medical College Merit {session:uhs}: MBBS Closing Merit",
+      "title": "Nishtar Medical College Merit List {session:uhs}: Closing Merit",
       "description": "Nishtar Medical College merit 2026-27: MBBS closed at 94.16% in the 3rd UHS list, 94.15% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Nishtar Medical College (NMC), Multan MBBS Merit {session:uhs}",
       "crumb": "Nishtar Medical College merit",
@@ -872,7 +872,7 @@
     {
       "path": "/mdcat-merit-list/amc/",
       "keyword": "ameer-ud-din medical college merit",
-      "title": "Ameer-ud-Din Medical College Merit {season_year}: MBBS Closing Merit",
+      "title": "Ameer-ud-Din Medical College Merit List {session:uhs}",
       "description": "Ameer-ud-Din Medical College merit 2026-27: MBBS closed at 93.87% in the 3rd UHS list, 94.01% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Ameer-ud-Din Medical College (AMC), Lahore MBBS Merit {session:uhs}",
       "crumb": "Ameer-ud-Din Medical College merit",
@@ -977,7 +977,7 @@
     {
       "path": "/mdcat-merit-list/rmc/",
       "keyword": "rmc rawalpindi merit",
-      "title": "RMC Rawalpindi Merit {session:uhs}: MBBS Closing Merit by List",
+      "title": "Rawalpindi Medical College Merit List {session:uhs}: Closing Merit",
       "description": "RMC Rawalpindi merit 2026-27: MBBS closed at 94.00% in the 3rd UHS list, 93.93% in the final 2025 list. Every list, rank and MDCAT needed. Updated.",
       "h1": "Rawalpindi Medical College (RMC), Rawalpindi MBBS Merit {session:uhs}",
       "crumb": "RMC Rawalpindi merit",
@@ -1082,7 +1082,7 @@
     {
       "path": "/mdcat-merit-list/fjmc/",
       "keyword": "fjmc merit",
-      "title": "FJMC Merit {session:uhs}: MBBS Closing Merit by List",
+      "title": "Fatima Jinnah (FJMC) Merit List {session:uhs}: MBBS Closing Merit",
       "description": "FJMC merit 2026-27: MBBS closed at 93.67% in the 3rd UHS list, 93.81% in the final 2025 list. Every list, rank and MDCAT needed. Official UHS data.",
       "h1": "Fatima Jinnah Medical College (FJMC), Lahore MBBS Merit {session:uhs}",
       "crumb": "FJMC merit",
@@ -1187,7 +1187,7 @@
     {
       "path": "/mdcat-merit-list/pmc/",
       "keyword": "pmc faisalabad merit",
-      "title": "PMC Faisalabad Merit {session:uhs}: MBBS Closing Merit by List",
+      "title": "Punjab Medical College Merit List {session:uhs}: Closing Merit",
       "description": "PMC Faisalabad merit 2026-27: MBBS closed at 93.66% in the 3rd UHS list, 93.79% in the final 2025 list. Every list, rank and MDCAT needed. Updated.",
       "h1": "Punjab Medical College (PMC), Faisalabad MBBS Merit {session:uhs}",
       "crumb": "PMC Faisalabad merit",
@@ -1292,7 +1292,7 @@
     {
       "path": "/mdcat-merit-list/qamc/",
       "keyword": "qamc bahawalpur merit",
-      "title": "QAMC Bahawalpur Merit {session:uhs}: MBBS Closing Merit by List",
+      "title": "Quaid-e-Azam (QAMC) Merit List {session:uhs}: MBBS Closing Merit",
       "description": "QAMC Bahawalpur merit 2026-27: MBBS closed at 93.51% in the 3rd UHS list, 93.72% in the final 2025 list. Every list, rank and MDCAT needed. Updated.",
       "h1": "Quaid-e-Azam Medical College (QAMC), Bahawalpur MBBS Merit {session:uhs}",
       "crumb": "QAMC Bahawalpur merit",
@@ -1397,7 +1397,7 @@
     {
       "path": "/mdcat-merit-list/gmc/",
       "keyword": "gujranwala medical college merit",
-      "title": "Gujranwala Medical College Merit {session:uhs}: MBBS Closing Merit",
+      "title": "Gujranwala Medical College Merit List {session:uhs}: Closing Merit",
       "description": "Gujranwala Medical College merit 2026-27: MBBS closed at 93.43% in the 3rd UHS list, 93.67% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Gujranwala Medical College (GMC), Gujranwala MBBS Merit {session:uhs}",
       "crumb": "Gujranwala Medical College merit",
@@ -1502,7 +1502,7 @@
     {
       "path": "/mdcat-merit-list/slmc/",
       "keyword": "sahiwal medical college merit",
-      "title": "Sahiwal Medical College Merit {session:uhs}: MBBS Closing Merit",
+      "title": "Sahiwal Medical College Merit List {session:uhs}: Closing Merit",
       "description": "Sahiwal Medical College merit 2026-27: MBBS closed at 93.41% in the 3rd UHS list, 93.66% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Sahiwal Medical College (SLMC), Sahiwal MBBS Merit {session:uhs}",
       "crumb": "Sahiwal Medical College merit",
@@ -1607,7 +1607,7 @@
     {
       "path": "/mdcat-merit-list/kmsmc/",
       "keyword": "kmsmc sialkot merit",
-      "title": "KMSMC Sialkot Merit {session:uhs}: MBBS Closing Merit by List",
+      "title": "Khawaja Safdar Medical College Merit List {session:uhs}",
       "description": "KMSMC Sialkot merit 2026-27: MBBS closed at 93.40% in the 3rd UHS list, 93.63% in the final 2025 list. Every list, rank and MDCAT needed. Updated.",
       "h1": "Khawaja Muhammad Safdar Medical College, Sialkot (KMSMC) MBBS Merit {session:uhs}",
       "crumb": "KMSMC Sialkot merit",
@@ -1712,7 +1712,7 @@
     {
       "path": "/mdcat-merit-list/nsmc/",
       "keyword": "nawaz sharif medical college merit",
-      "title": "Nawaz Sharif Medical College Merit {season_year}: MBBS Closing Merit",
+      "title": "Nawaz Sharif Medical College Merit List {session:uhs}",
       "description": "Nawaz Sharif Medical College merit 2026-27: MBBS closed at 93.35% in the 3rd UHS list, 93.60% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Nawaz Sharif Medical College, University of Gujrat (NSMC) MBBS Merit {session:uhs}",
       "crumb": "Nawaz Sharif Medical College merit",
@@ -1817,7 +1817,7 @@
     {
       "path": "/mdcat-merit-list/smc/",
       "keyword": "sargodha medical college merit",
-      "title": "Sargodha Medical College Merit {session:uhs}: MBBS Closing Merit",
+      "title": "Sargodha Medical College Merit List {session:uhs}: Closing Merit",
       "description": "Sargodha Medical College merit 2026-27: MBBS closed at 93.35% in the 3rd UHS list, 93.59% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Sargodha Medical College (SMC), Sargodha MBBS Merit {session:uhs}",
       "crumb": "Sargodha Medical College merit",
@@ -1922,7 +1922,7 @@
     {
       "path": "/mdcat-merit-list/szmc/",
       "keyword": "szmc rahim yar khan merit",
-      "title": "SZMC Rahim Yar Khan Merit {season_year}: MBBS Closing Merit by List",
+      "title": "Sheikh Zayed (SZMC) RYK Merit List {session:uhs}: Closing Merit",
       "description": "SZMC Rahim Yar Khan merit 2026-27: MBBS closed at 93.28% in the 3rd UHS list, 93.54% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Sheikh Zayed Medical College (SZMC), Rahim Yar Khan MBBS Merit {session:uhs}",
       "crumb": "SZMC Rahim Yar Khan merit",
@@ -2027,7 +2027,7 @@
     {
       "path": "/mdcat-merit-list/dgmc/",
       "keyword": "dg khan medical college merit",
-      "title": "DG Khan Medical College Merit {session:uhs}: MBBS Closing Merit",
+      "title": "DG Khan Medical College Merit List {session:uhs}: Closing Merit",
       "description": "DG Khan Medical College merit 2026-27: MBBS closed at 93.29% in the 3rd UHS list, 93.53% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "D.G. Khan Medical College (DGMC), D.G Khan MBBS Merit {session:uhs}",
       "crumb": "DG Khan Medical College merit",
@@ -2132,7 +2132,7 @@
     {
       "path": "/mdcat-merit-list/narowal/",
       "keyword": "narowal medical college merit",
-      "title": "Narowal Medical College Merit {session:uhs}: MBBS Closing Merit",
+      "title": "Narowal Medical College Merit List {session:uhs}: Closing Merit",
       "description": "Narowal Medical College merit 2026-27: MBBS closed at 93.27% in the 3rd UHS list, 93.51% in the final 2025 list. Every list, rank and MDCAT needed.",
       "h1": "Narowal Medical College, Narowal MBBS Merit {session:uhs}",
       "crumb": "Narowal Medical College merit",
@@ -4075,6 +4075,75 @@
       ]
     },
     {
+      "path": "/mdcat-merit-list/margalla/",
+      "keyword": "margalla institute merit list",
+      "title": "Margalla Institute Merit List {session:uhs}: BDS Closing Merit",
+      "description": "Margalla Institute merit list 2025: BDS closed at 65.69% in the 3rd UHS private list, 81.46% in the 1st. Rank and MDCAT marks needed. BDS only.",
+      "h1": "Margalla Institute of Health Sciences, Rawalpindi Merit List {session:uhs}",
+      "crumb": "Margalla Institute merit",
+      "parents": [
+        "/mdcat-merit-list/bds/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-12-11",
+      "updated_from_data": true,
+      "college": "margalla",
+      "answer": "Margalla Institute of Health Sciences, Rawalpindi admits BDS students only, through UHS private-sector lists. It closed at 65.69% on open merit in the 3rd (latest published) 2025 UHS private BDS selection list, after 81.46% in the 1st list, the 6th highest of the 18 private dental colleges in Punjab.",
+      "answer_source": "https://uhs.edu.pk/3selecionlistprivatebdsom25.php",
+      "content": "[am_pcollege uni=\"uhs\" college=\"margalla\"]",
+      "faq": [
+        {
+          "q": "What was the Margalla Institute BDS merit in 2025?",
+          "a": "65.69% on open merit in the 3rd UHS private BDS selection list of 2025-26, the latest UHS published. The 1st list closed at 81.46%."
+        },
+        {
+          "q": "How much did Margalla Institute merit drop from the 1st list?",
+          "a": "15.77 points in 2025: from 81.46% in the 1st list to 65.69% in the 3rd list."
+        },
+        {
+          "q": "Does Margalla Institute offer MBBS?",
+          "a": "No. In the UHS private-sector lists Margalla Institute of Health Sciences, Rawalpindi appears only for BDS (dentistry)."
+        },
+        {
+          "q": "How many MDCAT marks are needed for Margalla Institute?",
+          "a": "The MDCAT pass mark is the real limit: at least 90/180 (50%) for BDS. The 2025 closing merit of 65.69% needed about 73/180 with 1000/1100 in FSc and Matric."
+        },
+        {
+          "q": "Margalla Institute ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "2025 ki 3rd (latest) UHS private BDS list mein Margalla Institute ka open merit 65.69% par close hua. Pehli list mein yeh 81.46% tha. Yahan sirf BDS hota hai, MBBS nahi."
+        }
+      ],
+      "roman_urdu": "<p>2025 ki 3rd (latest) UHS private BDS list mein Margalla Institute ka open merit <strong>65.69%</strong> par close hua. Pehli list mein yeh 81.46% tha. Yahan sirf BDS hota hai, MBBS nahi.</p><p>BDS ke liye MDCAT mein kam az kam 90/180 (50%) zaroori hain. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Margalla Institute ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS 3rd selection list, private BDS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/3selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS 1st selection list, private BDS 2025 (open merit)",
+          "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "UHS Final Order of Merit, private BDS 2025",
+          "url": "https://www.uhs.edu.pk/finalombdsmlprivate25.php",
+          "fetched": "2026-11-05"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/bds/",
+        "/mdcat-merit-list/private/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-passing-marks/",
+        "/compare/",
+        "/uhs-mbbs-admission/"
+      ]
+    },
+    {
       "path": "/nums-merit-list/cmh-multan/",
       "keyword": "cmh multan merit list",
       "title": "CMH Multan Merit List {year:nums}: MBBS Closing Merit",
@@ -4107,7 +4176,7 @@
         },
         {
           "q": "Where does CMH Multan rank among private medical colleges?",
-          "a": "1st of 8 NUMS private MBBS colleges by 2026 closing merit, next to Quetta Institute of Medical Sciences, Quetta Cantt (88.31%)."
+          "a": "1st of 8 NUMS private MBBS colleges by 2026 closing merit, next to QIMS Quetta (88.31%)."
         },
         {
           "q": "CMH Multan ka merit kitna jata hai?",
@@ -4181,7 +4250,7 @@
         },
         {
           "q": "Where does CMH Kharian rank among private medical colleges?",
-          "a": "5th of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Bahawalpur (88.01%) and Wah Medical College, Wah Cantt (87.47%)."
+          "a": "5th of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Bahawalpur (88.01%) and Wah Medical College (87.47%)."
         },
         {
           "q": "CMH Kharian ka merit kitna jata hai?",
@@ -4255,7 +4324,7 @@
         },
         {
           "q": "Where does CMH Lahore rank among private medical colleges?",
-          "a": "3rd of 8 NUMS private MBBS colleges by 2026 closing merit, between Quetta Institute of Medical Sciences, Quetta Cantt (88.31%) and CMH Bahawalpur (88.01%)."
+          "a": "3rd of 8 NUMS private MBBS colleges by 2026 closing merit, between QIMS Quetta (88.31%) and CMH Bahawalpur (88.01%)."
         },
         {
           "q": "What was the BDS merit at CMH Lahore?",
@@ -4333,7 +4402,7 @@
         },
         {
           "q": "Where does KIMS Karachi rank among private medical colleges?",
-          "a": "8th of 8 NUMS private MBBS colleges by 2026 closing merit, next to HITEC Institute of Medical Sciences, Taxila Cantt (87.45%)."
+          "a": "8th of 8 NUMS private MBBS colleges by 2026 closing merit, next to HITEC IMS Taxila (87.45%)."
         },
         {
           "q": "KIMS Karachi ka merit kitna jata hai?",
@@ -4449,6 +4518,228 @@
       ]
     },
     {
+      "path": "/nums-merit-list/wah-medical-college/",
+      "keyword": "wah medical college merit list",
+      "title": "Wah Medical College Merit List {year:nums}: MBBS Closing Merit",
+      "description": "Wah Medical College merit list 2026-27: MBBS closed at 87.47% in the newest NUMS list, 84.10% in 2025-26. Rank and MDCAT needed. Official data.",
+      "h1": "Wah Medical College, Wah Cantt Merit List {year:nums}",
+      "crumb": "Wah Medical College merit",
+      "parents": [
+        "/nums-merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "wah",
+      "answer": "Wah Medical College, Wah Cantt closed at 87.47% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 84.10% in 2025-26. It had the 6th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "content": "[am_pcollege uni=\"nums\" college=\"wah\"]",
+      "faq": [
+        {
+          "q": "What was the Wah Medical College merit in 2026-27?",
+          "a": "87.47% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for Wah Medical College."
+        },
+        {
+          "q": "What was the Wah Medical College merit in 2025-26?",
+          "a": "84.10% in the last NUMS selection list of session 2025-26, so 2026-27 closed 3.37 points higher."
+        },
+        {
+          "q": "How many NUMS MDCAT marks are needed for Wah Medical College?",
+          "a": "With 1000/1100 in both FSc and Matric, about 169/200 in NUMS MDCAT reaches 87.47%, the 2026 closing merit. With 900/1100 in both, about 187/200."
+        },
+        {
+          "q": "Where does Wah Medical College rank among private medical colleges?",
+          "a": "6th of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Kharian (87.85%) and HITEC IMS Taxila (87.45%)."
+        },
+        {
+          "q": "Wah Medical College ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "NUMS ki newest 2026-27 list mein Wah Medical College ka MBBS open merit 87.47% par close hua; 2025-26 mein 84.10% tha."
+        },
+        {
+          "q": "Wah Medical College ke liye NUMS MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 169/200, aur dono 900/1100 hon to taqreeban 187/200 (2026 ke merit 87.47% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>NUMS ki newest 2026-27 list mein Wah Medical College ka MBBS open merit <strong>87.47%</strong> par close hua; 2025-26 mein 84.10% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 169/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "Wah Medical College ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "NUMS newest 2026-27 MBBS selection list, Wah Medical College",
+          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "NUMS last 2025-26 MBBS selection list, Wah Medical College",
+          "url": "https://numspak.edu.pk/upload/media/2026-6thmeritlist-MBBS-WMC-Wah_1769507269.pdf",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/nums-merit-list/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/mdcat-merit-list/private/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/nums-merit-list/hitec/",
+      "keyword": "hitec ims taxila merit list",
+      "title": "HITEC IMS Taxila Merit List {year:nums}: MBBS Closing Merit",
+      "description": "HITEC IMS Taxila merit list 2026-27: MBBS closed at 87.45% in the newest NUMS list, 83.97% in 2025-26. Rank and MDCAT needed. Official data.",
+      "h1": "HITEC Institute of Medical Sciences, Taxila Cantt Merit List {year:nums}",
+      "crumb": "HITEC IMS Taxila merit",
+      "parents": [
+        "/nums-merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "hitec",
+      "answer": "HITEC Institute of Medical Sciences, Taxila Cantt closed at 87.45% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 83.97% in 2025-26. It had the 7th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "content": "[am_pcollege uni=\"nums\" college=\"hitec\"]",
+      "faq": [
+        {
+          "q": "What was the HITEC IMS Taxila merit in 2026-27?",
+          "a": "87.45% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for HITEC IMS Taxila."
+        },
+        {
+          "q": "What was the HITEC IMS Taxila merit in 2025-26?",
+          "a": "83.97% in the last NUMS selection list of session 2025-26, so 2026-27 closed 3.48 points higher."
+        },
+        {
+          "q": "How many NUMS MDCAT marks are needed for HITEC IMS Taxila?",
+          "a": "With 1000/1100 in both FSc and Matric, about 168/200 in NUMS MDCAT reaches 87.45%, the 2026 closing merit. With 900/1100 in both, about 187/200."
+        },
+        {
+          "q": "Where does HITEC IMS Taxila rank among private medical colleges?",
+          "a": "7th of 8 NUMS private MBBS colleges by 2026 closing merit, between Wah Medical College (87.47%) and KIMS Karachi (87.40%)."
+        },
+        {
+          "q": "HITEC IMS Taxila ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "NUMS ki newest 2026-27 list mein HITEC IMS Taxila ka MBBS open merit 87.45% par close hua; 2025-26 mein 83.97% tha."
+        },
+        {
+          "q": "HITEC IMS Taxila ke liye NUMS MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 168/200, aur dono 900/1100 hon to taqreeban 187/200 (2026 ke merit 87.45% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>NUMS ki newest 2026-27 list mein HITEC IMS Taxila ka MBBS open merit <strong>87.45%</strong> par close hua; 2025-26 mein 83.97% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 168/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "HITEC IMS Taxila ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "NUMS newest 2026-27 MBBS selection list, HITEC IMS Taxila",
+          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "NUMS last 2025-26 MBBS selection list, HITEC IMS Taxila",
+          "url": "https://numspak.edu.pk/upload/media/2026-6thmeritlist-MBBS-HITEC-Taxila_1769507242.pdf",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/nums-merit-list/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/mdcat-merit-list/private/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
+      "path": "/nums-merit-list/qims/",
+      "keyword": "qims quetta merit list",
+      "title": "QIMS Quetta Merit List {year:nums}: MBBS Closing Merit",
+      "description": "QIMS Quetta merit list 2026-27: MBBS closed at 88.31% in the newest NUMS list, 86.73% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
+      "h1": "Quetta Institute of Medical Sciences, Quetta Cantt Merit List {year:nums}",
+      "crumb": "QIMS Quetta merit",
+      "parents": [
+        "/nums-merit-list/"
+      ],
+      "type": "content",
+      "template": "default",
+      "published": "2026-11-12",
+      "updated_from_data": true,
+      "college": "qims",
+      "answer": "Quetta Institute of Medical Sciences, Quetta Cantt closed at 88.31% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 86.73% in 2025-26. It had the 2nd highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "content": "[am_pcollege uni=\"nums\" college=\"qims\"]",
+      "faq": [
+        {
+          "q": "What was the QIMS Quetta merit in 2026-27?",
+          "a": "88.31% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for QIMS Quetta."
+        },
+        {
+          "q": "What was the QIMS Quetta merit in 2025-26?",
+          "a": "86.73% in the last NUMS selection list of session 2025-26, so 2026-27 closed 1.58 points higher."
+        },
+        {
+          "q": "How many NUMS MDCAT marks are needed for QIMS Quetta?",
+          "a": "With 1000/1100 in both FSc and Matric, about 172/200 in NUMS MDCAT reaches 88.31%, the 2026 closing merit. With 900/1100 in both, about 190/200."
+        },
+        {
+          "q": "Where does QIMS Quetta rank among private medical colleges?",
+          "a": "2nd of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Multan (88.75%) and CMH Lahore (88.31%)."
+        },
+        {
+          "q": "QIMS Quetta ka merit kitna jata hai?",
+          "lang": "ur-Latn",
+          "a": "NUMS ki newest 2026-27 list mein QIMS Quetta ka MBBS open merit 88.31% par close hua; 2025-26 mein 86.73% tha."
+        },
+        {
+          "q": "QIMS Quetta ke liye NUMS MDCAT mein kitne number chahiye?",
+          "lang": "ur-Latn",
+          "a": "FSc aur Matric dono 1000/1100 hon to taqreeban 172/200, aur dono 900/1100 hon to taqreeban 190/200 (2026 ke merit 88.31% ke hisaab se)."
+        }
+      ],
+      "roman_urdu": "<p>NUMS ki newest 2026-27 list mein QIMS Quetta ka MBBS open merit <strong>88.31%</strong> par close hua; 2025-26 mein 86.73% tha.</p><p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 172/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "ru_heading": "QIMS Quetta ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "NUMS newest 2026-27 MBBS selection list, QIMS Quetta",
+          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+          "fetched": "2026-11-12"
+        },
+        {
+          "label": "NUMS last 2025-26 MBBS selection list, QIMS Quetta",
+          "url": "https://numspak.edu.pk/upload/media/2026-6thmeritlist-MBBS-QIMS-ROC_1769507264.pdf",
+          "fetched": "2026-11-01"
+        },
+        {
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
+          "fetched": "2026-10-31"
+        }
+      ],
+      "related": [
+        "/nums-merit-list/",
+        "/mdcat-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/compare/",
+        "/mdcat-merit-list/private/",
+        "/mdcat-passing-marks/"
+      ]
+    },
+    {
       "path": "/mdcat-merit-list/private/",
       "keyword": "private medical colleges merit list",
       "title": "Private Medical Colleges Merit List {session:uhs}: College-wise",
@@ -4526,7 +4817,7 @@
       "path": "/mdcat-merit-list/bds/",
       "keyword": "bds merit list",
       "title": "BDS Merit List {season_year}: Closing Merit of Punjab Dental Colleges",
-      "description": "BDS closing merit 2025 in Punjab (UHS): public dental colleges 93.42% to 93.46%, private 73.13% to 55.87%, college-wise with 1st-list and final figures.",
+      "description": "BDS merit list 2025: every dental college lowest merit first. UHS private 55.87% to 73.13%, NUMS 84.75% to 85.23%, Punjab public 93.42% to 93.46%.",
       "h1": "BDS Merit List {year:uhs} (Punjab Dental Colleges)",
       "crumb": "BDS merit",
       "parents": [
@@ -7078,7 +7369,7 @@
       "path": "/ku-merit-list/",
       "keyword": "ku merit list",
       "title": "KU Merit List {season_year}: Closing Percentage Department-wise",
-      "description": "Karachi University closing percentage 2026 by department: Pharm-D 84.27%, BSCS 80%, open merit Psychology 82.91%, LLB 76.27%, plus evening programme merit.",
+      "description": "Karachi University closing percentage 2026 by department: Pharm-D 84.27%, UBIT BSCS 80%, open merit Psychology 82.91%, LLB 76.27%, plus evening merit.",
       "h1": "Karachi University (KU) Merit List {season_year}: Closing Percentages",
       "crumb": "KU merit list",
       "subtitle": "Admissions 2027 closing lists (October and November {season_year}), Admissions 2026 closing percentages and evening programmes",
@@ -7094,6 +7385,10 @@
         {
           "q": "What was the KU closing percentage for BS Computer Science?",
           "a": "80.00% academic percentage, with a minimum entrance test score of 50, in the Admissions 2027 list dated 19 October 2026. Software Engineering closed at 78.82% and Artificial Intelligence at 79.73%."
+        },
+        {
+          "q": "What is the UBIT merit list 2026?",
+          "a": "UBIT (KU Department of Computer Science) closed at 80.00% for BS Computer Science, 79.73% for Artificial Intelligence and 78.82% for Software Engineering in the morning, Admissions 2027, with at least 50 in the entrance test. Evening: BSCS 71.81%, BSSE 64.00%."
         },
         {
           "q": "What is KU's open merit closing percentage?",

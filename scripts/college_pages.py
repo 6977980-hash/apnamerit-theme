@@ -88,6 +88,7 @@ def build(uhs: dict) -> list[dict]:
     for i, campus in enumerate(order):
         meta = uhs["colleges"][campus]
         s, path = meta["short"], meta["path"]
+        tn = meta.get("title_name", s)
         x = final[campus]["closing"]
         y = first[campus]["closing"]
         z = prev.get(campus, {}).get("closing")
@@ -181,8 +182,9 @@ def build(uhs: dict) -> list[dict]:
             "keyword": f"{s.lower()} merit",
             # Title year = current UHS session (owner 2026-11-21); page figures keep their data year.
             # Same wording as before; "2026-27" where it fits in 60 characters, else "2026" ({season_year}).
-            "title": title_year(next(t for t in (f"{s} Merit {{y}}: MBBS Closing Merit by List", f"{s} Merit {{y}}: MBBS Closing Merit")
-                                     if len(t.replace("{y}", "2025")) <= 60 or "Closing Merit by" not in t)),
+            # GSC gap queries 2026-12-11: searchers type the full name and "merit list" (title_name in uhs.json).
+            "title": title_year(next((t for t in (f"{tn} Merit List {{y}}: MBBS Closing Merit", f"{tn} Merit List {{y}}: Closing Merit")
+                                      if len(t.replace("{y}", SESSION)) <= 60), f"{tn} Merit List {{y}}")),
             "description": desc,
             "h1": f"{campus} MBBS Merit {{session:uhs}}",  # cross-check R-02: same session as the title
             "crumb": f"{s} merit",
@@ -371,6 +373,77 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
     return out
 
 
+def build_bds(uhs: dict) -> list[dict]:
+    """BDS-only private colleges (GSC gap queries 2026-12-11, Margalla): `bds_colleges` in uhs.json,
+    rendered live by [am_pcollege] with the college's `program`."""
+    prog = "BDS (private)"
+    rows = [r for r in uhs["merit"] if r["program"] == prog and r["category"] == "Open merit"]
+    last = {}
+    for r in rows:
+        if r["list"] != "1st" and (r["campus"] not in last or r["year"] > last[r["campus"]]["year"]):
+            last[r["campus"]] = r
+    top = max(r["year"] for r in last.values())
+    last = {c: r for c, r in last.items() if r["year"] == top}
+    order = sorted(last, key=lambda c: -last[c]["closing"])
+    n = len(order)
+    md = next(p for p in uhs["formulas"][0]["parts"] if p["key"] == "mdcat")
+    T = md["total"]
+    floor = math.ceil(0.50 * T - 1e-9)  # BDS pass mark, 50% (PM&DC MDCAT regulations)
+    out = []
+    for campus, meta in uhs.get("bds_colleges", {}).items():
+        s, path, slug = meta["short"], meta["path"], meta["slug"]
+        r = last[campus]
+        x, year, ln = r["closing"], r["year"], r["list"]
+        y = next(p for p in rows if p["campus"] == campus and p["year"] == year and p["list"] == "1st")["closing"]
+        i = order.index(campus)
+        rank = "highest" if i == 0 else "lowest" if i == n - 1 else ordinal(i + 1) + " highest"
+        sess = f"{year}-{str(year + 1)[2:]}"
+        m0, m1 = mdcat_needed(uhs, x, 900), mdcat_needed(uhs, x, 1000)
+        drop = round(y, 2) - round(x, 2)
+        answer = (f"{campus} admits BDS students only, through UHS private-sector lists. It closed at {pct(x)} on open merit in the {ln} "
+                  f"(latest published) {year} UHS private BDS selection list, after {pct(y)} in the 1st list, the {rank} of the {n} private dental colleges in Punjab.")
+        need = (f"With 1000/1100 in both FSc and Matric, about {m1}/{T} in MDCAT reaches {pct(x)}. With 900/1100 in both, about {m0}/{T}."
+                if m1 >= floor else
+                f"The MDCAT pass mark is the real limit: at least {floor}/{T} (50%) for BDS. The {year} closing merit of {pct(x)} needed about {m1}/{T} with 1000/1100 in FSc and Matric.")
+        ru_figs = (f"{year} ki {ln} (latest) UHS private BDS list mein {s} ka open merit <strong>{pct(x)}</strong> par close hua. "
+                   f"Pehli list mein yeh {pct(y)} tha. Yahan sirf BDS hota hai, MBBS nahi.")
+        faq = [{"q": f"What was the {s} BDS merit in {year}?",
+                "a": f"{pct(x)} on open merit in the {ln} UHS private BDS selection list of {sess}, the latest UHS published. The 1st list closed at {pct(y)}."},
+               {"q": f"How much did {s} merit drop from the 1st list?", "a": f"{drop:.2f} points in {year}: from {pct(y)} in the 1st list to {pct(x)} in the {ln} list."},
+               {"q": f"Does {s} offer MBBS?", "a": f"No. In the UHS private-sector lists {campus} appears only for BDS (dentistry)."},
+               {"q": f"How many MDCAT marks are needed for {s}?", "a": need},
+               {"q": f"{s} ka merit kitna jata hai?", "lang": "ur-Latn", "a": re.sub(r"</?strong>", "", ru_figs)}]
+        ru = (f"<p>{ru_figs}</p><p>BDS ke liye MDCAT mein kam az kam {floor}/{T} (50%) zaroori hain. "
+              f"Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>")
+        desc = fit(f"{s} merit list {year}: BDS closed at {pct(x)} in the {ln} UHS private list, {pct(y)} in the 1st", [". Rank and MDCAT marks needed.", " BDS only.", " Official data."])
+        out.append({
+            "path": path,
+            "keyword": f"{s.lower()} merit list",
+            "title": title_year(next(t for t in (f"{s} Merit List {{y}}: BDS Closing Merit", f"{s} Merit {{y}}: BDS Closing Merit")
+                                     if len(t.replace("{y}", SESSION)) <= 60)),
+            "description": desc,
+            "h1": f"{campus} Merit List {{session:uhs}}",
+            "crumb": f"{s} merit",
+            "parents": ["/mdcat-merit-list/bds/"],
+            "type": "content",
+            "template": "default",
+            "published": "2026-12-11",
+            "updated_from_data": True,
+            "college": slug,
+            "answer": answer,
+            "answer_source": r["source_url"],
+            "content": f"[am_pcollege uni=\"uhs\" college=\"{slug}\"]",
+            "faq": faq,
+            "roman_urdu": ru,
+            "ru_heading": f"{s} ka merit kitna jata hai?",
+            "sources": [{"label": f"UHS {ln} selection list, private BDS {year} (open merit)", "url": r["source_url"], "fetched": "2026-11-12"},
+                        {"label": f"UHS 1st selection list, private BDS {year} (open merit)", "url": f"https://uhs.edu.pk/1selecionlistprivatebdsom{str(year)[2:]}.php", "fetched": "2026-11-12"}]
+                       + ([{"label": f"UHS Final Order of Merit, private BDS {year}", "url": r["position_source_url"], "fetched": "2026-11-05"}] if r.get("position_source_url") else []),
+            "related": ["/mdcat-merit-list/bds/", "/mdcat-merit-list/private/", "/mdcat-aggregate-calculator/", "/mdcat-passing-marks/", "/compare/", "/uhs-mbbs-admission/"],
+        })
+    return out
+
+
 def hub_descriptions(uhs: dict) -> dict[str, str]:
     """GSC audit 2026-12-06: MDCAT hub and private hub descriptions lead with the newest list of the
     newest season (the pages show it live via [am_merit_table] / [am_newest_list])."""
@@ -406,7 +479,7 @@ def main() -> int:
     data = json.loads(PAGES.read_text(encoding="utf-8"))
     pages = data["pages"]
     nums = json.loads(NUMS.read_text(encoding="utf-8"))
-    want = build(uhs) + build_private(uhs, uhs) + build_private(nums, uhs)
+    want = build(uhs) + build_private(uhs, uhs) + build_bds(uhs) + build_private(nums, uhs)
     have = [p for p in pages if p.get("college")]
     hubs = hub_descriptions(uhs)
     if "--check" in sys.argv:

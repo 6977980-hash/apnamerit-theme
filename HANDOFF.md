@@ -24,6 +24,15 @@ Report: project files `apnamerit.com/ideas/2026-12-09-upcoming-lists-and-data-ga
 - `/merit-list/cyber-security/` via data/programs.json + `scripts/program_pages.py`.
 - Watches: NUMS 2026-27 (provisional 10 Dec, 1st MBBS selection 17 Dec, 1st BDS 21 Jan; numspak.edu.pk 403 to container), COMSATS Spring 2027 UG lists (Isb 6 Jan, Lahore 15 Jan, Attock/Wah 19 Jan, Abbottabad/Vehari 20 Jan, Sahiwal 25 Jan).
 
+## GSC gap queries 1-5 (v0.57.0, 2026-12-11)
+
+Report: project files `apnamerit.com/gsc/gsc-gap-queries-2026-12-11.md`. Owner chose "1 se 5 sab".
+- Public college titles from `title_name` (uhs.json `colleges`) when set; else `short`. Titles of /uet-merit-list/, /uhs-mbbs-admission/, /merit-list/ stay until the ~24 Dec recheck.
+- `bds_colleges` (uhs.json): BDS-only colleges (Margalla). `build_bds` writes their page; `[am_pcollege]` reads `program` from the college meta (BDS pass mark 50%). New BDS-only colleges: add an entry + run college_pages.py + og.py.
+- `[am_bds_low]` on the BDS hub follows the data (UHS public final, UHS private latest, NUMS newest). Update the BDS hub text when 2026-27 BDS lists arrive (UHS 1st list 11 Jan 2027, NUMS 7 Jan 2027).
+- NUMS pages wah, hitec, qims added; the NUMS by-session table prefers a session's newest list over its 1st list.
+- KU page: `#ubit` section is hand-written (figures from the KU Admissions 2027 test-based and evening PDFs).
+
 ## GSC recheck P1 (v0.56.0, 2026-12-11)
 
 Report: project files `apnamerit.com/gsc/gsc-recheck-2026-12-11.md` (7-10 Dec 206 clicks vs 110, CTR 2.0%). Owner chose full P1.

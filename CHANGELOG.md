@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.57.0 (2026-12-11)
+
+GSC gap queries 2026-12-11 (report: project files `apnamerit.com/gsc/gsc-gap-queries-2026-12-11.md`), owner chose items 1 to 5.
+- Public college page titles use the name people search plus "Merit List" (`title_name` in uhs.json `colleges`, e.g. "King Edward (KEMU) Merit List 2026-27: MBBS Closing Merit").
+- BDS: `[am_bds_low]` table on /mdcat-merit-list/bds/ (every UHS public, UHS private and NUMS dental college, lowest merit first); BDS-only college page /mdcat-merit-list/margalla/ (`bds_colleges` in uhs.json, `build_bds` in scripts/college_pages.py, `[am_pcollege]` follows the college's `program`).
+- Private hub: `[am_newest_list ... table="low"]` lists the newest 2026-27 list lowest first with city, plus a by-city line.
+- NUMS college pages /nums-merit-list/wah-medical-college/, /nums-merit-list/hitec/, /nums-merit-list/qims/ (`private_colleges` in nums.json). NUMS session table now shows a session's newest list, not its 1st list.
+- /ku-merit-list/: UBIT section (BSCS, BSAI, BSSE morning and evening closing, Admissions 2027) and FAQ.
+
 ## 0.56.0 (2026-12-11)
 
 GSC recheck 2026-12-11 P1 (report: project files `apnamerit.com/gsc/gsc-recheck-2026-12-11.md`), owner chose "Poora P1".

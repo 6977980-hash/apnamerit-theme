@@ -13,7 +13,8 @@ defined( 'ABSPATH' ) || exit;
 
 /** Campus and meta for a private college slug, or [ '', [] ]. */
 function am_pcollege_find( array $uni, string $slug ): array {
-	foreach ( (array) ( $uni['private_colleges'] ?? array() ) as $campus => $c ) {
+	// bds_colleges (GSC gap queries 2026-12-11): BDS-only colleges such as Margalla; their `program` is BDS (private).
+	foreach ( (array) ( $uni['private_colleges'] ?? array() ) + (array) ( $uni['bds_colleges'] ?? array() ) as $campus => $c ) {
 		if ( ( $c['slug'] ?? '' ) === $slug ) {
 			return array( (string) $campus, (array) $c );
 		}
@@ -84,7 +85,11 @@ function am_pcollege_table( array $uni, string $campus, string $program, string 
 	$byyear = array();
 	foreach ( (array) ( $uni['merit'] ?? array() ) as $r ) {
 		if ( ( $r['campus'] ?? '' ) === $campus && ( $r['program'] ?? '' ) === $program && 'Open merit' === ( $r['category'] ?? '' ) ) {
-			$byyear[ (int) $r['year'] ] = $r;
+			// The newest list of a session wins over its 1st list (NUMS 2026-27 has both).
+			$old = $byyear[ (int) $r['year'] ] ?? null;
+			if ( null === $old || in_array( $old['list'] ?? '', array( '1st', '1st list' ), true ) ) {
+				$byyear[ (int) $r['year'] ] = $r;
+			}
 		}
 	}
 	ksort( $byyear );
@@ -109,7 +114,8 @@ function am_sc_pcollege( $atts ): string {
 	$atts = shortcode_atts( array( 'uni' => '', 'college' => '' ), (array) $atts, 'am_pcollege' );
 	$uni  = am_uni( am_uni_attr( $atts ) );
 	list( $campus, $meta ) = am_pcollege_find( $uni, sanitize_key( (string) $atts['college'] ) );
-	$prog = 'MBBS (private)';
+	$prog = (string) ( $meta['program'] ?? 'MBBS (private)' );
+	$pw   = str_starts_with( $prog, 'BDS' ) ? 'BDS' : 'MBBS';
 	$all  = am_pcollege_newest( $uni, $prog );
 	if ( '' === $campus || empty( $all[ $campus ] ) ) {
 		return am_stub( 'am_pcollege', $atts );
@@ -121,9 +127,9 @@ function am_sc_pcollege( $atts ): string {
 	$html  = '';
 
 	// 1. Closing merit in every list (UHS) or by session (NUMS).
-	$html .= '<h2>' . esc_html( $short . ' MBBS closing merit' ) . '</h2>' . am_pcollege_table( $uni, $campus, $prog, $short );
+	$html .= '<h2>' . esc_html( $short . ' ' . $pw . ' closing merit' ) . '</h2>' . am_pcollege_table( $uni, $campus, $prog, $short );
 	if ( ! empty( $uni['private_trail'] ) ) {
-		$html .= '<p>Each figure is the lowest open-merit aggregate placed at ' . esc_html( $short ) . ' in that ' . esc_html( $us ) . ' private-sector selection list. Merit falls from list to list as students take seats elsewhere, so the last list is the one to compare with.</p>';
+		$html .= '<p>Each figure is the lowest open-merit ' . esc_html( $pw ) . ' aggregate placed at ' . esc_html( $short ) . ' in that ' . esc_html( $us ) . ' private-sector selection list. Merit falls from list to list as students take seats elsewhere, so the last list is the one to compare with.</p>';
 	} else {
 		$html .= '<p>Each figure is the lowest aggregate in the newest ' . esc_html( $us ) . ' selection list for ' . esc_html( $short ) . '. ' . esc_html( $us ) . ' does not say a list is the last one, so a later list could have closed a little lower.</p>';
 	}
@@ -154,9 +160,12 @@ function am_sc_pcollege( $atts ): string {
 	if ( $pos < $n - 1 ) {
 		$near[] = am_pcollege_name( $uni, $names[ $pos + 1 ] ) . ' (' . esc_html( am_pct( $all[ $names[ $pos + 1 ] ]['closing'] ) ) . ') below it';
 	}
-	$list  = ! empty( $uni['private_trail'] ) ? 'final' : 'newest';
-	$html .= '<h2>Where ' . esc_html( $short ) . ' ranks</h2><p>In the ' . esc_html( $list . ' ' . $year ) . ' list, ' . esc_html( $short ) . ' had the ' . esc_html( 0 === $pos ? 'highest' : ( $n - 1 === $pos ? 'lowest' : am_ordinal( $pos + 1 ) . ' highest' ) ) . ' open-merit closing merit of the ' . $n . ' private MBBS colleges admitting through ' . esc_html( $us ) . ( $near ? ', with ' . implode( ' and ', $near ) : '' ) . '.</p>';
-	$pub = am_college_finals( $uni );
+	$list  = ! empty( $uni['private_trail'] ) ? ( 'BDS' === $pw ? 'latest' : 'final' ) : 'newest';
+	$html .= '<h2>Where ' . esc_html( $short ) . ' ranks</h2><p>In the ' . esc_html( $list . ' ' . $year ) . ' list, ' . esc_html( $short ) . ' had the ' . esc_html( 0 === $pos ? 'highest' : ( $n - 1 === $pos ? 'lowest' : am_ordinal( $pos + 1 ) . ' highest' ) ) . ' open-merit closing merit of the ' . $n . ' private ' . esc_html( 'BDS' === $pw ? 'dental' : 'MBBS' ) . ' colleges admitting through ' . esc_html( $us ) . ( $near ? ', with ' . implode( ' and ', $near ) : '' ) . '.</p>';
+	$pub = 'MBBS' === $pw ? am_college_finals( $uni ) : array();
+	if ( 'BDS' === $pw ) {
+		$html .= '<p>Every Punjab dental college, public and private, is on the <a href="' . esc_url( home_url( '/mdcat-merit-list/bds/' ) ) . '">BDS merit list</a>, lowest merit first.</p>';
+	}
 	if ( $pub ) {
 		$py  = array_key_first( $pub );
 		$low = min( array_map( fn( $r ) => (float) $r['closing'], $pub[ $py ] ) );
@@ -174,7 +183,7 @@ function am_sc_pcollege( $atts ): string {
 	$mtot  = (int) ( $mpart['total'] ?? 180 );
 	$test  = (string) ( $mpart['label'] ?? 'MDCAT' );
 	$calc  = (string) ( $f['calculator_path'] ?? '/mdcat-aggregate-calculator/' );
-	$floor = (int) ceil( 0.55 * $mtot - 1e-9 ); // MBBS pass mark 55% (Punjab admission policy 2026-27, para 3; PM&DC; NUMS 2026-27 notice)
+	$floor = (int) ceil( ( 'BDS' === $pw ? 0.50 : 0.55 ) * $mtot - 1e-9 ); // MBBS pass mark 55%, BDS 50% (Punjab admission policy 2026-27, para 3; PM&DC; NUMS 2026-27 notice)
 	$rows  = '';
 	$low   = false;
 	foreach ( array( 900, 1000, 1050 ) as $m ) {
@@ -188,7 +197,7 @@ function am_sc_pcollege( $atts ): string {
 	}
 	$html .= '<h2>' . esc_html( $test . ' marks needed for ' . $short ) . '</h2><p>The ' . esc_html( $test ) . ' score that would have reached ' . esc_html( am_pct( $row['closing'] ) ) . ' (the ' . esc_html( $list . ' ' . $year ) . ' closing merit) with the ' . esc_html( $us ) . ' formula (50% ' . esc_html( $test ) . ', 40% FSc, 10% Matric), for the same marks in FSc and Matric:</p>'
 		. '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( $test . ' score needed for ' . $short . ' at its ' . $year . ' closing merit' ) . '</caption><thead><tr><th scope="col">FSc and Matric</th><th scope="col">' . esc_html( $test ) . ' needed</th></tr></thead><tbody>' . $rows . '</tbody></table></div>'
-		. ( $low ? '<p>Below the closing merit, the real limit is the ' . esc_html( $test ) . ' pass mark: at least 55% (' . $floor . '/' . $mtot . ') for MBBS, whatever the aggregate (<a href="' . esc_url( home_url( '/mdcat-passing-marks/' ) ) . '">MDCAT passing marks</a>).</p>' : '' )
+		. ( $low ? '<p>Below the closing merit, the real limit is the ' . esc_html( $test ) . ' pass mark: at least ' . ( 'BDS' === $pw ? '50' : '55' ) . '% (' . $floor . '/' . $mtot . ') for ' . esc_html( $pw ) . ', whatever the aggregate (<a href="' . esc_url( home_url( '/mdcat-passing-marks/' ) ) . '">MDCAT passing marks</a>).</p>' : '' )
 		. '<p>Merit changes every year, so treat this as a guide. Work out your own aggregate with the <a href="' . esc_url( home_url( $calc ) ) . '">' . esc_html( 'nums' === ( $uni['slug'] ?? '' ) ? 'NUMS aggregate calculator' : 'MDCAT aggregate calculator' ) . '</a>. Private colleges set their own fee; check the college and the ' . esc_html( $us ) . ' admission notice for the current session.</p>';
 
 	// 6. Other private college pages.
@@ -237,7 +246,7 @@ function am_sc_pcollege_links( $atts ): string {
  * `list_trail` season, with its source. Follows the data, so a new list needs no text edit.
  */
 function am_sc_newest_list( $atts ): string {
-	$atts    = shortcode_atts( array( 'uni' => '', 'program' => 'MBBS (private)' ), (array) $atts, 'am_newest_list' );
+	$atts    = shortcode_atts( array( 'uni' => '', 'program' => 'MBBS (private)', 'table' => '' ), (array) $atts, 'am_newest_list' );
 	$uni     = am_uni( am_uni_attr( $atts ) );
 	$program = (string) $atts['program'];
 	$rows    = array_values( array_filter( array_merge( (array) ( $uni['list_trail'] ?? array() ), (array) ( $uni['private_trail'] ?? array() ) ), fn( $t ) => is_array( $t ) && ( $t['program'] ?? '' ) === $program && is_numeric( $t['closing'] ?? null ) ) );
@@ -256,7 +265,77 @@ function am_sc_newest_list( $atts ): string {
 	$sess  = $year . '-' . substr( (string) ( $year + 1 ), 2 );
 	return '<p><strong>Newest: ' . esc_html( $sess . ' ' . am_ordinal( $no ) ) . ' list.</strong> In the ' . esc_html( am_ordinal( $no ) ) . ' UHS ' . esc_html( str_replace( array( 'MBBS (private)', 'MBBS (public)' ), array( 'private MBBS', 'public MBBS' ), $program ) ) . ' selection list of ' . esc_html( $sess ) . ' (open merit), '
 		. esc_html( $name( $hi ) ) . ' closed highest at <strong>' . esc_html( am_pct( $hi['closing'] ) ) . '</strong> and ' . esc_html( $name( $lo ) ) . ' lowest at <strong>' . esc_html( am_pct( $lo['closing'] ) ) . '</strong>, across '
-		. esc_html( (string) count( $rows ) ) . ' colleges. Each college page below has every list. Source: ' . am_source_link( (string) $hi['source_url'] ) . '.</p>';
+		. esc_html( (string) count( $rows ) ) . ' colleges. Each college page below has every list. Source: ' . am_source_link( (string) $hi['source_url'] ) . '.</p>'
+		. ( 'low' === $atts['table'] ? am_newest_low_table( $uni, $rows, $sess, $no ) : '' );
+}
+
+/**
+ * table="low" (GSC gap queries 2026-12-11: "lowest merit private medical college", city searches):
+ * the same newest list, lowest closing first, with the city, then the lowest college in each city.
+ */
+function am_newest_low_table( array $uni, array $rows, string $sess, int $no ): string {
+	$rows  = array_reverse( $rows );
+	// City: text after the last comma without notes in brackets; names with no comma end with the city (Queens Medical College Kasur).
+	$city  = function ( $t ) {
+		$c = trim( (string) preg_replace( '/\s*\([^)]*\)/', '', (string) $t['campus'] ) );
+		$p = strrpos( $c, ',' );
+		return false === $p ? (string) preg_replace( '/^.*\s/', '', $c ) : trim( substr( $c, $p + 1 ) );
+	};
+	$body  = '';
+	$cities = array();
+	foreach ( $rows as $i => $t ) {
+		$c     = $city( $t );
+		$body .= '<tr><td>' . ( $i + 1 ) . '</td><th scope="row">' . am_pcollege_name( $uni, (string) $t['campus'] ) . '</th><td>' . esc_html( $c ) . '</td><td>' . esc_html( am_pct( $t['closing'] ) ) . '</td></tr>';
+		$cities[ $c ] ??= array( 0, $t );
+		++$cities[ $c ][0];
+	}
+	uasort( $cities, fn( $a, $b ) => $b[0] <=> $a[0] );
+	$by = array();
+	foreach ( $cities as $c => $v ) {
+		$by[] = '<strong>' . esc_html( $c ) . '</strong> ' . esc_html( $v[0] . ( 1 === $v[0] ? ' college' : ' colleges' ) . ', lowest ' . am_pct( $v[1]['closing'] ) );
+	}
+	return '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( 'Private MBBS colleges by closing merit, lowest first: ' . am_ordinal( $no ) . ' UHS list ' . $sess . ' (open merit)' ) . '</caption>'
+		. '<thead><tr><th scope="col">#</th><th scope="col">College</th><th scope="col">City</th><th scope="col">Closing merit</th></tr></thead><tbody>' . $body . '</tbody></table></div>'
+		. '<p>By city: ' . implode( '; ', $by ) . '.</p>';
+}
+
+/** Page path of a college for a BDS campus name (BDS-only college, or the dental section of a private MBBS college). */
+function am_bds_page( array $uni, string $campus ): string {
+	foreach ( (array) ( $uni['bds_colleges'] ?? array() ) + (array) ( $uni['private_colleges'] ?? array() ) as $c => $m ) {
+		if ( ( $c === $campus || ( $m['bds_campus'] ?? '' ) === $campus ) && ! empty( $m['path'] ) && am_find_page( (string) $m['path'] ) ) {
+			return (string) $m['path'];
+		}
+	}
+	return '';
+}
+
+/**
+ * [am_bds_low] (GSC gap queries 2026-12-11: "lowest merit dental college", "bds merit list"): every
+ * BDS college, UHS public + private and NUMS, newest closing merit, lowest first.
+ */
+function am_sc_bds_low( $atts ): string {
+	$rows = array();
+	foreach ( array( array( 'uhs', 'BDS (public)', 'Public (UHS)' ), array( 'uhs', 'BDS (private)', 'Private (UHS)' ), array( 'nums', 'BDS (private)', 'Private (NUMS)' ) ) as $g ) {
+		$uni = am_uni( $g[0] );
+		foreach ( am_pcollege_newest( $uni, $g[1] ) as $campus => $r ) {
+			$rows[] = array( $uni, (string) $campus, $r, $g[2] );
+		}
+	}
+	if ( ! $rows ) {
+		return am_stub( 'am_bds_low', (array) $atts );
+	}
+	usort( $rows, fn( $a, $b ) => (float) $a[2]['closing'] <=> (float) $b[2]['closing'] );
+	$body = '';
+	foreach ( $rows as $i => $x ) {
+		list( $uni, $campus, $r, $sector ) = $x;
+		$path  = am_bds_page( $uni, $campus );
+		$name  = $path ? '<a href="' . esc_url( home_url( $path ) ) . '">' . esc_html( $campus ) . '</a>' : esc_html( $campus );
+		$sess  = (int) $r['year'] . '-' . substr( (string) ( (int) $r['year'] + 1 ), 2 );
+		$list  = 'Latest published' === ( $r['list'] ?? '' ) ? 'newest' : (string) $r['list'];
+		$body .= '<tr><td>' . ( $i + 1 ) . '</td><th scope="row">' . $name . '</th><td>' . esc_html( am_pct( $r['closing'] ) ) . '</td><td>' . esc_html( $sector ) . '</td><td>' . esc_html( $sess . ', ' . $list . ' list' ) . '</td><td>' . am_source_link( (string) $r['source_url'], (string) ( $r['archive_url'] ?? '' ) ) . '</td></tr>';
+	}
+	return '<div class="am-table-wrap"><table class="am-table"><caption>All BDS colleges by newest closing merit, lowest first (open merit; UHS public final list, UHS private latest list, NUMS newest list)</caption>'
+		. '<thead><tr><th scope="col">#</th><th scope="col">College</th><th scope="col">Closing merit</th><th scope="col">Sector</th><th scope="col">List</th><th scope="col">Source</th></tr></thead><tbody>' . $body . '</tbody></table></div>';
 }
 
 add_action(
@@ -265,6 +344,7 @@ add_action(
 		add_shortcode( 'am_pcollege', 'am_sc_pcollege' );
 		add_shortcode( 'am_pcollege_links', 'am_sc_pcollege_links' );
 		add_shortcode( 'am_newest_list', 'am_sc_newest_list' );
+		add_shortcode( 'am_bds_low', 'am_sc_bds_low' );
 	}
 );
 
