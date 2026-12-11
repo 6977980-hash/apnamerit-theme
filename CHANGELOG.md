@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.62.0 (2026-12-12)
+
+AdSense P2 trust: author page and About page now have the owner's photo (assets/img/ali-ahmad.webp/.jpg), city (Okara), education (BS Sociology), that he runs the site alongside a government job, and why he started it (owner's own reasons, 2026-12-12). Person schema gets image and city.
+
 ## 0.61.0 (2026-12-11)
 
 AdSense "Low value content" P1, program pages: hand-written analysis section on the 6 program pages (data/programs.json `explainer`, added by scripts/program_pages.py): campus spread, test vs no-test formulas, morning vs evening, SE/AI/Cyber against CS at the same university, EE against computing.

@@ -28,6 +28,8 @@ function am_person_node(): array {
 				'addressLocality' => am_site( 'author.city' ),
 				'addressCountry'  => 'PK',
 			) : null,
+			'image'    => am_site( 'author.image' ) ? get_theme_file_uri( (string) am_site( 'author.image' ) ) : null,
+			'alumniOf' => am_site( 'author.education' ) ?: null,
 			'sameAs'   => am_site( 'author.same_as' ) ?: null,
 		)
 	);
