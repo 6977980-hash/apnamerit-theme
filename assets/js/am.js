@@ -104,7 +104,7 @@
         var o = {};
         for (var k in r) o[k] = r[k];
         o.gap = Math.round((agg - r.ref) * 100) / 100;
-        o.chance = chance(agg, r.ref, band);
+        o.chance = chance(agg, r.ref, r.band || band); // per-university band (cross-check R-11)
         return o;
       })
       .sort(function (a, b) { return b.ref - a.ref; });
@@ -277,6 +277,7 @@
     var unis = {};
     list.forEach(function (r) { unis[r.uni || ''] = true; });
     if (Object.keys(unis).length !== 1 || list.length < 2) return '';
+    band = list[0].band || band;
     var rows = list.filter(function (r) { return r.chance !== 'unlikely' || r.gap >= -band * 2; })
       .sort(function (a, b) { return b.ref - a.ref; });
     if (rows.length < 2) return '';

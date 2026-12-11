@@ -46,6 +46,25 @@ function am_compare_data(): array {
 			}
 		}
 	}
+	// A season still running (no default list yet, e.g. UHS 2026-27) shows its newest selection list
+	// from list_trail / private_trail, the same figure as the college pages (cross-check 2026-12-11 R-04).
+	foreach ( am_unis() as $slug => $uni ) {
+		$list = (string) ( $uni['defaults']['list'] ?? 'Final' );
+		$best = array();
+		foreach ( array_merge( (array) ( $uni['list_trail'] ?? array() ), (array) ( $uni['private_trail'] ?? array() ) ) as $t ) {
+			if ( ! is_numeric( $t['closing'] ?? null ) || empty( $t['list_no'] ) ) {
+				continue;
+			}
+			$id = $slug . ':' . am_slug( (string) $t['program'] . ' ' . ( $t['campus'] ?? '' ) . ' ' );
+			$y  = (int) $t['year'];
+			$has = $out[ $id ]['years'][ $y ] ?? null;
+			if ( ! $has || $has[1] === $list || (int) $t['list_no'] <= ( $best[ $id ][ $y ] ?? 1 ) ) {
+				continue;
+			}
+			$best[ $id ][ $y ]         = (int) $t['list_no'];
+			$out[ $id ]['years'][ $y ] = array( round( (float) $t['closing'], 2 ), am_ordinal( (int) $t['list_no'] ), (string) $t['source_url'] );
+		}
+	}
 	// A year published without a shift (UET 2024 portal) joins the program's only shift entry, so
 	// its history stays in one row; with two shifts it stays separate (we cannot tell which).
 	foreach ( $out as $id => $o ) {

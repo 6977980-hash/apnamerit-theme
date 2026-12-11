@@ -162,6 +162,12 @@ function am_live_html( string $slug ): string {
 		return '';
 	}
 	$done[ $slug ] = true;
+	// Gone two days after its date on the server too: a box hidden by am.js after load moved the
+	// home calculator up by ~280 px on phones (CLS 0.19, cross-check 2026-12-11 R-05).
+	$end = strtotime( (string) $live['date'] . ' 00:00:00 Asia/Karachi' );
+	if ( $end && time() > $end + 2 * DAY_IN_SECONDS ) {
+		return '';
+	}
 	$out   = ! empty( $live['out'] ) && ! empty( $live['url'] );
 	$ts    = (int) strtotime( (string) $live['checked'] );
 	$at    = wp_date( 'j M, g:i A', $ts, new DateTimeZone( 'Asia/Karachi' ) ) . ' PKT';

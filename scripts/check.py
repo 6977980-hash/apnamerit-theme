@@ -631,7 +631,8 @@ def check_faq(loaded: dict[str, object]) -> None:
     closings: set[str] = set()
     for name, u in loaded.items():
         if name.startswith("data/universities/") and isinstance(u, dict):
-            for r in u.get("merit", []) or []:
+            # Selection-list trails count too: college pages quote the newest list of a running season.
+            for r in (u.get("merit", []) or []) + (u.get("list_trail", []) or []) + (u.get("private_trail", []) or []):
                 c = r.get("closing")
                 if isinstance(c, (int, float)):
                     # + half-up rounding, as PHP number_format() prints it (69.625 -> 69.63).

@@ -29,6 +29,14 @@ function am_tokens( string $text ): string {
 			$text
 		);
 	}
+	if ( str_contains( $text, '{band:' ) && function_exists( 'am_uni_band' ) ) {
+		// Predictor Borderline band of one university (cross-check 2026-12-11 R-11), e.g. "1.5" or "6".
+		$text = (string) preg_replace_callback(
+			'/\{band:([a-z0-9-]+)\}/',
+			fn( $m ) => (string) am_uni_band( am_uni( $m[1] ) ),
+			$text
+		);
+	}
 	if ( str_contains( $text, '{predict_count}' ) ) {
 		$text = str_replace( '{predict_count}', (string) array_sum( array_map( fn( $u ) => count( am_predict_rows( $u ) ), am_unis() ) ), $text );
 	}

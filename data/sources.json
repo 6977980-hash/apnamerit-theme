@@ -8,12 +8,12 @@
    "documents": [
     {
      "label": "PM&DC Admissions, Curriculum and Conduct Policy and Regulations 2026 (aggregate formula)",
-     "url": "https://pmdc.pk/Documents/law/Notification%20PM%26DC%20%28ADMISSIONS%2C%20CURRICULUM%20AND%20CONDUCT%29%20POLICY%20AND%20REGULATIONS%202026.pdf",
+     "url": "https://pmdc.pk/Documents/law/PM%26DC%20%28ADMISSIONS%2C%20CURRICULUM%20AND%20CONDUCT%29%20POLICY%20AND%20REGULATIONS%202026.pdf",
      "fetched": "2026-10-31"
     },
     {
      "label": "PM&DC Admissions Regulations 2025 (aggregate formula)",
-     "url": "https://pmdc.pk/Documents/law/Admissions%20Regulations-2025.pdf",
+     "url": "https://web.archive.org/web/20260519124001/https://pmdc.pk/Documents/law/Admissions%20Regulations-2025.pdf",
      "fetched": "2026-10-31"
     },
     {
@@ -98,6 +98,26 @@
      "label": "Private BDS 2025-26, 1st selection list (open merit)",
      "url": "https://uhs.edu.pk/1selecionlistprivatebdsom25.php",
      "fetched": "2026-10-31"
+    },
+    {
+     "label": "Public MBBS 2026-27, 2nd selection list (UHS list portal, 24 Nov 2026)",
+     "url": "https://publicmbbs.uhs.edu.pk/merit-lists/1",
+     "fetched": "2026-12-11"
+    },
+    {
+     "label": "Public MBBS 2026-27, 3rd selection list (UHS list portal, 3 Dec 2026)",
+     "url": "https://publicmbbs.uhs.edu.pk/merit-lists/2",
+     "fetched": "2026-12-11"
+    },
+    {
+     "label": "Private MBBS 2026-27, 2nd selection list (UHS list portal, 24 Nov 2026)",
+     "url": "https://privatembbs.uhs.edu.pk/merit-lists/2",
+     "fetched": "2026-12-11"
+    },
+    {
+     "label": "Private MBBS 2026-27, 3rd selection list (UHS list portal, 3 Dec 2026)",
+     "url": "https://privatembbs.uhs.edu.pk/merit-lists/4",
+     "fetched": "2026-12-11"
     }
    ]
   },

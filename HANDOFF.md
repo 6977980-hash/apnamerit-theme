@@ -2,6 +2,14 @@
 
 
 
+## ChatGPT audit cross-check fixes (v0.55.0, 2026-12-11)
+
+Report: project files `apnamerit.com/audit/2026-12-11-chatgpt-crosscheck/chatgpt-audit-crosscheck-2026-12-11.md`. Owner approved R-01..R-05 + R-11 ("theek 6 fix krdo").
+- On each new UHS 2026-27 list: add it to list_trail/private_trail, set TRAIL_CHECKED in scripts/college_pages.py, add its portal URL + label to data/sources.json (uhs documents), run `python3 scripts/college_pages.py`. Answers/FAQs then quote it.
+- Predictor band is computed from the data (am_uni_band in inc/shortcodes.php); texts use {band:<slug>}. It changes by itself when a new year is added.
+- Not fixed: UET Lahore UG Prospectus Fall 2026 PDF (admission.uet.edu.pk/uploads/downloads/262b6351-...pdf) is 404 and has no Wayback copy; UET downloads page no longer lists it. Replace when UET posts the Fall 2027 prospectus.
+- Optional items R-06..R-10 not approved yet.
+
 ## NUMS calculator + NUMS 2026-27 lists (v0.54.0, 2026-12-09)
 
 - NUMS 2026-27 MBBS lists came out much earlier than third-party sites said: official schedule (numspak.edu.pk news "Centralized Admissions MBBS / BDS Session 2026-27") had provisional list 30 Nov, 1st selection list 3 Dec (actual 1 Dec), BDS 1st list 7 Jan 2027, classes 15 Feb / 15 Mar 2027. Lists page: news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27 (1st 1 Dec, 2nd 4 Dec, 3rd 8 Dec; one college-wise PDF per list + a Baluchistan-domicile PDF).

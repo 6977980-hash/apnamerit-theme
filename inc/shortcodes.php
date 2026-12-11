@@ -29,8 +29,48 @@
 
 defined( 'ABSPATH' ) || exit;
 
-/** Borderline band (± percentage points) around the reference closing merit. */
+/** Smallest Borderline band (± percentage points) around the reference closing merit. */
 const AM_BAND = 1.5;
+
+/**
+ * Borderline band of one university (cross-check 2026-12-11 R-11): how much its closing merits
+ * really move from one year to the next. Median absolute change of the same program between
+ * consecutive years (default list + category), rounded up to 0.5, never below AM_BAND. With no
+ * two consecutive years the band is AM_BAND. UHS public MBBS moves ~0.8 a year (band 1.5);
+ * PU and UET Lahore move 4-6 points, where a 1.5 band called far too many programs Strong.
+ */
+function am_uni_band( array $uni ): float {
+	static $cache = array();
+	$key = (string) ( $uni['slug'] ?? '' );
+	if ( isset( $cache[ $key ] ) ) {
+		return $cache[ $key ];
+	}
+	$list = (string) ( $uni['defaults']['list'] ?? 'Final' );
+	$cat  = (string) ( $uni['defaults']['category'] ?? 'Open merit' );
+	$by   = array();
+	foreach ( (array) ( $uni['merit'] ?? array() ) as $r ) {
+		if ( false === ( $r['predict'] ?? true ) || ( $r['list'] ?? '' ) !== $list || ( $r['category'] ?? '' ) !== $cat || ! is_numeric( $r['closing'] ?? null ) ) {
+			continue;
+		}
+		$by[ ( $r['program'] ?? '' ) . '|' . ( $r['campus'] ?? '' ) . '|' . ( $r['shift'] ?? '' ) ][ (int) $r['year'] ] = (float) $r['closing'];
+	}
+	$d = array();
+	foreach ( $by as $years ) {
+		foreach ( $years as $y => $v ) {
+			if ( isset( $years[ $y + 1 ] ) ) {
+				$d[] = abs( $years[ $y + 1 ] - $v );
+			}
+		}
+	}
+	$band = AM_BAND;
+	if ( count( $d ) >= 5 ) {
+		sort( $d );
+		$n   = count( $d );
+		$med = $n % 2 ? $d[ intdiv( $n, 2 ) ] : ( $d[ $n / 2 - 1 ] + $d[ $n / 2 ] ) / 2;
+		$band = max( AM_BAND, ceil( $med * 2 - 1e-9 ) / 2 );
+	}
+	return $cache[ $key ] = (float) $band;
+}
 
 /**
  * Normalise a university slug attribute.
@@ -408,7 +448,7 @@ function am_sc_calculator( $atts ): string {
 		'formulas' => $formulas,
 		'rows'     => $prows,
 		'noRows'   => $prows ? '' : am_no_merit_html( $uni ),
-		'band'     => AM_BAND,
+		'band'     => am_uni_band( $uni ),
 		'meritUrl' => ! empty( $uni['meritlist_path'] ) ? home_url( (string) $uni['meritlist_path'] ) : '',
 		'url'      => (string) apply_filters( 'am_calc_url', home_url( am_request_path() ), $uni ),
 		'share'    => (string) am_site( 'share.whatsapp' ),
@@ -775,6 +815,7 @@ function am_sc_predictor( $atts ): string {
 				}
 			}
 			$r['uni']    = $short;
+			$r['band']   = am_uni_band( $uni );
 			$r['prov']   = $prov;
 			// Public or private college (Tier 2 idea 9): UHS and NUMS name private seats "(private)".
 			$r['sector']             = preg_match( '/\(private\)/i', (string) $r['program'] ) ? 'Private' : 'Public';

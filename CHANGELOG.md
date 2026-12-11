@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.55.0 (2026-12-11)
+
+Fixes from the ChatGPT audit cross-check (report: project files `apnamerit.com/audit/2026-12-11-chatgpt-crosscheck/`), owner approved R-01 to R-05 and R-11.
+- R-01: college pages (17 public, 20 private UHS) answer, "merit in 2026-27" FAQ and Roman Urdu now quote the newest 2026-27 list from list_trail/private_trail (3rd list, 3 Dec 2026), not only the 1st; newest list added to Sources (TRAIL_CHECKED in scripts/college_pages.py). UHS list-portal URLs labelled in data/sources.json. check.py [faq] accepts trail figures.
+- R-02: UHS college page H1 and the two MDCAT hubs' H1 use {session:uhs} (2026-27), the same session as the titles. Titles unchanged.
+- R-03: PM&DC Regulations 2026 link moved on pmdc.pk (new URL, 16 places); Regulations 2025 link (404) now the Wayback copy of 19 May 2026.
+- R-04: /compare/ shows the newest selection list of a running season (UHS 2026-27: 3rd list) from the trails.
+- R-05: list-day box is not rendered by the server two days after its date (am.js hid it after load: home CLS 0.19 on phones).
+- R-11: predictor Borderline band per university (am_uni_band: median year-to-year change of the same program, rounded up to 0.5, minimum 1.5): UHS 1.5, KU 2, NUMS 2, PU 4.5, UET Lahore 6, others 1.5. Token {band:<slug>}; predictor, methodology and merit-list texts updated.
+
 ## 0.54.0 (2026-12-09)
 
 - NUMS aggregate calculator /nums-aggregate-calculator/ (owner lifted the no-new-calculator rule for NUMS only): 50% NUMS MDCAT (out of 200: 150 Paper I + 50 psychological test) + 40% FSc + 10% Matric, pass marks 55% MBBS / 50% BDS, FSc 60%, from the NUMS 2026-27 admission notice and MDCAT 2026 syllabus.

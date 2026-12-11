@@ -21,6 +21,7 @@ PAGES = ROOT / "data/pages.json"
 UHS = ROOT / "data/universities/uhs.json"
 PREFIX = "/mdcat-merit-list/"
 TODAY = "2026-11-01"
+TRAIL_CHECKED = "2026-12-11"  # newest UHS 2026-27 list read on the list portal; update when a newer list is added
 
 
 SESSION = "2026-27"  # rendered {session:uhs} (data/calendar.json seasons.uhs.session), for title length only
@@ -112,8 +113,14 @@ def build(uhs: dict) -> list[dict]:
             nsess = f"{ny}-{str(ny + 1)[2:]}"
             d1 = round(nf["closing"], 2) - round(y, 2)
             answer += f" In the {nsess} 1st list it closed at {pct(nf['closing'])}, {abs(d1):.2f} points {'lower' if d1 < 0 else 'higher'} than the {new} 1st list."
-        faq = ([{"q": f"What is the {s} merit in {nsess}?",
-                 "a": f"{pct(nf['closing'])} on open merit in the 1st UHS selection list for public MBBS of {nsess} (the {new} 1st list closed at {pct(y)}). Later lists usually close a little lower; in {new} the final list closed at {pct(x)}."}] if nf else []) + [
+        nl = newest_list(uhs.get("list_trail", []), "MBBS (public)", campus, new)
+        if nf and nl and nl["list_no"] > 1:  # cross-check 2026-12-11 X01: the newest list, not the 1st, is the current figure
+            answer += f" The newest {nsess} list so far, the {ordinal(nl['list_no'])}, closed at {pct(nl['closing'])} (not final yet)."
+            nq = (f"{pct(nl['closing'])} on open merit in the {ordinal(nl['list_no'])} UHS selection list for public MBBS of {nsess}, the newest list so far "
+                  f"(1st list: {pct(nf['closing'])}). More lists can follow, so it is not final; in {new} the final list closed at {pct(x)}.")
+        elif nf:
+            nq = f"{pct(nf['closing'])} on open merit in the 1st UHS selection list for public MBBS of {nsess} (the {new} 1st list closed at {pct(y)}). Later lists usually close a little lower; in {new} the final list closed at {pct(x)}."
+        faq = ([{"q": f"What is the {s} merit in {nsess}?", "a": nq}] if nf else []) + [
             {"q": f"What was the {s} merit in {new}?",
              "a": f"{pct(x)} on open merit in the {ordinal(lists)} and final UHS selection list for public MBBS ({new}-{str(new + 1)[2:]} session). The 1st list closed at {pct(y)}."},
         ]
@@ -138,7 +145,7 @@ def build(uhs: dict) -> list[dict]:
                         "a": f"Rs {fee['mbbs'][0]:,} in the first year (Rs {fee['tuition']:,} tuition plus admission fee and charges) and about Rs {fee['mbbs'][1]:,} a year after that, for session {fee['session']}. The fee is the same at every Punjab public medical college."})
         faq += [
             {"q": f"{s} ka merit kitna jata hai?", "lang": "ur-Latn",
-             "a": f"{new} ki final UHS list mein {s} ka open merit {pct(x)} par close hua" + (f"; {old} mein {pct(z)} tha." if z is not None else ".") + (f" {nsess} ki pehli list mein {pct(nf['closing'])} raha." if nf else "")},
+             "a": f"{new} ki final UHS list mein {s} ka open merit {pct(x)} par close hua" + (f"; {old} mein {pct(z)} tha." if z is not None else ".") + (f" {nsess} ki pehli list mein {pct(nf['closing'])} raha" + (f", aur ab tak ki newest ({ordinal(nl['list_no'])}) list mein {pct(nl['closing'])}." if nl and nl["list_no"] > 1 else ".") if nf else "")},
             {"q": f"{s} ke liye MDCAT mein kitne number chahiye?", "lang": "ur-Latn",
              "a": f"FSc aur Matric dono 1000/1100 hon to taqreeban {m1}/180, aur dono 1050/1100 hon to taqreeban {m2}/180 ({new} ke merit {pct(x)} ke hisaab se)."},
         ]
@@ -146,7 +153,6 @@ def build(uhs: dict) -> list[dict]:
               f"Pehli list mein yeh {pct(y)} tha, yani aakhri list tak {drop:.2f} points neeche aaya.</p>"
               f"<p>FSc aur Matric dono 1000/1100 hon to is merit tak pohanchne ke liye MDCAT mein taqreeban {m1}/180 chahiye. "
               f"Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> se nikalein.</p>")
-        nl = newest_list(uhs.get("list_trail", []), "MBBS (public)", campus, new)
         if nl:  # GSC audit 2026-12-06: lead with the newest session's newest list, searchers type 2026
             head = newest_head(s, nl, x, new)
             end = ". Every list, rank and MDCAT needed." if len(head) <= 119 else ". Every list and rank."
@@ -161,6 +167,8 @@ def build(uhs: dict) -> list[dict]:
         ]
         if nf:
             sources.insert(0, {"label": f"UHS 1st selection list, public MBBS {nsess} (open merit)", "url": nf["source_url"], "fetched": "2026-11-20"})
+        if nf and nl and nl["list_no"] > 1:
+            sources.insert(0, {"label": f"UHS {ordinal(nl['list_no'])} selection list, public MBBS {nsess} (open merit)", "url": nl["source_url"], "fetched": TRAIL_CHECKED})
         if f24:
             sources.append({"label": f"UHS last selection list {old}, {s} (open merit)", "url": f24["source_url"], "fetched": "2026-10-31"})
         if uhs.get("seats", {}).get("mbbs", {}).get(campus):
@@ -176,7 +184,7 @@ def build(uhs: dict) -> list[dict]:
             "title": title_year(next(t for t in (f"{s} Merit {{y}}: MBBS Closing Merit by List", f"{s} Merit {{y}}: MBBS Closing Merit")
                                      if len(t.replace("{y}", "2025")) <= 60 or "Closing Merit by" not in t)),
             "description": desc,
-            "h1": f"{campus} MBBS Merit {{year:uhs}}",
+            "h1": f"{campus} MBBS Merit {{session:uhs}}",  # cross-check R-02: same session as the title
             "crumb": f"{s} merit",
             "parents": ["/mdcat-merit-list/"],
             "type": "content",
@@ -273,6 +281,13 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
                 faq.insert(0, {"q": f"What is the {s} merit in {nsess}?",
                                "a": f"{pct(nf['closing'])} on open merit in the 1st UHS private MBBS selection list of {nsess} (the {year} 1st list closed at {pct(y)}). Later lists usually close lower; in {year} the final list closed at {pct(x)}."})
                 ru_figs += f" {nsess} ki pehli list mein {s} ka merit <strong>{pct(nf['closing'])}</strong> raha."
+                nl = newest_list(trail, "MBBS (private)", campus, year)
+                if nl and nl["list_no"] > 1:  # cross-check 2026-12-11 X01: newest list is the current figure
+                    k = ordinal(nl["list_no"])
+                    answer += f" The newest {nsess} list so far, the {k}, closed at {pct(nl['closing'])} (not final yet)."
+                    faq[0]["a"] = (f"{pct(nl['closing'])} on open merit in the {k} UHS private MBBS selection list of {nsess}, the newest list so far "
+                                   f"(1st list: {pct(nf['closing'])}). More lists can follow, so it is not final; in {year} the final list closed at {pct(x)}.")
+                    ru_figs += f" Ab tak ki newest ({k}) list mein <strong>{pct(nl['closing'])}</strong>."
         faq.append({"q": f"How many {tn} marks are needed for {s}?",
                     "a": (f"With 1000/1100 in both FSc and Matric, about {m1}/{T} in {tn} reaches {pct(x)}, the {year} closing merit. With 900/1100 in both, about {m0}/{T}."
                           if m1 >= floor else
@@ -322,6 +337,8 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
                        {"label": f"UHS 1st to {ordinal(lists)} selection lists, private MBBS {year}", "url": f"https://uhs.edu.pk/1selecionlistprivateom{str(year)[2:]}.php", "fetched": "2026-11-12"}]
             if nf:
                 sources.insert(0, {"label": f"UHS 1st selection list, private MBBS {nsess} (open merit)", "url": nf["source_url"], "fetched": "2026-11-20"})
+                if nl and nl["list_no"] > 1:
+                    sources.insert(0, {"label": f"UHS {ordinal(nl['list_no'])} selection list, private MBBS {nsess} (open merit)", "url": nl["source_url"], "fetched": TRAIL_CHECKED})
             if r.get("position_source_url"):
                 sources.append({"label": f"UHS Final Order of Merit, private MBBS {year}", "url": r["position_source_url"], "fetched": "2026-11-05"})
             if bds:
@@ -334,7 +351,7 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
             "title": (lambda t: t.replace("{y}", tok) if nums else title_year(t))(next(t for t in (f"{s} Merit List {{y}}: MBBS Closing Merit", f"{s} Merit List {{y}}: Closing Merit", f"{s} Merit {{y}}")
                           if len(t.replace("{y}", str(year))) <= 60)),
             "description": desc,
-            "h1": f"{campus} Merit List {tok}",
+            "h1": f"{campus} Merit List {tok if nums else '{session:uhs}'}",  # cross-check R-02: same session as the title
             "crumb": f"{s} merit",
             "parents": parents,
             "type": "content",
