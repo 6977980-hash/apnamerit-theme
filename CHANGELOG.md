@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.64.0 (2026-12-18)
+
+- UHS 2026-27 public MBBS 4th selection list (15 Dec, revised 17 Dec; publicmbbs.uhs.edu.pk/merit-lists/4, all 3,946 rows read): open-merit closing per college as `list_trail` list_no 4 (19 colleges), less than 0.01 point below list 3. Private 4th list not published yet.
+- College page and hub descriptions regenerated (scripts/college_pages.py); MDCAT hub newest-list paragraph, live box, season status and updates entry.
+
 ## 0.63.0 (2026-12-12)
 
 AdSense P2: six original analysis guides from the site's official data (content/guide-*.html, built once from the data; figures and sources as of 2026-12-12):

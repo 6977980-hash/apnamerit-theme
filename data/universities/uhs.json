@@ -5730,7 +5730,7 @@
    "source_url": "https://privatembbs.uhs.edu.pk/merit-lists/4"
   }
  ],
- "list_trail_note": "Public MBBS 2025-26: lowest Open-merit aggregate per college in every UHS selection list 1-13 (scripts/uhs_closing.py, fetched 2026-11-01). List 13 = the Final rows in merit; list 1 = the 1st rows. Used by the college pages ([am_college]), not by merit tables or the predictor. Public MBBS 2026-27: list 1 added 2026-11-20 (1selecionlistpublicomnall26.php, 19 colleges); trail tools show the season with the most lists (am_trail_year). List 2 (24 Nov 2026) added 2026-12-02 from the new UHS list portal publicmbbs.uhs.edu.pk/merit-lists/1 (79 pages of 50, all 3,946 rows read; Quota \"Open\", college \"Upgraded To\"). List 3 (3 Dec 2026) from publicmbbs.uhs.edu.pk/merit-lists/2 (3,946 rows).",
+ "list_trail_note": "Public MBBS 2025-26: lowest Open-merit aggregate per college in every UHS selection list 1-13 (scripts/uhs_closing.py, fetched 2026-11-01). List 13 = the Final rows in merit; list 1 = the 1st rows. Used by the college pages ([am_college]), not by merit tables or the predictor. Public MBBS 2026-27: list 1 added 2026-11-20 (1selecionlistpublicomnall26.php, 19 colleges); trail tools show the season with the most lists (am_trail_year). List 2 (24 Nov 2026) added 2026-12-02 from the new UHS list portal publicmbbs.uhs.edu.pk/merit-lists/1 (79 pages of 50, all 3,946 rows read; Quota \"Open\", college \"Upgraded To\"). List 3 (3 Dec 2026) from publicmbbs.uhs.edu.pk/merit-lists/2 (3,946 rows). List 4 = the revised 4th list (17 Dec 2026, publicmbbs.uhs.edu.pk/merit-lists/4, 3,946 rows; the first 4th list of 15 Dec, /merit-lists/3, differed by at most 0.002).",
  "list_trail": [
   {
    "year": 2025,
@@ -7955,6 +7955,158 @@
    "list_no": 3,
    "closing": 93.2111,
    "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/2"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Rawalpindi Medical College (RMC), Rawalpindi",
+   "list_no": 4,
+   "closing": 93.9949,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "King Edward Medical University (KEMC), Lahore",
+   "list_no": 4,
+   "closing": 95.3694,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Allama Iqbal Medical College (AIMC), Lahore",
+   "list_no": 4,
+   "closing": 94.8667,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Nishtar Medical College (NMC), Multan",
+   "list_no": 4,
+   "closing": 94.1639,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Quaid-e-Azam Medical College (QAMC), Bahawalpur",
+   "list_no": 4,
+   "closing": 93.5081,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Punjab Medical College (PMC), Faisalabad",
+   "list_no": 4,
+   "closing": 93.6556,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Gujranwala Medical College (GMC), Gujranwala",
+   "list_no": 4,
+   "closing": 93.4333,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Fatima Jinnah Medical College (FJMC), Lahore",
+   "list_no": 4,
+   "closing": 93.6727,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Sahiwal Medical College (SLMC), Sahiwal",
+   "list_no": 4,
+   "closing": 93.4121,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "D.G. Khan Medical College (DGMC), D.G Khan",
+   "list_no": 4,
+   "closing": 93.2879,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Maryam Nawaz Sharif Medical College, Mianwali",
+   "list_no": 4,
+   "closing": 93.2227,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Ameer-ud-Din Medical College (AMC), Lahore",
+   "list_no": 4,
+   "closing": 93.8667,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Sheikh Zayed Medical College (SZMC), Rahim Yar Khan",
+   "list_no": 4,
+   "closing": 93.2742,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Services Institute of Medical Sciences (SIMS), Lahore",
+   "list_no": 4,
+   "closing": 94.3788,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Sargodha Medical College (SMC), Sargodha",
+   "list_no": 4,
+   "closing": 93.353,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Narowal Medical College, Narowal",
+   "list_no": 4,
+   "closing": 93.2707,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Khawaja Muhammad Safdar Medical College, Sialkot (KMSMC)",
+   "list_no": 4,
+   "closing": 93.3955,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Nawaz Sharif Medical College, University of Gujrat (NSMC)",
+   "list_no": 4,
+   "closing": 93.3525,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
+  },
+  {
+   "year": 2026,
+   "program": "MBBS (public)",
+   "campus": "Medical College, University of Rasul, Mandi Bahauddin",
+   "list_no": 4,
+   "closing": 93.2081,
+   "source_url": "https://publicmbbs.uhs.edu.pk/merit-lists/4"
   }
  ]
 }
