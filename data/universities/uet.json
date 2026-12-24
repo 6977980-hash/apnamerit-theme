@@ -58,7 +58,11 @@
      "total": 1100,
      "weight": 25
     }
-   ]
+   ],
+   "rows": {
+    "match": "^$",
+    "note": "The predictor and this list hold ECAT programs only, which use another formula. Closing merits of BBA, BBIT and the other non-ECAT programs are in the merit list."
+   }
   }
  ],
  "merit": [

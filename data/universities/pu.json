@@ -8,17 +8,99 @@
  "calculator_path": "/pu-aggregate-calculator/",
  "meritlist_path": "/pu-merit-list/",
  "updated": "2026-11-01",
- "_note": "Basic criteria (Matric/4 + FA/FSc + additional marks over Matric total/4 + FA/FSc total) and closing figures from 'Undergraduate Programs Merit of Last Year 2025' (Directorate of Students Affairs, pu.edu.pk). Test-based formula (75% academic + 25% entry test) from PU's official basic merit calculator. Records: BS 1st semester and BS 5th semester, morning and evening/replica/self-support columns as printed; figures given in marks, 'Nil', 'new program', ambiguous cells and gender-split Sheikh Zayed figures are not stored. Hafiz-e-Quran +20 from the Admission Regulations Book (p. 23). 2024 and 2023: 'Undergraduate Programs Merit of Last Year 2024' and '... 2023' (same office; removed from pu.edu.pk, read from Wayback copies of 5 Jun 2025 and 26 Sep 2024). BS 1st-semester figures only (177 and 164 records), read by word position on 1 Nov 2026 and mapped to the 2025 program names; skipped: marks-based, 'to be updated', gender-split, unlabelled or column-ambiguous cells (e.g. Mathematics, Social Work 2024, International Relations, B.Ed. Elementary 2024, Urdu 2023), and 5th-semester columns. 2023 'Education Elementary/Secondary/...' rows are stored as 'BS Education (...)' because the file lists them under BS columns. PUCIT 2023 prints no campus (stored as Lahore).",
+ "_note": "Basic criteria (Matric/4 + FA/FSc + additional marks over Matric total/4 + FA/FSc total) and closing figures from 'Undergraduate Programs Merit of Last Year 2025' (Directorate of Students Affairs, pu.edu.pk). Formulas re-checked 25 Dec 2026 against the Admission Regulations 2026-27: the test formula is the open-merit default (entry test mandatory), engineering is 67% FSc + 33% test, the no-test formula is for exempt seats only. BFA and B. Architecture rows are predict:false (drawing test). Records: BS 1st semester and BS 5th semester, morning and evening/replica/self-support columns as printed; figures given in marks, 'Nil', 'new program', ambiguous cells and gender-split Sheikh Zayed figures are not stored. Hafiz-e-Quran +20 from the Admission Regulations Book (p. 23). 2024 and 2023: 'Undergraduate Programs Merit of Last Year 2024' and '... 2023' (same office; removed from pu.edu.pk, read from Wayback copies of 5 Jun 2025 and 26 Sep 2024). BS 1st-semester figures only (177 and 164 records), read by word position on 1 Nov 2026 and mapped to the 2025 program names; skipped: marks-based, 'to be updated', gender-split, unlabelled or column-ambiguous cells (e.g. Mathematics, Social Work 2024, International Relations, B.Ed. Elementary 2024, Urdu 2023), and 5th-semester columns. 2023 'Education Elementary/Secondary/...' rows are stored as 'BS Education (...)' because the file lists them under BS columns. PUCIT 2023 prints no campus (stored as Lahore).",
  "defaults": {
   "list": "Last merit",
   "category": "Open merit"
  },
  "formulas": [
   {
+   "id": "test",
+   "label": "BS, Pharm-D, BBA, LLB: 75% academic + 25% PU entry test",
+   "source_url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
+   "source_note": "Admission Regulations 2026-27, clause 24(a)-(b), p. 7-8: 'The entry test is mandatory' for BS or equivalent after Intermediate; Weightage: Entry Test 25%, Academic Record 75%. Academic record = Basic Criteria, Annexure II p. 22: (Matric/4 + Inter + additional) / (Matric total/4 + Inter total). Same split in PU's Basic Criteria Merit Calculator (journals.pu.edu.pk/old/fee/basicadmission/calculator/). PU announced the 25% test for 2025 admissions too (press release, 15 Jun 2025).",
+   "parts": [
+    {
+     "key": "matric",
+     "label": "Matric / SSC",
+     "total": 1100,
+     "weight": 15,
+     "pool": "academic",
+     "scale": 0.25,
+     "hint": "Matric ÷ 4, inside the 75% academic share"
+    },
+    {
+     "key": "fsc",
+     "label": "FA / FSc / ICS / I.Com",
+     "total": 1100,
+     "weight": 60,
+     "pool": "academic",
+     "scale": 1,
+     "hint": "Full marks, inside the 75% academic share"
+    },
+    {
+     "key": "test",
+     "label": "PU entry test",
+     "total": 100,
+     "weight": 25,
+     "hint": "Weight 25%; type your marks and the test total",
+     "profile": "pu"
+    }
+   ],
+   "bonus": [
+    {
+     "key": "hafiz",
+     "label": "Hafiz-e-Quran (+20 additional marks)",
+     "part": "fsc",
+     "marks": 20
+    }
+   ],
+   "rows": {
+    "exclude": "^BSc (Chemical|Electrical|Energy|Industrial|Metallurgy)",
+    "note": "Engineering programs use the 67% + 33% formula (pick it above). BFA and Architecture add a drawing test, so they are not compared."
+   }
+  },
+  {
+   "id": "engineering",
+   "label": "BSc Engineering: 67% FSc + 33% engineering test",
+   "source_url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
+   "source_note": "Admission Regulations 2026-27, p. 77-88: B.Sc. (Engg.) programs print 'F.Sc./ICS/DAE or equivalent 67%, Entry Test 33% (passing marks: minimum 33%)'. Test: ECAT (UET Lahore), PU-E / PU-M / PU-CSP or the NUST entry test of 2026. Some departments write 'Basic' or 'Academic Record' for the 67% part, which may include one quarter of Matric; the FSc-only reading printed by most is used. Hafiz-e-Quran = 20 marks.",
+   "parts": [
+    {
+     "key": "fsc",
+     "label": "FSc / ICS / DAE",
+     "total": 1100,
+     "weight": 67,
+     "hint": "Weight 67%; Matric is not counted"
+    },
+    {
+     "key": "test",
+     "label": "Engineering entry test (ECAT or PU-E)",
+     "total": 400,
+     "weight": 33,
+     "profile": "ecat|pu",
+     "hint": "Weight 33%; ECAT is out of 400, for another test type its own total"
+    }
+   ],
+   "bonus": [
+    {
+     "key": "hafiz",
+     "label": "Hafiz-e-Quran (+20 additional marks)",
+     "part": "fsc",
+     "marks": 20
+    }
+   ],
+   "rows": {
+    "match": "^BSc (Chemical|Electrical|Energy|Industrial|Metallurgy)",
+    "field": "engineering",
+    "note": "Only PU engineering programs are compared here."
+   }
+  },
+  {
    "id": "basic",
-   "label": "BS 1st semester, basic criteria (no entry test)",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
-   "source_note": "Merit of Last Year 2025, p. 1, 'Basic Criteria for BS (4-Yrs) Program': marks earned (1/4 of Matric + FA/FSc + additional marks) / total marks (1/4 of Matric + FA/FSc). With 1100 + 1100 totals Matric counts 20% and FSc 80%. Additional marks (Admission Regulations Book, p. 23): Hafiz-e-Quran = 20, added to marks earned.",
+   "label": "No test: 100% academic (only seats exempt from the entry test)",
+   "source_url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
+   "source_note": "Basic Criteria for BS (4-Yrs), Admission Regulations 2026-27, Annexure II p. 22, and Merit of Last Year 2025 p. 1. Exempt from the test (p. 8): foreign, children of overseas Pakistanis, GB, AJK, Sindh, Balochistan and ex-FATA applicants on reserved seats, and blind applicants. Matric counts one quarter; with 1100 + 1100 totals 20% / 80%. Hafiz-e-Quran = 20 additional marks (p. 22).",
    "parts": [
     {
      "key": "matric",
@@ -46,48 +128,50 @@
      "part": "fsc",
      "marks": 20
     }
-   ]
+   ],
+   "exempt": true,
+   "rows": {
+    "match": "^$",
+    "note": "This formula is only for seats that are exempt from the entry test (reserved seats for foreign, overseas, GB, AJK, Sindh, Balochistan and ex-FATA applicants, and blind applicants). It gives a higher number than the open-merit formula, so it is not compared with the closing merits. On open merit, pick the 75% + 25% formula."
+   }
+  }
+ ],
+ "eligibility": [
+  {
+   "part": "fsc",
+   "min_pct": 60,
+   "applies_to": "Pharm-D",
+   "programs": "^Pharm-D",
+   "formulas": [
+    "test"
+   ],
+   "label": "minimum FSc (Pre-Medical) marks for Pharm-D",
+   "source_url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
+   "source_note": "Admission Regulations 2026-27, clause 24(b), p. 7: F.Sc. (Pre-Medical with 60% marks)."
   },
   {
-   "id": "test",
-   "label": "BS 1st semester with an entry test (75% academic + 25% test)",
-   "source_url": "https://journals.pu.edu.pk/old/fee/basicadmission/calculator/",
-   "source_note": "PU Basic Criteria Merit Calculator, 1st semester BS (4-Yrs): ((Matric/4 + Inter + additional) / (Matric total/4 + Inter total)) x 75 + (test obtained / test total) x 25.",
-   "parts": [
-    {
-     "key": "matric",
-     "label": "Matric / SSC",
-     "total": 1100,
-     "weight": 15,
-     "pool": "academic",
-     "scale": 0.25,
-     "hint": "Matric ÷ 4, inside the 75% academic share"
-    },
-    {
-     "key": "fsc",
-     "label": "FA / FSc / ICS / I.Com",
-     "total": 1100,
-     "weight": 60,
-     "pool": "academic",
-     "scale": 1,
-     "hint": "Full marks, inside the 75% academic share"
-    },
-    {
-     "key": "test",
-     "label": "Entry test",
-     "total": 100,
-     "weight": 25,
-     "hint": "Weight 25%; type your marks and the test total"
-    }
+   "part": "fsc",
+   "min_pct": 60,
+   "applies_to": "PU engineering programs",
+   "programs": "^BSc (Chemical|Electrical|Energy|Industrial|Metallurgy)",
+   "formulas": [
+    "engineering"
    ],
-   "bonus": [
-    {
-     "key": "hafiz",
-     "label": "Hafiz-e-Quran (+20 additional marks)",
-     "part": "fsc",
-     "marks": 20
-    }
-   ]
+   "label": "minimum FSc marks for engineering",
+   "source_url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
+   "source_note": "Admission Regulations 2026-27, clause 24(b), p. 7: F.Sc. (Pre-Engineering with 60% marks)."
+  },
+  {
+   "part": "test",
+   "min_pct": 33,
+   "applies_to": "PU engineering programs",
+   "programs": "^BSc (Chemical|Electrical|Energy|Industrial|Metallurgy)",
+   "formulas": [
+    "engineering"
+   ],
+   "label": "entry test pass mark for engineering",
+   "source_url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
+   "source_note": "Admission Regulations 2026-27, p. 78: Entry Test 33% (passing marks: minimum 33%)."
   }
  ],
  "merit": [
@@ -214,7 +298,9 @@
    "shift": "Morning",
    "closing": 57.323,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -225,7 +311,9 @@
    "shift": "Replica",
    "closing": 43.479,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -236,7 +324,9 @@
    "shift": "Morning",
    "closing": 45.041,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -247,7 +337,9 @@
    "shift": "Replica",
    "closing": 45.315,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -258,7 +350,9 @@
    "shift": "Morning",
    "closing": 70.323,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -269,7 +363,9 @@
    "shift": "Replica",
    "closing": 55.412,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -280,7 +376,9 @@
    "shift": "Morning",
    "closing": 49.225,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -291,7 +389,9 @@
    "shift": "Replica",
    "closing": 45.315,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -302,7 +402,9 @@
    "shift": "Morning",
    "closing": 62.392,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -313,7 +415,9 @@
    "shift": "Replica",
    "closing": 47.732,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -324,7 +428,9 @@
    "shift": "Morning",
    "closing": 77.05,
    "field": "general",
-   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf"
+   "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2025,
@@ -3047,7 +3153,9 @@
    "closing": 72.304,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
-   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf"
+   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2024,
@@ -3059,7 +3167,9 @@
    "closing": 52.458,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
-   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf"
+   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2024,
@@ -3071,7 +3181,9 @@
    "closing": 66.241,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
-   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf"
+   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2024,
@@ -3083,7 +3195,9 @@
    "closing": 45.72,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
-   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf"
+   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2024,
@@ -3095,7 +3209,9 @@
    "closing": 69.797,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
-   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf"
+   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2024,
@@ -3107,7 +3223,9 @@
    "closing": 58.399,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
-   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf"
+   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2024,
@@ -3119,7 +3237,9 @@
    "closing": 47.882,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
-   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf"
+   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2024,
@@ -3131,7 +3251,9 @@
    "closing": 45.72,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
-   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf"
+   "archive_url": "https://web.archive.org/web/20250605125109/https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2024,
@@ -5195,7 +5317,9 @@
    "closing": 69.086,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
-   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf"
+   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2023,
@@ -5207,7 +5331,9 @@
    "closing": 51.918,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
-   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf"
+   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2023,
@@ -5219,7 +5345,9 @@
    "closing": 63.58,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
-   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf"
+   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2023,
@@ -5231,7 +5359,9 @@
    "closing": 37.596,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
-   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf"
+   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2023,
@@ -5243,7 +5373,9 @@
    "closing": 68.414,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
-   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf"
+   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2023,
@@ -5255,7 +5387,9 @@
    "closing": 57.267,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
-   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf"
+   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2023,
@@ -5267,7 +5401,9 @@
    "closing": 69.68,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
-   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf"
+   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2023,
@@ -5279,7 +5415,9 @@
    "closing": 52.73,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
-   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf"
+   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2023,
@@ -5291,7 +5429,9 @@
    "closing": 45.38,
    "field": "general",
    "source_url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
-   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf"
+   "archive_url": "https://web.archive.org/web/20240926162327/https://pu.edu.pk/downloads/Merit-of-Last-Year-2023.pdf",
+   "predict": false,
+   "note": "Adds a drawing test, so it is not in the predictor"
   },
   {
    "year": 2023,

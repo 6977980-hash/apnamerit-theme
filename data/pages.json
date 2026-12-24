@@ -7626,29 +7626,29 @@
       "path": "/pu-aggregate-calculator/",
       "keyword": "pu aggregate calculator",
       "title": "PU Aggregate Calculator {season_year} (Punjab University)",
-      "description": "PU aggregate calculator {season_year}: Punjab University merit = (Matric ÷ 4 + FSc) ÷ 1375, or 75% academic + 25% entry test, from PU's official criteria.",
+      "description": "PU aggregate calculator {season_year}: 75% academic record (Matric ÷ 4 + FSc) + 25% PU entry test, and 67% FSc + 33% test for engineering, per PU rules.",
       "h1": "Punjab University Aggregate Calculator {season_year}",
       "crumb": "PU aggregate calculator",
-      "subtitle": "Basic criteria: (Matric ÷ 4 + FA/FSc) ÷ (Matric total ÷ 4 + FA/FSc total)",
+      "subtitle": "Open merit: 75% academic record (Matric ÷ 4 + FA/FSc) + 25% PU entry test",
       "type": "content",
       "template": "calculator",
       "published": "2026-10-31",
-      "updated": "2026-10-31",
-      "answer": "The PU aggregate calculator uses Punjab University's basic criteria: merit = (Matric marks ÷ 4 + FA/FSc marks + additional marks) ÷ (Matric total ÷ 4 + FA/FSc total) × 100. With 1000/1100 Matric and 950/1100 FSc that is 1200 ÷ 1375 = 87.27%. Programs with an entry test count this academic merit 75% and the test 25%.",
-      "answer_source": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+      "updated": "2026-12-25",
+      "answer": "Punjab University ranks BS applicants on 75% academic record + 25% entry test. The academic record is (Matric marks ÷ 4 + FA/FSc marks + additional marks) ÷ (Matric total ÷ 4 + FA/FSc total). With 1000/1100 Matric, 950/1100 FSc and 60/100 in the test that is 87.27 × 0.75 + 60 × 0.25 = 80.45%. PU engineering programs use 67% FSc + 33% test.",
+      "answer_source": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
       "content_file": "pu-aggregate-calculator.html",
       "faq": [
         {
           "q": "What is the Punjab University merit formula?",
-          "a": "For BS 1st semester: (one quarter of Matric marks + FA/FSc marks + additional marks) divided by (one quarter of the Matric total + the FA/FSc total), times 100. It is printed on page 1 of PU's Merit of Last Year document."
+          "a": "For BS programs after Intermediate: 75% academic record + 25% PU entry test (Admission Regulations 2026-27, page 8). The academic record is one quarter of your Matric marks plus your FA/FSc marks plus additional marks, divided by one quarter of the Matric total plus the FA/FSc total. BSc Engineering programs use 67% FSc and 33% entry test."
         },
         {
           "q": "Does PU count Matric marks?",
-          "a": "Yes, but only one quarter of them. With 1100 total marks each, Matric counts about 20% and FA/FSc about 80%."
+          "a": "Yes, but only one quarter of them. With 1100 total marks each, Matric is about 15% of the merit, FA/FSc about 60% and the entry test 25%."
         },
         {
-          "q": "How does the PU entry test count?",
-          "a": "For programs that hold a test, PU's official merit calculator gives the test 25% and the Matric ÷ 4 + FSc academic merit 75%."
+          "q": "Is the PU entry test compulsory, and how does it count?",
+          "a": "25% of the merit. PU's Admission Regulations 2026-27 say the entry test is mandatory for BS or equivalent programs after Intermediate. Only some reserved seats (foreign, overseas Pakistanis' children, GB, AJK, Sindh, Balochistan, ex-FATA) and blind applicants are exempt. BS 5th semester programs mostly count 100% academic record."
         },
         {
           "q": "What is the PU formula for BS 5th semester?",
@@ -7664,12 +7664,12 @@
         },
         {
           "q": "PU ka aggregate kaise nikalein?",
-          "a": "Matric ke marks ko 4 se divide karein, FSc ke poore marks jama karein, phir (Matric total ÷ 4 + FSc total) se divide kar ke 100 se zarb dein. 1000 aur 950 marks par 87.27% banta hai.",
+          "a": "Matric ke marks ko 4 se divide karein, FSc ke poore marks jama karein, phir (Matric total ÷ 4 + FSc total) se divide kar ke 100 se zarb dein. Is academic record ka 75% aur entry test ka 25% jama karein. 1000, 950 aur test mein 60/100 par 80.45% banta hai.",
           "lang": "ur-Latn"
         },
         {
           "q": "Punjab University mein Matric ke kitne marks count hote hain?",
-          "a": "Sirf aik chothai (÷ 4). Yani 1100 mein se Matric ka hissa taqreeban 20% aur FSc ka 80% hai.",
+          "a": "Sirf aik chothai (÷ 4). 1100 total par Matric ka hissa taqreeban 15%, FSc ka 60% aur entry test ka 25% hai.",
           "lang": "ur-Latn"
         },
         {
@@ -7678,8 +7678,13 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>Punjab University ka basic formula: <strong>(Matric ÷ 4 + FSc + additional marks) ÷ (Matric total ÷ 4 + FSc total) × 100</strong>. Matric sirf aik chothai count hota hai.</p><p>Misaal: Matric 1000/1100 aur FSc 950/1100 → 1200 ÷ 1375 = 87.27%. Jin programs mein entry test hai un mein yeh 75% aur test 25% count hota hai. Pichhle saal ka merit <a href=\"/pu-merit-list/\">PU merit list</a> par dekhein.</p>",
+      "roman_urdu": "<p>Punjab University ka open merit formula: <strong>75% academic record + 25% entry test</strong>. Academic record = (Matric ÷ 4 + FSc + additional marks) ÷ (Matric total ÷ 4 + FSc total). 2026 ke admissions mein BS ke liye entry test lazmi hai.</p><p>Misaal: Matric 1000/1100, FSc 950/1100 aur test 60/100 → 87.27 ka 75% + 60 ka 25% = <strong>80.45%</strong>. Engineering programs mein FSc 67% aur test 33% hai. Pichhle saal ka merit <a href=\"/pu-merit-list/\">PU merit list</a> par dekhein.</p>",
       "sources": [
+        {
+          "label": "University of the Punjab: Admission Regulations 2026-27 (entry test mandatory, 75% + 25% weightage p. 7-8, basic criteria p. 22, engineering 67% + 33% p. 77-88)",
+          "url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
+          "fetched": "2026-12-25"
+        },
         {
           "label": "University of the Punjab: Undergraduate Programs Merit of Last Year 2025 (basic criteria + closing merit)",
           "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
@@ -7691,9 +7696,9 @@
           "fetched": "2026-10-31"
         },
         {
-          "label": "University of the Punjab: Admission Regulations Book (additional marks, p. 23)",
-          "url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
-          "fetched": "2026-10-31"
+          "label": "University of the Punjab press release, 15 June 2025: 25 percent of undergraduate admission marks for the entry test",
+          "url": "https://pu.edu.pk/home/section/press/16241",
+          "fetched": "2026-12-25"
         }
       ],
       "related": [
@@ -7720,7 +7725,7 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
-      "updated": "2026-11-12",
+      "updated": "2026-12-25",
       "answer": "Punjab University's official closing merit for 2025 ran from 91.34% for Pharm-D and 87.18% for PUCIT Computer Science (New Campus) down to below 40% for some evening and campus programs. BBA at IBA closed at 81.79%, Electrical Engineering at 76.69% and English Literature at 77.73% (morning). Source: PU, Merit of Last Year 2025.",
       "answer_source": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
       "content_file": "pu-merit-list.html",
@@ -7779,6 +7784,11 @@
           "label": "University of the Punjab: Undergraduate Programs Merit of Last Year 2025 (basic criteria + closing merit)",
           "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
           "fetched": "2026-10-31"
+        },
+        {
+          "label": "University of the Punjab: Admission Regulations 2026-27 (entry test mandatory, 75% + 25% weightage p. 7-8, basic criteria p. 22, engineering 67% + 33% p. 77-88)",
+          "url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
+          "fetched": "2026-12-25"
         },
         {
           "label": "University of the Punjab admissions portal: Merit Lists",
@@ -8990,7 +9000,7 @@
       "program": "computer-science",
       "answer": "Official BS Computer Science closing merits at 6 universities: highest COMSATS (Islamabad campus, Spring intake), 88.26% in the 2025 final list; lowest UET Lahore (RCET Gujranwala, Morning), 71.46% in the 2026 4th list. By university: COMSATS 85.00% to 88.26% (2025-2026); PU 71.88% to 87.18% (2024-2025); UET Lahore 71.46% to 85.37% (2026); ITU 81.27% (2025); KU 71.81% to 80.00% (2026); UET Taxila 77.98% to 78.18% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
-      "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]<h2>What the BS CS table shows</h2><p>Computer science has the most rows of any program on this site: 18 campus and shift combinations at six universities. Three things stand out.</p><p><strong>The same degree closes 14 points apart inside one university.</strong> UET Lahore's main campus closed at 85.37% in the 2026 4th list, while its Narowal and RCET Gujranwala campuses closed at 72.70% and 71.46% with the same ECAT-based formula. PU shows the same pattern: PUCIT New Campus 87.18%, Gujranwala 81.77%, Jhelum 71.88%. If your aggregate is in the low 70s, a sub-campus is the realistic CS seat, and it is the same university's degree.</p><p><strong>Whether the entry test counts changes who gets in.</strong> PU has no entry test in the aggregate (80% FSc, 20% Matric), so PUCIT is decided by board marks alone. At UET (ECAT 33%), COMSATS (NAT 50%) and ITU (own test 50%) a strong test can make up for weaker FSc marks. KU ranks by Intermediate marks among students who pass its entrance test, so KU's 80% means 80% in Inter.</p><p><strong>Evening and self-supporting seats close lower.</strong> PUCIT New Campus closed at 87.18% (morning) against 83.33% (evening / replica / self-support) in 2025; KU's BSCS at 80.00% (morning) against 71.81% (evening) in 2026.</p>",
+      "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]<h2>What the BS CS table shows</h2><p>Computer science has the most rows of any program on this site: 18 campus and shift combinations at six universities. Three things stand out.</p><p><strong>The same degree closes 14 points apart inside one university.</strong> UET Lahore's main campus closed at 85.37% in the 2026 4th list, while its Narowal and RCET Gujranwala campuses closed at 72.70% and 71.46% with the same ECAT-based formula. PU shows the same pattern: PUCIT New Campus 87.18%, Gujranwala 81.77%, Jhelum 71.88%. If your aggregate is in the low 70s, a sub-campus is the realistic CS seat, and it is the same university's degree.</p><p><strong>Whether the entry test counts changes who gets in.</strong> At PU the entry test is 25% of the merit and the academic record (Matric ÷ 4 + FSc) 75%, so PUCIT still leans on board marks. At UET (ECAT 33%), COMSATS (NAT 50%) and ITU (own test 50%) a strong test can do more to make up for weaker FSc marks. KU ranks by Intermediate marks among students who pass its entrance test, so KU's 80% means 80% in Inter.</p><p><strong>Evening and self-supporting seats close lower.</strong> PUCIT New Campus closed at 87.18% (morning) against 83.33% (evening / replica / self-support) in 2025; KU's BSCS at 80.00% (morning) against 71.81% (evening) in 2026.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for BS Computer Science?",
@@ -9363,7 +9373,7 @@
       "program": "electrical-engineering",
       "answer": "Official Electrical Engineering closing merits at 4 universities: highest UET Lahore (Lahore (main), Morning), 83.33% in the 2026 4th list; lowest UET Taxila (Main campus, Taxila), 58.06% in the 2024 final list. By university: UET Lahore 62.87% to 83.33% (2026); PU 76.69% (2025); COMSATS 67.89% (2026); UET Taxila 58.06% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
-      "content": "<p>Electrical Engineering closing merits from the official lists of UET Lahore, PU, COMSATS and UET Taxila, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"electrical-engineering\"]<h2>Electrical engineering merits fell behind computing</h2><p>Electrical engineering shows the widest spread of any program on this site: from 83.33% at UET Lahore's main campus to 62.87% at UET Narowal in the same 2026 4th list, a 20-point gap for the same UET degree and the same ECAT formula.</p><p>It also closes well below computing programs at the same campus. At COMSATS Lahore, EE closed at 67.89% in the 2026 final list while CS closed at 85.00%. At UET Lahore's main campus EE (83.33%) was about two points below CS (85.37%), and at KSK 76.02% against 79.75%.</p><p>For an engineering aggregate in the 60s, UET's Faisalabad, RCET Gujranwala and Narowal campuses and COMSATS Lahore are where EE seats were within reach in the newest lists. PU's BSc Electrical Engineering (76.69% in 2025) uses PU's own aggregate, so compare it only with your PU aggregate.</p>",
+      "content": "<p>Electrical Engineering closing merits from the official lists of UET Lahore, PU, COMSATS and UET Taxila, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"electrical-engineering\"]<h2>Electrical engineering merits fell behind computing</h2><p>Electrical engineering shows the widest spread of any program on this site: from 83.33% at UET Lahore's main campus to 62.87% at UET Narowal in the same 2026 4th list, a 20-point gap for the same UET degree and the same ECAT formula.</p><p>It also closes well below computing programs at the same campus. At COMSATS Lahore, EE closed at 67.89% in the 2026 final list while CS closed at 85.00%. At UET Lahore's main campus EE (83.33%) was about two points below CS (85.37%), and at KSK 76.02% against 79.75%.</p><p>For an engineering aggregate in the 60s, UET's Faisalabad, RCET Gujranwala and Narowal campuses and COMSATS Lahore are where EE seats were within reach in the newest lists. PU's BSc Electrical Engineering (76.69% in 2025) uses PU's engineering formula (67% FSc, 33% test), so compare it only with that PU aggregate.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for Electrical Engineering?",
@@ -9464,7 +9474,7 @@
       "program": "pharm-d",
       "answer": "Official Pharm-D closing merits at 3 universities: highest PU (Lahore, Morning), 91.34% in the 2025 last merit list; lowest COMSATS (Lahore campus, Fall intake), 67.60% in the 2026 final list. By university: PU 81.00% to 91.34% (2025); KU 80.00% to 84.27% (2026); COMSATS 67.60% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
-      "content": "<p>Pharm-D closing merits from the official lists of PU, KU and COMSATS, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"pharm-d\"]<h2>Pharm-D: the morning seat is the hard one</h2><p>PU's morning Pharm-D closed at 91.34% in the 2025 last merit list, the highest figure on any program page of this site. The evening / replica / self-supporting seat at PU closed ten points lower, at 81.00%. KU shows a smaller gap: 84.27% morning against 80.00% evening in 2026.</p><p>COMSATS Lahore closed at 67.60% in its 2026 final list, but COMSATS weighs the NTS NAT at 50%, so that figure is not comparable with PU's, which is FSc and Matric only (80/20). A pre-medical student with high board marks has the best chance at PU; a student with a strong NAT score and average board marks at COMSATS.</p>",
+      "content": "<p>Pharm-D closing merits from the official lists of PU, KU and COMSATS, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"pharm-d\"]<h2>Pharm-D: the morning seat is the hard one</h2><p>PU's morning Pharm-D closed at 91.34% in the 2025 last merit list, the highest figure on any program page of this site. The evening / replica / self-supporting seat at PU closed ten points lower, at 81.00%. KU shows a smaller gap: 84.27% morning against 80.00% evening in 2026.</p><p>COMSATS Lahore closed at 67.60% in its 2026 final list, but COMSATS weighs the NTS NAT at 50%, so that figure is not comparable with PU's, whose rules give 75% to the academic record and 25% to its entry test (the Pharm-D page itself prints \"as per basic criteria\", so confirm the split with the college). A pre-medical student with high board marks has the best chance at PU; a student with a strong NAT score and average board marks at COMSATS.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for Pharm-D?",
@@ -10482,8 +10492,8 @@
         "/guides/"
       ],
       "subtitle": "Three steps, the official weights of each university and a worked example",
-      "answer": "Turn Matric and FSc marks into percentages, multiply each by its weight in your university's formula and add them, plus the entry test if there is one. With Matric 1000/1100 and FSc 950/1100, Punjab University's basic criteria (20% Matric, 80% FSc) give 87.27% and IIUI's (40% Matric, 60% FSc) give 88.18%.",
-      "answer_source": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
+      "answer": "Turn Matric and FSc marks into percentages, multiply each by its weight in your university's formula and add them, plus the entry test if there is one. With Matric 1000/1100 and FSc 950/1100, IIUI's no-test formula (40% Matric, 60% FSc) gives 88.18%, while Punjab University (75% academic record, 25% entry test) gives 80.45% with 60/100 in its test.",
+      "answer_source": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
       "content_file": "guide-matric-fsc-aggregate.html",
       "faq": [
         {
@@ -10492,7 +10502,7 @@
         },
         {
           "q": "What is the PU aggregate formula for Matric and FSc?",
-          "a": "Punjab University's basic criteria are 20% Matric and 80% FSc, written by PU as (Matric ÷ 4 + FSc) ÷ 1375. Matric 1000 and FSc 950 give 87.27%."
+          "a": "Punjab University counts Matric and FSc together as 75% of the merit, written as (Matric ÷ 4 + FSc) ÷ 1375, and its entry test as 25%. Matric 1000 and FSc 950 give an academic record of 87.27%; with 60/100 in the test the merit is 80.45%."
         },
         {
           "q": "Does every university count Matric?",
@@ -10505,7 +10515,7 @@
         {
           "q": "Matric aur FSc ka aggregate kaise nikalte hain?",
           "lang": "ur-Latn",
-          "a": "Pehle Matric aur FSc ki percentage nikalein, phir university ke formula ke weight se zarb dein aur jama kar dein. Misaal: PU mein 20% Matric aur 80% FSc, to Matric 1000 aur FSc 950 par 87.27% banta hai."
+          "a": "Pehle Matric aur FSc ki percentage nikalein, phir university ke formula ke weight se zarb dein aur jama kar dein. Misaal: IIUI (no test) mein 40% Matric aur 60% FSc, to Matric 1000 aur FSc 950 par 88.18% banta hai. Jahan test hai, us ka hissa bhi jama hota hai."
         },
         {
           "q": "Har university ka aggregate alag kyun hota hai?",
@@ -10522,9 +10532,9 @@
           "fetched": "2026-10-31"
         },
         {
-          "label": "Punjab University: Merit of Last Year 2025 (basic criteria formula)",
-          "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
-          "fetched": "2026-10-31"
+          "label": "University of the Punjab: Admission Regulations 2026-27 (entry test mandatory, 75% + 25% weightage p. 7-8, basic criteria p. 22, engineering 67% + 33% p. 77-88)",
+          "url": "https://pu.edu.pk/downloads/Admission-Regulations-Book.pdf",
+          "fetched": "2026-12-25"
         },
         {
           "label": "UET Lahore Undergraduate Prospectus Fall 2026, p. 20 (aggregate formula)",
@@ -10546,7 +10556,7 @@
         "/iiui-aggregate-calculator/"
       ],
       "published": "2026-11-12",
-      "updated": "2026-11-12"
+      "updated": "2026-12-25"
     },
     {
       "path": "/guides/mdcat-marks-needed/",

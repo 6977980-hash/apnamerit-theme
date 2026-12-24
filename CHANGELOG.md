@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.66.0 (2026-12-25)
+
+Batch B of the 25 Dec audit verification:
+- PU: the 75% academic + 25% entry test formula is the default (Admission Regulations 2026-27, p. 7-8: entry test mandatory). New 67% FSc + 33% test formula for engineering. The no-test formula is labelled for exempt seats only and is never compared with closing merits. Old `f=basic` links still work. PU minimums (Pharm-D 60%, engineering 60% FSc and 33% test) added.
+- Formulas can name the programs they rank (`rows` in data/universities/*.json: match, exclude, field, note): UET non-ECAT and UET Taxila science no longer compared with ECAT programs; PU engineering in the predictor needs Field = Engineering. PU BFA and Architecture (drawing test) out of the predictor.
+- All-universities calculator: own fields for the PU entry test and the NUMS MDCAT (out of 200).
+- PU texts corrected on the calculator, merit list, CS / Pharm-D / EE program pages, Matric + FSc guide, percentage calculator.
+
 ## 0.65.0 (2026-12-25)
 
 Batch A of the 25 Dec audit verification (owner approved batches A-D):

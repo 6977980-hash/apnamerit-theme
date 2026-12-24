@@ -12,13 +12,15 @@ const AM_PROFILE_FIELDS = array(
 	'matric' => array( 'Matric / SSC marks', 1100, '' ),
 	'fsc'    => array( 'FSc / HSSC marks (Part I + II)', 1100, 'Leave empty if you only have Part-I.' ),
 	'fsc1'   => array( 'FSc Part-I marks', 550, 'UET, NUST, NED, UAF and UET Taxila/Peshawar use Part-I.' ),
-	'mdcat'  => array( 'MDCAT marks', 180, 'For MBBS / BDS.' ),
+	'mdcat'  => array( 'MDCAT marks', 180, 'UHS and the other public MBBS / BDS admissions.' ),
+	'nums'   => array( 'NUMS MDCAT marks', 200, 'NUMS holds its own test; the PM&DC MDCAT score is not used.' ),
 	'ecat'   => array( 'ECAT marks', 400, 'For UET Lahore and UET Taxila.' ),
 	'net'    => array( 'NUST NET score (%)', 100, '' ),
 	'nat'    => array( 'NTS NAT score (%)', 100, 'COMSATS; FAST accepts it too.' ),
 	'fast'   => array( 'FAST admission test (%)', 100, 'Empty: your NAT score is used.' ),
 	'giki'   => array( 'GIKI admission test (%)', 100, '' ),
 	'ned'    => array( 'NED entry test marks', 100, '' ),
+	'pu'     => array( 'PU entry test marks', 100, 'Punjab University: 25% of the BS merit.' ),
 );
 
 /**
@@ -27,6 +29,9 @@ const AM_PROFILE_FIELDS = array(
  */
 function am_profile_source( string $slug, array $p ): string {
 	$key = (string) $p['key'];
+	if ( ! empty( $p['profile'] ) ) {
+		return (string) $p['profile'];
+	}
 	if ( 0.0 === (float) $p['weight'] ) {
 		return 'zero';
 	}
@@ -37,7 +42,7 @@ function am_profile_source( string $slug, array $p ): string {
 		return (float) $p['total'] <= 550 ? 'fsc1' : 'fsc';
 	}
 	if ( 'mdcat' === $key ) {
-		return 'mdcat';
+		return 'nums' === $slug ? 'nums' : 'mdcat'; // NUMS MDCAT is a separate test out of 200 (audit V-07)
 	}
 	if ( 'test' === $key ) {
 		$map = array( 'uet' => 'ecat', 'uet-taxila' => 'ecat', 'nust' => 'net', 'comsats' => 'nat', 'fast' => 'fast|nat', 'giki' => 'giki', 'ned' => 'ned' );
@@ -57,7 +62,7 @@ function am_sc_all_aggregates(): string {
 		foreach ( (array) $uni['formulas'] as $f ) {
 			$map  = array();
 			$own  = '';
-			$skip = false;
+			$skip = ! empty( $f['exempt'] ); // formulas for exempt seats only (PU without the test) are left to the calculator
 			foreach ( (array) $f['parts'] as $p ) {
 				$src = am_profile_source( $slug, $p );
 				if ( 'olevel' === $p['key'] ) {
@@ -71,7 +76,7 @@ function am_sc_all_aggregates(): string {
 			$list[] = array(
 				'u'   => (string) ( $uni['short'] ?? $slug ),
 				'url' => home_url( (string) $uni['calculator_path'] ),
-				'pr'  => $pred,
+				'pr'  => $pred && array_filter( am_predict_rows( $uni ), fn( $r ) => am_formula_covers( $f, (string) $r['program'] ) ),
 				'f'   => am_formula_cfg( $uni, $f ),
 				'map' => $map,
 				'own' => $own,

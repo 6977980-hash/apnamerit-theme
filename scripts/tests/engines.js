@@ -17,11 +17,21 @@ function vals(f, o, extra) {
   for (var k in extra || {}) v[k] = extra[k];
   return v;
 }
-var pu = uni('pu').formulas[0];
+var puF = function (id) { return uni('pu').formulas.filter(function (f) { return f.id === id; })[0]; };
+var pu = puF('basic');
 // PU basic: (1000/4 + 1090 + 20 Hafiz) / (1100/4 + 1100) = 1360 / 1375 (TL-01: bonus not capped).
 eq('PU Hafiz', AM.aggregate(pu, vals(pu, { matric: 1000, fsc: 1090 }, { b_hafiz: true })).aggregate, 98.9091);
 eq('PU plain', AM.aggregate(pu, vals(pu, { matric: 1000, fsc: 1090 })).aggregate, 97.4545);
 eq('PU full + Hafiz', AM.aggregate(pu, vals(pu, { matric: 1100, fsc: 1100 }, { b_hafiz: true })).aggregate, 101.4545);
+// PU open merit 2026-27: 87.27 x 75% + 60 x 25% = 80.45; engineering 67% FSc + 33% test.
+eq('PU default formula', uni('pu').formulas[0].id, 'test');
+eq('PU test', AM.aggregate(puF('test'), vals(puF('test'), { matric: 1000, fsc: 950, test: 60 })).aggregate, 80.4545);
+eq('PU engineering', AM.aggregate(puF('engineering'), vals(puF('engineering'), { fsc: 880, test: 200 })).aggregate, 70.1);
+var fr = [{ program: 'BSc Electrical Engineering' }, { program: 'BS Physics' }];
+eq('formula rows: test', AM.formulaRows(fr, puF('test')).map(function (r) { return r.program; }).join(), 'BS Physics');
+eq('formula rows: engineering', AM.formulaRows(fr, puF('engineering')).map(function (r) { return r.program; }).join(), 'BSc Electrical Engineering');
+eq('formula rows: exempt', AM.formulaRows(fr, puF('basic')).length, 0);
+eq('formula rows: UET non-ECAT', AM.formulaRows(fr, uni('uet').formulas[1]).length, 0);
 var uhs = uni('uhs').formulas[0];
 var r = AM.aggregate(uhs, vals(uhs, (function () { var o = {}; uhs.parts.forEach(function (p) { o[p.key] = p.total * 0.9; }); return o; })()));
 eq('UHS 90% everywhere', r.aggregate, 90);

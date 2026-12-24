@@ -95,7 +95,11 @@
      "total": 1100,
      "weight": 30
     }
-   ]
+   ],
+   "rows": {
+    "match": "Mathematics|Physics",
+    "note": "UET Taxila has not published a closing merit for BS Mathematics or BS Physics; its engineering and computer science figures use the ECAT formula, so they are not compared here."
+   }
   }
  ],
  "merit": [

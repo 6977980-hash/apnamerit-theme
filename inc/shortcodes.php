@@ -486,7 +486,17 @@ function am_formula_cfg( array $uni, array $f ): array {
 		),
 		'bonus' => (array) ( $f['bonus'] ?? array() ),
 		'elig'  => am_formula_floors( $uni, $f ),
-	);
+	) + ( ! empty( $f['rows'] ) ? array( 'rows' => (array) $f['rows'] ) : array() );
+}
+
+/**
+ * Whether a formula ranks a program: the optional `rows` patterns of the formula (audit V-04).
+ * {"match": regex, "exclude": regex, "field": predictor field, "note": text under the result}
+ */
+function am_formula_covers( array $f, string $program ): bool {
+	$m = (string) ( $f['rows']['match'] ?? '' );
+	$x = (string) ( $f['rows']['exclude'] ?? '' );
+	return ( '' === $m || 1 === preg_match( '~' . $m . '~', $program ) ) && ( '' === $x || 1 !== preg_match( '~' . $x . '~', $program ) );
 }
 
 /**
@@ -812,6 +822,15 @@ function am_sc_predictor( $atts ): string {
 				if ( $min > 0 ) {
 					$r['min']     = $min;
 					$r['minNote'] = $note;
+				}
+			}
+			// Ranked by another formula than the university's first one (PU engineering): the predictor asks for its field.
+			foreach ( (array) ( $uni['formulas'] ?? array() ) as $f ) {
+				if ( ! empty( $f['rows']['field'] ) && am_formula_covers( $f, (string) $r['program'] ) ) {
+					$r['ff'] = array(
+						'field' => (string) $f['rows']['field'],
+						'label' => (string) $f['label'],
+					);
 				}
 			}
 			$r['uni']    = $short;
