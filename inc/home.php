@@ -122,16 +122,16 @@ function am_home_chances(): string {
 	if ( ! am_find_page( '/predictor/' ) ) {
 		return '';
 	}
-	$opts = '<option value="">All universities</option>';
+	$opts = '<option value="">Choose your university</option>';
 	foreach ( am_unis() as $uni ) {
 		if ( am_predict_rows( $uni ) ) {
 			$opts .= '<option>' . esc_html( (string) $uni['short'] ) . '</option>';
 		}
 	}
-	return '<section class="am-band am-chances"><div><h2>Already know your aggregate?</h2><p>See every program it would have reached last year, marked Strong, Borderline or Unlikely.</p></div>'
+	return '<section class="am-band am-chances"><div><h2>Already know your aggregate?</h2><p>Pick the university whose formula gave it and see every program there, marked Strong, Borderline or Unlikely against last year\'s closing merit.</p></div>'
 		. '<form action="' . esc_url( home_url( '/predictor/' ) ) . '" method="get" class="am-chances-form">'
 		. '<div class="am-field"><label for="am-home-agg">Your aggregate (%)</label><input id="am-home-agg" name="agg" type="number" inputmode="decimal" min="1" max="100" step="any" required placeholder="e.g. 88.5"></div>'
-		. '<div class="am-field"><label for="am-home-uni">University</label><select id="am-home-uni" name="uni">' . $opts . '</select></div>'
+		. '<div class="am-field"><label for="am-home-uni">University</label><select id="am-home-uni" name="uni" required>' . $opts . '</select></div>'
 		. '<button type="submit" class="am-btn am-btn--primary">Check my chances</button></form></section>';
 }
 
@@ -146,14 +146,16 @@ function am_home_top(): string {
 		$cur = array_values( array_filter( am_default_rows( $uni ), fn( $r ) => (int) $r['year'] === $year ) );
 		usort( $cur, fn( $a, $b ) => (float) $b['closing'] <=> (float) $a['closing'] );
 		$top    = $cur[0];
+		$now    = am_season_now( $uni );
 		$cards .= '<a class="am-stat-card" href="' . esc_url( home_url( (string) $uni['meritlist_path'] ) . '#' . 'p-' . am_slug( $top['program'] . ' ' . ( $top['campus'] ?? '' ) . ' ' . ( $top['shift'] ?? '' ) ) ) . '">'
-			. '<span class="am-stat-uni">' . esc_html( (string) $uni['short'] ) . ' · ' . esc_html( (string) $year ) . '</span>'
+			. '<span class="am-stat-uni">' . esc_html( (string) $uni['short'] ) . ' · ' . esc_html( $year . ' ' . lcfirst( am_list_label( (string) ( $uni['defaults']['list'] ?? 'Final' ) ) ) ) . '</span>'
 			. '<strong>' . esc_html( am_pct( $top['closing'] ) ) . '</strong>'
 			. '<span>' . esc_html( (string) $top['program'] ) . '</span>'
 			. '<small>' . esc_html( (string) ( $top['campus'] ?? '' ) ) . '</small>'
+			. ( isset( $now[ $top['program'] . '|' . ( $top['campus'] ?? '' ) ] ) ? '<small>' . esc_html( $now[ $top['program'] . '|' . $top['campus'] ][1] . ' so far: ' . am_pct( $now[ $top['program'] . '|' . $top['campus'] ][0] ) ) . '</small>' : '' )
 			. '<span class="am-stat-more">' . count( $cur ) . ' programs →</span></a>';
 	}
-	return $cards ? '<section><h2>Highest closing merits, latest official lists</h2><div class="am-grid am-grid--4">' . $cards . '</div><p class="am-muted">Highest open-merit closing aggregate in each university\'s newest official list. Tap a card for the full table. <a href="' . esc_url( home_url( '/merit-list/' ) ) . '">All merit lists</a>.</p></section>' : '';
+	return $cards ? '<section><h2>Highest closing merit at each university</h2><div class="am-grid am-grid--4">' . $cards . '</div><p class="am-muted">Highest open-merit closing aggregate in the list named on each card (the last completed admission we have). Each university has its own formula, so do not compare the cards with each other. Tap a card for the full table. <a href="' . esc_url( home_url( '/merit-list/' ) ) . '">All merit lists</a>.</p></section>' : '';
 }
 
 /** GSC audit 2026-12-01: one line of links to every Punjab government medical college page (crawl path). */

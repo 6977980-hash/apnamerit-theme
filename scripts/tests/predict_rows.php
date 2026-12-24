@@ -32,6 +32,7 @@ require AM_DIR . '/inc/data.php';
 require AM_DIR . '/inc/template-tags.php';
 require AM_DIR . '/inc/shortcodes.php';
 require AM_DIR . '/inc/growth.php';
+require AM_DIR . '/inc/colleges.php'; // am_ordinal() for the running-season lists.
 
 $fail  = 0;
 $check = 0;

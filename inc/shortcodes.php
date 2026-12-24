@@ -245,7 +245,46 @@ function am_predict_rows( array $uni ): array {
 			$rows[ $key ]['year'] = $year;
 		}
 	}
+	foreach ( am_season_now( $uni ) as $k => $n ) {
+		if ( isset( $rows[ $k . '|' ] ) ) {
+			$rows[ $k . '|' ]['now'] = $n;
+		}
+	}
 	return array_values( $rows );
+}
+
+/**
+ * Newest list of the season still running, per program and campus (UHS list_trail / private_trail),
+ * only when that season is newer than the closing merits the chance tools use (audit V-05).
+ *
+ * @return array<string, array> "program|campus" => [closing, "2026-27 4th list"]
+ */
+function am_season_now( array $uni ): array {
+	$ref  = am_uni_year( $uni );
+	$rows = array_filter( array_merge( (array) ( $uni['list_trail'] ?? array() ), (array) ( $uni['private_trail'] ?? array() ) ), fn( $t ) => is_array( $t ) && (int) ( $t['year'] ?? 0 ) > $ref && is_numeric( $t['closing'] ?? null ) );
+	$top  = array();
+	foreach ( $rows as $t ) {
+		$k         = (string) $t['program'];
+		$top[ $k ] = max( $top[ $k ] ?? array( 0, 0 ), array( (int) $t['year'], (int) $t['list_no'] ) );
+	}
+	$out = array();
+	foreach ( $rows as $t ) {
+		if ( array( (int) $t['year'], (int) $t['list_no'] ) === $top[ (string) $t['program'] ] ) {
+			$out[ $t['program'] . '|' . $t['campus'] ] = array( (float) $t['closing'], $t['year'] . '-' . substr( (string) ( $t['year'] + 1 ), 2 ) . ' ' . am_ordinal( (int) $t['list_no'] ) . ' list' );
+		}
+	}
+	return $out;
+}
+
+/** One sentence on the season still running, or ''. No full stop. */
+function am_season_now_note( array $uni ): string {
+	$now = am_season_now( $uni );
+	if ( ! $now ) {
+		return '';
+	}
+	$sess = substr( (string) reset( $now )[1], 0, 7 );
+	$ref  = am_uni_year( $uni );
+	return $sess . ' lists are still coming out, so the reference is the ' . $ref . '-' . substr( (string) ( $ref + 1 ), 2 ) . ' final list; each college also shows its newest ' . $sess . ' figure';
 }
 
 /**
@@ -303,6 +342,7 @@ function am_formula_floors( array $uni, array $f ): array {
 			'applies_to' => (string) ( $e['applies_to'] ?? '' ),
 			'source_url' => (string) ( $e['source_url'] ?? '' ),
 			'programs'   => (string) ( $e['programs'] ?? '' ),
+			'note'       => (string) ( $e['note'] ?? '' ),
 		);
 	}
 	return $out;
@@ -449,6 +489,8 @@ function am_sc_calculator( $atts ): string {
 		'rows'     => $prows,
 		'noRows'   => $prows ? '' : am_no_merit_html( $uni ),
 		'band'     => am_uni_band( $uni ),
+		'listName' => lcfirst( am_list_label( (string) ( $uni['defaults']['list'] ?? 'Final' ) ) ),
+		'nowNote'  => $prows ? am_season_now_note( $uni ) : '',
 		'meritUrl' => ! empty( $uni['meritlist_path'] ) ? home_url( (string) $uni['meritlist_path'] ) : '',
 		'url'      => (string) apply_filters( 'am_calc_url', home_url( am_request_path() ), $uni ),
 		'share'    => (string) am_site( 'share.whatsapp' ),
@@ -802,6 +844,7 @@ function am_sc_predictor( $atts ): string {
 	$sectors = array();
 	$unis    = array();
 	$saved  = array();
+	$notes  = array();
 	foreach ( am_unis() as $slug => $uni ) {
 		$short = (string) ( $uni['short'] ?? $uni['name'] ?? $slug );
 		$url   = ! empty( $uni['meritlist_path'] ) ? home_url( (string) $uni['meritlist_path'] ) : '';
@@ -809,6 +852,10 @@ function am_sc_predictor( $atts ): string {
 		$prows = am_predict_rows( $uni );
 		if ( $prows ) {
 			$unis[ $short ] = true;
+			$note           = am_season_now_note( $uni );
+			if ( '' !== $note ) {
+				$notes[ $short ] = $note;
+			}
 			if ( ! empty( $uni['formulas'] ) ) {
 				$saved[] = array(
 					'id'  => am_slug( (string) ( $uni['slug'] ?? $slug ) ),
@@ -858,18 +905,18 @@ function am_sc_predictor( $atts ): string {
 		array(
 			'id'          => 'predictor',
 			'name'        => 'Admission Chance Predictor',
-			'description' => 'Compares your aggregate with the newest official final-list, open-merit closing aggregate of each program across Pakistani universities.',
+			'description' => 'Compares your aggregate with the final-list, open-merit closing aggregate of each program in the last completed admission, one university at a time.',
 		)
 	);
 	$select = function ( string $key, string $label, array $opts ): string {
 		if ( count( $opts ) < 2 ) {
 			return '';
 		}
-		$o = '<option value="">All</option>';
+		$o = 'uni' === $key ? '<option value="">Choose your university</option>' : '<option value="">All</option>';
 		foreach ( array_keys( $opts ) as $v ) {
 			$o .= '<option value="' . esc_attr( (string) $v ) . '">' . esc_html( ucfirst( (string) $v ) ) . '</option>';
 		}
-		return '<div class="am-field"><label for="am-pr-' . esc_attr( $key ) . '">' . esc_html( $label ) . '</label><select id="am-pr-' . esc_attr( $key ) . '" name="' . esc_attr( $key ) . '">' . $o . '</select></div>';
+		return '<div class="am-field"><label for="am-pr-' . esc_attr( $key ) . '">' . esc_html( $label ) . '</label><select id="am-pr-' . esc_attr( $key ) . '" name="' . esc_attr( $key ) . '"' . ( 'uni' === $key ? ' required' : '' ) . '>' . $o . '</select></div>';
 	};
 	ksort( $fields );
 	ksort( $provs );
@@ -893,6 +940,7 @@ function am_sc_predictor( $atts ): string {
 				'share'   => (string) am_site( 'share.predictor' ),
 				'prefUrl' => am_find_page( '/guides/uhs-college-preference-order/' ) ? home_url( '/guides/uhs-college-preference-order/' ) : '',
 				'fees'    => am_predictor_fees(),
+				'nowNote' => (object) $notes,
 			)
 		)
 		. '</form>';

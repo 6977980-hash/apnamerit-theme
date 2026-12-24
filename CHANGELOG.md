@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.67.0 (2026-12-25)
+
+Batch C of the 25 Dec audit verification:
+- Predictor: a university is required (each has its own formula); old links without one ask for it instead of printing labels. A link with an aggregate of 101 or text shows the error. Home form the same.
+- Every chance list says it compares merit only (not subjects, minimum marks, domicile, quota, seat category).
+- UHS: chance lists, home card and the MDCAT hub table name the reference (last final list) and print the newest list of the running season next to it (`am_season_now()`, from list_trail / private_trail). MDCAT hub stale 2026-27 texts corrected.
+- Program pages: table grouped by university, no cross-university "hardest seat" claim.
+- KU: Hafiz +20 is not used for Pharm-D (bonus `not` pattern); test-score note about the 40/35/25 rounds; all-universities row names the 50% test minimum (eligibility `note`).
+
 ## 0.66.0 (2026-12-25)
 
 Batch B of the 25 Dec audit verification:

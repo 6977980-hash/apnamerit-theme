@@ -20,7 +20,7 @@ function am_program( string $slug ): array {
 }
 
 /**
- * Rows of every university for a program, highest closing first.
+ * Rows of every university for a program, grouped by university.
  *
  * @return array<int, array> uni, short, name, url, calc, program, campus, shift, ref, year, list, category, source_url, archive_url
  */
@@ -64,7 +64,12 @@ function am_program_rows( array $prog ): array {
 			);
 		}
 	}
-	usort( $out, fn( $a, $b ) => $b['ref'] <=> $a['ref'] ?: strcmp( $a['short'], $b['short'] ) );
+	// Grouped by university (each has its own formula, audit V-07), the group with the highest closing first.
+	$max = array();
+	foreach ( $out as $r ) {
+		$max[ $r['uni'] ] = max( $max[ $r['uni'] ] ?? 0, $r['ref'] );
+	}
+	usort( $out, fn( $a, $b ) => $max[ $b['uni'] ] <=> $max[ $a['uni'] ] ?: strcmp( $a['short'], $b['short'] ) ?: $b['ref'] <=> $a['ref'] );
 	return $out;
 }
 
@@ -88,7 +93,7 @@ function am_sc_program_merit( $atts ): string {
 			. '<td>' . esc_html( $r['program'] ) . '</td></tr>';
 		$unis[ $r['uni'] ] = $r;
 	}
-	$out = '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( $name . ': closing merit at each university, highest first (newest official year)' ) . '</caption>'
+	$out = '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( $name . ': closing merit at each university, grouped by university (each has its own formula)' ) . '</caption>'
 		. '<thead><tr><th scope="col">University, campus</th><th scope="col">Closing</th><th scope="col">Year, list</th><th scope="col">Program</th></tr></thead><tbody>' . $body . '</tbody></table></div>';
 
 	// What each university's figure is: its list and category (they are not on one scale).

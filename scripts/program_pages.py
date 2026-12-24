@@ -136,7 +136,7 @@ def build(cfg: dict, unis: dict, data_year: int, source_labels: dict) -> list[di
                   + ". Each university uses its own aggregate formula, so compare your aggregate for each one.")
         faq = [
             {"q": f"Which university has the highest merit for {name}?",
-             "a": f"{at(hi)}: {pct(hi['closing'])} in the {hi['year']} {lst(hi)}. Among the universities with official closing merits on this page, it was the hardest {name} seat to get."},
+             "a": f"{at(hi)}: {pct(hi['closing'])} in the {hi['year']} {lst(hi)}. That is the highest percentage on this page, but on {hi['short']}'s own formula: it does not prove the seat is harder to get than one at a university with a lower figure."},
             {"q": f"Which university has the lowest merit for {name}?",
              "a": f"{at(lo)}: {pct(lo['closing'])} in the {lo['year']} {lst(lo)}. Its aggregate uses {lo['short']}'s own formula, so check your aggregate with the {lo['short']} calculator before comparing."},
         ]
@@ -162,7 +162,7 @@ def build(cfg: dict, unis: dict, data_year: int, source_labels: dict) -> list[di
              "a": f"Is table mein sab se kam closing merit {at(lo)} ka tha: {pct(lo['closing'])} ({lo['year']}). Lekin yeh {lo['short']} ke apne formula par hai."},
         ]
         ru_html = (f"<p>Yahan {ru} ka <strong>official closing merit</strong> {n} universities ({joined_ru}) ka aik table mein hai, "
-                   f"sab se zyada se sab se kam tak. Sab se zyada {pct(hi['closing'])} ({hi['short']}) aur sab se kam {pct(lo['closing'])} ({lo['short']}) tha.</p>"
+                   f"har university alag. Sab se zyada {pct(hi['closing'])} ({hi['short']}) aur sab se kam {pct(lo['closing'])} ({lo['short']}) tha.</p>"
                    "<p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, "
                    "phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>")
         title = next(t for t in (f"{name} Merit List {{season_year}}: {', '.join(names)}",
@@ -190,7 +190,7 @@ def build(cfg: dict, unis: dict, data_year: int, source_labels: dict) -> list[di
             "description": desc,
             "h1": f"{name} Merit List {{season_year}}: {n} Universities Compared",
             "crumb": f"{short} merit",
-            "subtitle": f"Official closing merits of {joined}, highest first",
+            "subtitle": f"Official closing merits of {joined}, by university",
             "parents": [HUB],
             "type": "content",
             "template": "default",
@@ -201,7 +201,7 @@ def build(cfg: dict, unis: dict, data_year: int, source_labels: dict) -> list[di
             "program": prog["slug"],
             "answer": answer,
             "answer_source": hi.get("source_url", ""),
-            "content": f"<p>{name} closing merits from the official lists of {joined}, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"{prog['slug']}\"]"
+            "content": f"<p>{name} closing merits from the official lists of {joined}, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"{prog['slug']}\"]"
                        + (f"<h2>{prog['explainer']['heading']}</h2>{prog['explainer']['html']}" if prog.get("explainer") else ""),
             "faq": faq,
             "roman_urdu": ru_html,

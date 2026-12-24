@@ -281,7 +281,7 @@
       rows.slice(0, max).forEach(function (r) {
         var name = (r.uni ? r.uni + ': ' : '') + r.program + (r.campus ? ' (' + r.campus + (r.shift ? ', ' + r.shift : '') + ')' : '');
         var link = r.url ? '<a href="' + esc(r.url) + '">' + esc(name) + '</a>' : esc(name);
-        html += '<li>' + link + ' <span class="am-muted">closed at ' + pct(r.ref) + ' (' + r.year + '), you are ' + (r.gap >= 0 ? '+' : '') + r.gap.toFixed(2) + '</span></li>';
+        html += '<li>' + link + ' <span class="am-muted">closed at ' + pct(r.ref) + ' (' + r.year + '), you are ' + (r.gap >= 0 ? '+' : '') + r.gap.toFixed(2) + (r.now ? '; ' + esc(r.now[1]) + ' so far: ' + pct(r.now[0]) : '') + (r.agg0 ? '; without Hafiz marks, which it does not add: ' + pct(r.agg0) : '') + '</span></li>';
       });
       html += '</ul>';
     });
@@ -320,11 +320,14 @@
       (guideUrl ? ' <a href="' + esc(guideUrl) + '">How to fill the preference list</a>.' : '') + '</p>' + html;
   }
 
+  // What a chance label does not cover (audit V-06), under every chance list.
+  var LIMITS = '<p class="am-muted"><strong>Merit comparison only.</strong> It does not check your subjects, minimum marks, domicile, quota or seat category. Read the official admission notice before you apply.</p>';
+
   // tail: 'none' (no merit rows to list), 'all' (list removed) or 'some' (matching programs removed).
   function eligNotice(fails, tail) {
     return '<div class="am-answer am-elig" role="status">' + fails.map(function (f) {
-      return '<p><strong>Below the ' + esc(f.label) + ' of ' + num(f.min_pct) + '%</strong> (your ' + esc(f.partLabel) + ': ' + (Math.floor(f.mine * 100) / 100).toFixed(2) + '%, <a href="' + esc(f.source_url) + '" rel="noopener" target="_blank">source</a>). With these marks you are not eligible for ' + esc(f.applies_to) + ' this year' +
-        (tail === 'none' ? '.' : tail === 'all' || !f.programs ? ', so no colleges or programs are listed.' : ', so those programs are left out below.') + '</p>';
+      return '<p><strong>Below the ' + esc(f.label) + ' of ' + num(f.min_pct) + '%</strong> (your ' + esc(f.partLabel) + ': ' + (Math.floor(f.mine * 100) / 100).toFixed(2) + '%, <a href="' + esc(f.source_url) + '" rel="noopener" target="_blank">source</a>). With these marks you ' + (f.note ? 'do not meet the standard minimum for' : 'are not eligible for') + ' ' + esc(f.applies_to) + ' this year' +
+        (tail === 'none' ? '.' : tail === 'all' || !f.programs ? ', so no colleges or programs are listed.' : ', so those programs are left out below.') + (f.note ? ' ' + esc(f.note) : '') + '</p>';
     }).join('') + '</div>';
   }
 
@@ -412,6 +415,15 @@
       var rowsOk = fRows.length ? eligibleRows(fRows, fails) : [];
       var blocked = fails.length && fRows.length && !rowsOk.length;
       var list = blocked || !rowsOk.length ? [] : predict(agg, rowsOk, cfg.band);
+      // A bonus some programs do not add (KU: Hafiz +20 is for BS only, not Pharm-D): those rows use the aggregate without it.
+      (f.bonus || []).forEach(function (b) {
+        if (!b.not || !values['b_' + b.key] || !list.length) return;
+        var v2 = {}, no = new RegExp(b.not), hit = function (r) { return no.test(r.program); };
+        for (var k2 in values) if (k2 !== 'b_' + b.key) v2[k2] = values[k2];
+        var a2 = aggregate(f, v2).aggregate, l2 = predict(a2, rowsOk.filter(hit), cfg.band);
+        l2.forEach(function (r) { r.agg0 = a2; });
+        list = list.filter(function (r) { return !hit(r); }).concat(l2).sort(function (x, y) { return y.ref - x.ref; });
+      });
       var summary = chanceSummary(list);
       var text = cfg.share.replace('{uni}', cfg.uni).replace('{aggregate}', agg.toFixed(2)).replace('{chances}', summary ? ' (' + summary + ')' : '').replace('{url}', resultUrl);
       var rows = '';
@@ -426,8 +438,8 @@
       if (blocked) {
         // Not eligible anywhere: aggregate and breakdown stay, the "Where can you get in?" list goes.
       } else if (fRows.length) {
-        html += '<h2>Where can you get in?</h2><p class="am-muted">Compared with the ' + esc(cfg.uni) + ' newest official closing merits (open merit, the main list of the merit table; the year is shown on each row). Borderline = within ±' + cfg.band + ' of the closing aggregate. <a href="' + esc(cfg.meritUrl || '#') + '">Full merit list</a>.</p>' +
-          (f.rows ? '<p class="am-muted">' + esc(f.rows.note) + '</p>' : '') + chanceList(list, 'No programs to compare yet.');
+        html += '<h2>Where can you get in?</h2><p class="am-muted">Compared with the ' + esc(cfg.uni) + ' closing merits of the last completed admission (open merit, ' + esc(cfg.listName) + '; the year is shown on each row)' + (cfg.nowNote ? '. ' + esc(cfg.nowNote) : '') + '. Borderline = within ±' + cfg.band + ' of the closing aggregate. <a href="' + esc(cfg.meritUrl || '#') + '">Full merit list</a>.</p>' +
+          (f.rows ? '<p class="am-muted">' + esc(f.rows.note) + '</p>' : '') + chanceList(list, 'No programs to compare yet.') + LIMITS;
       } else if (f.rows) {
         html += '<div class="am-answer"><p>' + esc(f.rows.note) + (cfg.meritUrl ? ' <a href="' + esc(cfg.meritUrl) + '">' + esc(cfg.uni) + ' merit list</a>.' : '') + '</p></div>';
       } else if (cfg.noRows) {
@@ -512,6 +524,7 @@
     var qs = getQuery();
     if (qs.agg) {
       form.agg.value = qs.agg;
+      if (!(num(form.agg.value) > 0 && num(form.agg.value) <= 100)) form.agg.setAttribute('data-am-badlink', '');
       ['uni', 'field', 'prov', 'sector'].forEach(function (k) { if (form[k]) form[k].value = qs[k] || ''; });
       saved = true;
     }
@@ -541,10 +554,17 @@
       var agg = num(form.agg.value);
       var bad = notNumber(form.agg);
       if (bad || isNaN(agg) || agg <= 0 || agg > 100) {
-        if (quiet) return;
+        if (quiet && !form.agg.hasAttribute('data-am-badlink')) return;
         out.hidden = false;
         out.innerHTML = '<p class="am-error" role="alert">' + (bad ? 'Enter numbers only, without commas.' : 'Enter an aggregate between 0 and 100.') + '</p>';
-        form.agg.focus();
+        if (!quiet) form.agg.focus();
+        return;
+      }
+      if (form.uni && !form.uni.value) {
+        // Aggregates of different formulas are not comparable (audit V-04): no labels without a university.
+        out.hidden = false;
+        out.innerHTML = '<p class="am-error" role="alert">Choose the university whose formula gave you this aggregate.</p><p class="am-muted">Each university has its own formula, so ' + esc(form.agg.value) + '% at one is not ' + esc(form.agg.value) + '% at another. To see every university together, enter your marks once in the <a href="/aggregate-calculator/#all">all-universities aggregate calculator</a>.</p>';
+        if (!quiet) form.uni.focus();
         return;
       }
       var filter = { uni: form.uni ? form.uni.value : '', field: form.field ? form.field.value : '', prov: form.prov ? form.prov.value : '', sector: form.sector ? form.sector.value : '' };
@@ -569,10 +589,6 @@
       var text = (cfg.share || 'Mera aggregate {aggregate}% hai{chances}. Apna check karo: {url}').replace('{uni}', filter.uni || '').replace('{aggregate}', agg.toFixed(2))
         .replace('{chances}', summary ? ': ' + summary + (filter.uni ? ' (' + filter.uni + ')' : '') : '').replace('{url}', resultUrl);
       var share = list.length ? '<div class="am-share"><a class="am-btn am-btn--wa" ' + waAttr(text) + '>Share on WhatsApp</a> <button type="button" class="am-btn" data-am-copy="' + esc(text) + '">Copy message</button> <button type="button" class="am-btn" data-am-copy="' + esc(resultUrl) + '">Copy link</button></div>' : '';
-      // "All universities": aggregates from different formulas are not comparable (audit FE).
-      var unis = {};
-      list.forEach(function (r) { unis[r.uni] = true; });
-      var mix = !filter.uni && Object.keys(unis).length > 1 ? '<p class="am-muted"><strong>Programs from ' + Object.keys(unis).length + ' universities.</strong> Each university has its own formula, so your aggregate only compares fairly with the university whose calculator gave it. Pick that university above.</p>' : '';
       // Official public fee line for universities that store one (UHS), when their public seats are listed.
       var feeNote = '';
       Object.keys(cfg.fees || {}).forEach(function (u) {
@@ -580,7 +596,7 @@
           feeNote += '<p class="am-muted"><strong>Fee:</strong> ' + esc(cfg.fees[u].text) + ' <a href="' + esc(cfg.fees[u].url) + '" rel="noopener" target="_blank">Official prospectus</a></p>';
         }
       });
-      out.innerHTML = head + note + '<h2>Your chances' + (filter.uni ? ' at ' + esc(filter.uni) : '') + '</h2>' + mix + chanceList(list, below.length ? 'No other programs match these filters.' : 'No programs match these filters yet.') + feeNote + prefList(list, cfg.band, cfg.prefUrl) + share;
+      out.innerHTML = head + note + '<h2>Your merit chances' + (filter.uni ? ' at ' + esc(filter.uni) : '') + '</h2>' + ((cfg.nowNote || {})[filter.uni] ? '<p class="am-muted">' + esc(cfg.nowNote[filter.uni]) + '.</p>' : '') + chanceList(list, below.length ? 'No other programs match these filters.' : 'No programs match these filters yet.') + (list.length ? LIMITS : '') + feeNote + prefList(list, cfg.band, cfg.prefUrl) + share;
     }
     form.addEventListener('submit', function (e) { e.preventDefault(); run(false); });
     if (saved) run(true);
@@ -965,8 +981,10 @@
             done++;
             var fails = eligibility(it.f.elig, r.parts).filter(function (fl) { return it.map[fl.part] !== 'zero'; });
             cell = '<strong>' + pct(r.aggregate) + '</strong>';
+            var gate = (it.f.elig || []).filter(function (fl) { return it.map[fl.part] === 'zero'; })[0];
             next = fails.length ? 'Below the minimum to apply (' + esc(fails[0].partLabel) + ' ' + esc(fails[0].min_pct) + '%)' :
               it.pr ? '<a href="' + esc(d.pred + '#agg=' + r.aggregate.toFixed(2) + '&uni=' + encodeURIComponent(it.u) + (it.f.rows && it.f.rows.field ? '&field=' + it.f.rows.field : '')) + '">See your chances</a>' : '<a href="' + esc(it.url) + '">Open calculator</a>';
+            if (gate && !fails.length) next += ' (also needs ' + esc(gate.min_pct) + '% in the ' + esc(it.u) + ' test)';
           }
         }
         return '<tr><th scope="row">' + name + '</th><td>' + esc(it.f.label) + '</td><td>' + cell + '</td><td>' + next + '</td></tr>';

@@ -42,7 +42,7 @@
         },
         {
           "q": "Can I tell if I will get admission?",
-          "a": "The merit predictor compares your aggregate with the newest official closing merit of each program and marks each program Strong, Borderline or Unlikely. It is a guide, not a guarantee."
+          "a": "The merit predictor compares your aggregate with last season's official closing merit of each program at the university you pick and marks it Strong, Borderline or Unlikely. It is a guide, not a guarantee, and does not check eligibility, domicile or quota."
         },
         {
           "q": "Aggregate kaise nikalte hain?",
@@ -311,7 +311,7 @@
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
       "updated": "2026-11-12",
-      "answer": "In the final 2025 UHS selection list, Punjab public MBBS colleges closed between 94.87% (King Edward Medical University) and 93.51% (Narowal Medical College) on open merit, about 0.7 to 1.2 points lower than in 2024. Private MBBS colleges closed between 90.84% and 61.00%, and public BDS colleges at about 93.4%.",
+      "answer": "Newest: in the 4th UHS list of 2026-27 (17 December 2026), public MBBS closed between 95.37% (KEMU) and 93.21% (Mandi Bahauddin). In the final 2025 list, the last complete season, Punjab public MBBS colleges closed between 94.87% (King Edward Medical University) and 93.51% (Narowal Medical College) on open merit, about 0.7 to 1.2 points lower than in 2024. Private MBBS colleges closed between 90.84% and 61.00%, and public BDS colleges at about 93.4%.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content_file": "mdcat-merit-list.html",
       "faq": [
@@ -8491,12 +8491,12 @@
       "description": "Merit predictor: enter your aggregate and see which MBBS, BDS, PU, KU, UET, COMSATS, NUMS and ITU programs you could get, from official closing merits.",
       "h1": "Merit Predictor {season_year}: Which University Can You Get Into?",
       "crumb": "Merit predictor",
-      "subtitle": "Your aggregate against the newest official closing merits, {predict_count} programs",
+      "subtitle": "Your aggregate against last season's official closing merits, {predict_count} programs",
       "type": "content",
       "template": "calculator",
       "published": "2026-10-31",
       "updated": "2026-11-02",
-      "answer": "The merit predictor compares your aggregate with the newest official closing merit of each program (final list, open merit). Within a band of 1.5 points (UHS MBBS) to {band:uet} points (UET Lahore), set by how much each university's merit really moves, is Borderline; above it Strong, below it Unlikely. In 2025, public MBBS in Punjab closed at 93.51% to 94.87% and PUCIT Computer Science at 87.18%.",
+      "answer": "The merit predictor compares your aggregate with the closing merit of each program in the last completed admission (final list, open merit), one university at a time. Within a band of 1.5 points (UHS MBBS) to {band:uet} points (UET Lahore), set by how much each university's merit really moves, is Borderline; above it Strong, below it Unlikely. In 2025, public MBBS in Punjab closed at 93.51% to 94.87% and PUCIT Computer Science at 87.18%.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content_file": "predictor.html",
       "faq": [
@@ -8506,7 +8506,7 @@
         },
         {
           "q": "How accurate is the merit predictor?",
-          "a": "It is a guide based on the newest official closing merits. Merit rises or falls every year, by about a point for UHS MBBS and by {band:pu} to {band:uet} points at PU and UET Lahore, so results within that university's band are marked Borderline."
+          "a": "It is a guide based on official closing merits of the last completed admission. Merit rises or falls every year, by about a point for UHS MBBS and by {band:pu} to {band:uet} points at PU and UET Lahore, so results within that university's band are marked Borderline. It compares merit only: it does not check your subjects, minimum marks, domicile, quota or seat category."
         },
         {
           "q": "Can I use my MDCAT aggregate for PU or UET?",
@@ -8987,7 +8987,7 @@
       "description": "BS Computer Science closing merit at 6 universities in one table: COMSATS, PU, UET Lahore, ITU, KU and UET Taxila. Highest 88.26%, lowest 71.46%",
       "h1": "BS Computer Science Merit List {season_year}: 6 Universities Compared",
       "crumb": "BS CS merit",
-      "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, highest first",
+      "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, by university",
       "parents": [
         "/merit-list/"
       ],
@@ -9000,11 +9000,11 @@
       "program": "computer-science",
       "answer": "Official BS Computer Science closing merits at 6 universities: highest COMSATS (Islamabad campus, Spring intake), 88.26% in the 2025 final list; lowest UET Lahore (RCET Gujranwala, Morning), 71.46% in the 2026 4th list. By university: COMSATS 85.00% to 88.26% (2025-2026); PU 71.88% to 87.18% (2024-2025); UET Lahore 71.46% to 85.37% (2026); ITU 81.27% (2025); KU 71.81% to 80.00% (2026); UET Taxila 77.98% to 78.18% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
-      "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]<h2>What the BS CS table shows</h2><p>Computer science has the most rows of any program on this site: 18 campus and shift combinations at six universities. Three things stand out.</p><p><strong>The same degree closes 14 points apart inside one university.</strong> UET Lahore's main campus closed at 85.37% in the 2026 4th list, while its Narowal and RCET Gujranwala campuses closed at 72.70% and 71.46% with the same ECAT-based formula. PU shows the same pattern: PUCIT New Campus 87.18%, Gujranwala 81.77%, Jhelum 71.88%. If your aggregate is in the low 70s, a sub-campus is the realistic CS seat, and it is the same university's degree.</p><p><strong>Whether the entry test counts changes who gets in.</strong> At PU the entry test is 25% of the merit and the academic record (Matric ÷ 4 + FSc) 75%, so PUCIT still leans on board marks. At UET (ECAT 33%), COMSATS (NAT 50%) and ITU (own test 50%) a strong test can do more to make up for weaker FSc marks. KU ranks by Intermediate marks among students who pass its entrance test, so KU's 80% means 80% in Inter.</p><p><strong>Evening and self-supporting seats close lower.</strong> PUCIT New Campus closed at 87.18% (morning) against 83.33% (evening / replica / self-support) in 2025; KU's BSCS at 80.00% (morning) against 71.81% (evening) in 2026.</p>",
+      "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]<h2>What the BS CS table shows</h2><p>Computer science has the most rows of any program on this site: 18 campus and shift combinations at six universities. Three things stand out.</p><p><strong>The same degree closes 14 points apart inside one university.</strong> UET Lahore's main campus closed at 85.37% in the 2026 4th list, while its Narowal and RCET Gujranwala campuses closed at 72.70% and 71.46% with the same ECAT-based formula. PU shows the same pattern: PUCIT New Campus 87.18%, Gujranwala 81.77%, Jhelum 71.88%. If your aggregate is in the low 70s, a sub-campus is the realistic CS seat, and it is the same university's degree.</p><p><strong>Whether the entry test counts changes who gets in.</strong> At PU the entry test is 25% of the merit and the academic record (Matric ÷ 4 + FSc) 75%, so PUCIT still leans on board marks. At UET (ECAT 33%), COMSATS (NAT 50%) and ITU (own test 50%) a strong test can do more to make up for weaker FSc marks. KU ranks by Intermediate marks among students who pass its entrance test, so KU's 80% means 80% in Inter.</p><p><strong>Evening and self-supporting seats close lower.</strong> PUCIT New Campus closed at 87.18% (morning) against 83.33% (evening / replica / self-support) in 2025; KU's BSCS at 80.00% (morning) against 71.81% (evening) in 2026.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for BS Computer Science?",
-          "a": "COMSATS (Islamabad campus, Spring intake): 88.26% in the 2025 final list. Among the universities with official closing merits on this page, it was the hardest BS Computer Science seat to get."
+          "a": "COMSATS (Islamabad campus, Spring intake): 88.26% in the 2025 final list. That is the highest percentage on this page, but on COMSATS's own formula: it does not prove the seat is harder to get than one at a university with a lower figure."
         },
         {
           "q": "Which university has the lowest merit for BS Computer Science?",
@@ -9049,7 +9049,7 @@
           "a": "Is table mein sab se kam closing merit UET Lahore (RCET Gujranwala, Morning) ka tha: 71.46% (2026). Lekin yeh UET Lahore ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan BS Computer Science ka <strong>official closing merit</strong> 6 universities (COMSATS, PU, UET Lahore, ITU, KU aur UET Taxila) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 88.26% (COMSATS) aur sab se kam 71.46% (UET Lahore) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan BS Computer Science ka <strong>official closing merit</strong> 6 universities (COMSATS, PU, UET Lahore, ITU, KU aur UET Taxila) ka aik table mein hai, har university alag. Sab se zyada 88.26% (COMSATS) aur sab se kam 71.46% (UET Lahore) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "BS Computer Science ka merit kitna jata hai?",
       "sources": [
         {
@@ -9123,7 +9123,7 @@
       "description": "BS Software Engineering closing merit at 5 universities in one table: COMSATS, PU, UET Lahore, UET Taxila and KU. Highest 87.20%, lowest 64.00%",
       "h1": "BS Software Engineering Merit List {season_year}: 5 Universities Compared",
       "crumb": "Software Engineering merit",
-      "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, UET Taxila and KU, highest first",
+      "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, UET Taxila and KU, by university",
       "parents": [
         "/merit-list/"
       ],
@@ -9136,11 +9136,11 @@
       "program": "software-engineering",
       "answer": "Official BS Software Engineering closing merits at 5 universities: highest COMSATS (Islamabad campus, Spring intake), 87.20% in the 2025 final list; lowest KU (Main campus, Karachi, Evening), 64.00% in the 2026 test-based list. By university: COMSATS 82.00% to 87.20% (2025-2026); PU 80.35% to 85.60% (2024-2025); UET Lahore 80.20% (2026); UET Taxila 79.44% (2024); KU 64.00% to 78.82% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
-      "content": "<p>BS Software Engineering closing merits from the official lists of COMSATS, PU, UET Lahore, UET Taxila and KU, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"software-engineering\"]<h2>Software engineering against computer science</h2><p>At most universities software engineering closes a little below computer science, so SE is often the next preference after CS rather than a separate choice.</p><p>The gaps in the newest official lists: PUCIT New Campus morning SE 85.60% against CS 87.18% (2025); PUCIT Old Campus morning 83.55% against 86.02%; COMSATS Lahore 82.00% against 85.00% (2026); KU morning BSSE 78.82% against BSCS 80.00% (2026). KU's evening shift has the biggest gap: BSSE 64.00% against BSCS 71.81%.</p><p>UET's KSK campus is the exception: SE closed at 80.20% there in the 2026 4th list, slightly above CS on the same campus (79.75%). COMSATS Islamabad lists SE as a non-engineering BS (87.20%, Spring intake), so check whether a program is the engineering or the computing version before you compare it with another university.</p>",
+      "content": "<p>BS Software Engineering closing merits from the official lists of COMSATS, PU, UET Lahore, UET Taxila and KU, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"software-engineering\"]<h2>Software engineering against computer science</h2><p>At most universities software engineering closes a little below computer science, so SE is often the next preference after CS rather than a separate choice.</p><p>The gaps in the newest official lists: PUCIT New Campus morning SE 85.60% against CS 87.18% (2025); PUCIT Old Campus morning 83.55% against 86.02%; COMSATS Lahore 82.00% against 85.00% (2026); KU morning BSSE 78.82% against BSCS 80.00% (2026). KU's evening shift has the biggest gap: BSSE 64.00% against BSCS 71.81%.</p><p>UET's KSK campus is the exception: SE closed at 80.20% there in the 2026 4th list, slightly above CS on the same campus (79.75%). COMSATS Islamabad lists SE as a non-engineering BS (87.20%, Spring intake), so check whether a program is the engineering or the computing version before you compare it with another university.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for BS Software Engineering?",
-          "a": "COMSATS (Islamabad campus, Spring intake): 87.20% in the 2025 final list. Among the universities with official closing merits on this page, it was the hardest BS Software Engineering seat to get."
+          "a": "COMSATS (Islamabad campus, Spring intake): 87.20% in the 2025 final list. That is the highest percentage on this page, but on COMSATS's own formula: it does not prove the seat is harder to get than one at a university with a lower figure."
         },
         {
           "q": "Which university has the lowest merit for BS Software Engineering?",
@@ -9181,7 +9181,7 @@
           "a": "Is table mein sab se kam closing merit KU (Main campus, Karachi, Evening) ka tha: 64.00% (2026). Lekin yeh KU ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan Software Engineering ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, UET Lahore, UET Taxila aur KU) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 87.20% (COMSATS) aur sab se kam 64.00% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan Software Engineering ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, UET Lahore, UET Taxila aur KU) ka aik table mein hai, har university alag. Sab se zyada 87.20% (COMSATS) aur sab se kam 64.00% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "Software Engineering ka merit kitna jata hai?",
       "sources": [
         {
@@ -9249,7 +9249,7 @@
       "description": "BS Artificial Intelligence closing merit at 5 universities in one table: COMSATS, PU, ITU, UET Lahore and KU. Highest 87.69%, lowest 79.73%. Official data.",
       "h1": "BS Artificial Intelligence Merit List {season_year}: 5 Universities Compared",
       "crumb": "BS AI merit",
-      "subtitle": "Official closing merits of COMSATS, PU, ITU, UET Lahore and KU, highest first",
+      "subtitle": "Official closing merits of COMSATS, PU, ITU, UET Lahore and KU, by university",
       "parents": [
         "/merit-list/"
       ],
@@ -9262,11 +9262,11 @@
       "program": "artificial-intelligence",
       "answer": "Official BS Artificial Intelligence closing merits at 5 universities: highest COMSATS (Islamabad campus, Spring intake), 87.69% in the 2025 final list; lowest KU (Main campus, Karachi, Morning), 79.73% in the 2026 test-based list. By university: COMSATS 87.69% (2025); PU 85.51% (2025); ITU 80.81% (2025); UET Lahore 79.83% (2026); KU 79.73% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
-      "content": "<p>BS Artificial Intelligence closing merits from the official lists of COMSATS, PU, ITU, UET Lahore and KU, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"artificial-intelligence\"]<h2>Is BS AI easier to get than BS CS?</h2><p>No. In every university with both programs, BS Artificial Intelligence closed within about half a point of BS Computer Science in the newest official list:</p><ul><li>COMSATS Islamabad (Spring intake, 2025): AI 87.69%, CS 88.26%</li><li>PUCIT Old Campus morning (2025): AI 85.51%, CS 86.02%</li><li>ITU (2025): AI 80.81%, CS 81.27%</li><li>UET KSK (2026 4th list): AI 79.83%, CS 79.75%</li><li>KU morning (2026): AI 79.73%, CS 80.00%</li></ul><p>So treat AI and CS at the same university as one level of competition. Fewer universities publish AI closing merits (5 here against 18 CS rows), because AI is a newer program and most campuses offer it in one shift only.</p>",
+      "content": "<p>BS Artificial Intelligence closing merits from the official lists of COMSATS, PU, ITU, UET Lahore and KU, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"artificial-intelligence\"]<h2>Is BS AI easier to get than BS CS?</h2><p>No. In every university with both programs, BS Artificial Intelligence closed within about half a point of BS Computer Science in the newest official list:</p><ul><li>COMSATS Islamabad (Spring intake, 2025): AI 87.69%, CS 88.26%</li><li>PUCIT Old Campus morning (2025): AI 85.51%, CS 86.02%</li><li>ITU (2025): AI 80.81%, CS 81.27%</li><li>UET KSK (2026 4th list): AI 79.83%, CS 79.75%</li><li>KU morning (2026): AI 79.73%, CS 80.00%</li></ul><p>So treat AI and CS at the same university as one level of competition. Fewer universities publish AI closing merits (5 here against 18 CS rows), because AI is a newer program and most campuses offer it in one shift only.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for BS Artificial Intelligence?",
-          "a": "COMSATS (Islamabad campus, Spring intake): 87.69% in the 2025 final list. Among the universities with official closing merits on this page, it was the hardest BS Artificial Intelligence seat to get."
+          "a": "COMSATS (Islamabad campus, Spring intake): 87.69% in the 2025 final list. That is the highest percentage on this page, but on COMSATS's own formula: it does not prove the seat is harder to get than one at a university with a lower figure."
         },
         {
           "q": "Which university has the lowest merit for BS Artificial Intelligence?",
@@ -9307,7 +9307,7 @@
           "a": "Is table mein sab se kam closing merit KU (Main campus, Karachi, Morning) ka tha: 79.73% (2026). Lekin yeh KU ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan BS AI ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, ITU, UET Lahore aur KU) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 87.69% (COMSATS) aur sab se kam 79.73% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan BS AI ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, ITU, UET Lahore aur KU) ka aik table mein hai, har university alag. Sab se zyada 87.69% (COMSATS) aur sab se kam 79.73% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "BS AI ka merit kitna jata hai?",
       "sources": [
         {
@@ -9360,7 +9360,7 @@
       "description": "Electrical Engineering closing merit at 4 universities in one table: UET Lahore, PU, COMSATS and UET Taxila. Highest 83.33%, lowest 58.06%. Official data.",
       "h1": "Electrical Engineering Merit List {season_year}: 4 Universities Compared",
       "crumb": "Electrical Engineering merit",
-      "subtitle": "Official closing merits of UET Lahore, PU, COMSATS and UET Taxila, highest first",
+      "subtitle": "Official closing merits of UET Lahore, PU, COMSATS and UET Taxila, by university",
       "parents": [
         "/merit-list/"
       ],
@@ -9373,11 +9373,11 @@
       "program": "electrical-engineering",
       "answer": "Official Electrical Engineering closing merits at 4 universities: highest UET Lahore (Lahore (main), Morning), 83.33% in the 2026 4th list; lowest UET Taxila (Main campus, Taxila), 58.06% in the 2024 final list. By university: UET Lahore 62.87% to 83.33% (2026); PU 76.69% (2025); COMSATS 67.89% (2026); UET Taxila 58.06% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
-      "content": "<p>Electrical Engineering closing merits from the official lists of UET Lahore, PU, COMSATS and UET Taxila, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"electrical-engineering\"]<h2>Electrical engineering merits fell behind computing</h2><p>Electrical engineering shows the widest spread of any program on this site: from 83.33% at UET Lahore's main campus to 62.87% at UET Narowal in the same 2026 4th list, a 20-point gap for the same UET degree and the same ECAT formula.</p><p>It also closes well below computing programs at the same campus. At COMSATS Lahore, EE closed at 67.89% in the 2026 final list while CS closed at 85.00%. At UET Lahore's main campus EE (83.33%) was about two points below CS (85.37%), and at KSK 76.02% against 79.75%.</p><p>For an engineering aggregate in the 60s, UET's Faisalabad, RCET Gujranwala and Narowal campuses and COMSATS Lahore are where EE seats were within reach in the newest lists. PU's BSc Electrical Engineering (76.69% in 2025) uses PU's engineering formula (67% FSc, 33% test), so compare it only with that PU aggregate.</p>",
+      "content": "<p>Electrical Engineering closing merits from the official lists of UET Lahore, PU, COMSATS and UET Taxila, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"electrical-engineering\"]<h2>Electrical engineering merits fell behind computing</h2><p>Electrical engineering shows the widest spread of any program on this site: from 83.33% at UET Lahore's main campus to 62.87% at UET Narowal in the same 2026 4th list, a 20-point gap for the same UET degree and the same ECAT formula.</p><p>It also closes well below computing programs at the same campus. At COMSATS Lahore, EE closed at 67.89% in the 2026 final list while CS closed at 85.00%. At UET Lahore's main campus EE (83.33%) was about two points below CS (85.37%), and at KSK 76.02% against 79.75%.</p><p>For an engineering aggregate in the 60s, UET's Faisalabad, RCET Gujranwala and Narowal campuses and COMSATS Lahore are where EE seats were within reach in the newest lists. PU's BSc Electrical Engineering (76.69% in 2025) uses PU's engineering formula (67% FSc, 33% test), so compare it only with that PU aggregate.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for Electrical Engineering?",
-          "a": "UET Lahore (Lahore (main), Morning): 83.33% in the 2026 4th list. Among the universities with official closing merits on this page, it was the hardest Electrical Engineering seat to get."
+          "a": "UET Lahore (Lahore (main), Morning): 83.33% in the 2026 4th list. That is the highest percentage on this page, but on UET Lahore's own formula: it does not prove the seat is harder to get than one at a university with a lower figure."
         },
         {
           "q": "Which university has the lowest merit for Electrical Engineering?",
@@ -9414,7 +9414,7 @@
           "a": "Is table mein sab se kam closing merit UET Taxila (Main campus, Taxila) ka tha: 58.06% (2024). Lekin yeh UET Taxila ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan Electrical Engineering ka <strong>official closing merit</strong> 4 universities (UET Lahore, PU, COMSATS aur UET Taxila) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 83.33% (UET Lahore) aur sab se kam 58.06% (UET Taxila) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan Electrical Engineering ka <strong>official closing merit</strong> 4 universities (UET Lahore, PU, COMSATS aur UET Taxila) ka aik table mein hai, har university alag. Sab se zyada 83.33% (UET Lahore) aur sab se kam 58.06% (UET Taxila) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "Electrical Engineering ka merit kitna jata hai?",
       "sources": [
         {
@@ -9461,7 +9461,7 @@
       "description": "Pharm-D closing merit at 3 universities in one table: PU, KU and COMSATS. Highest 91.34%, lowest 67.60%. Official lists, year and campus for each.",
       "h1": "Pharm-D Merit List {season_year}: 3 Universities Compared",
       "crumb": "Pharm-D merit",
-      "subtitle": "Official closing merits of PU, KU and COMSATS, highest first",
+      "subtitle": "Official closing merits of PU, KU and COMSATS, by university",
       "parents": [
         "/merit-list/"
       ],
@@ -9474,11 +9474,11 @@
       "program": "pharm-d",
       "answer": "Official Pharm-D closing merits at 3 universities: highest PU (Lahore, Morning), 91.34% in the 2025 last merit list; lowest COMSATS (Lahore campus, Fall intake), 67.60% in the 2026 final list. By university: PU 81.00% to 91.34% (2025); KU 80.00% to 84.27% (2026); COMSATS 67.60% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
-      "content": "<p>Pharm-D closing merits from the official lists of PU, KU and COMSATS, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"pharm-d\"]<h2>Pharm-D: the morning seat is the hard one</h2><p>PU's morning Pharm-D closed at 91.34% in the 2025 last merit list, the highest figure on any program page of this site. The evening / replica / self-supporting seat at PU closed ten points lower, at 81.00%. KU shows a smaller gap: 84.27% morning against 80.00% evening in 2026.</p><p>COMSATS Lahore closed at 67.60% in its 2026 final list, but COMSATS weighs the NTS NAT at 50%, so that figure is not comparable with PU's, whose rules give 75% to the academic record and 25% to its entry test (the Pharm-D page itself prints \"as per basic criteria\", so confirm the split with the college). A pre-medical student with high board marks has the best chance at PU; a student with a strong NAT score and average board marks at COMSATS.</p>",
+      "content": "<p>Pharm-D closing merits from the official lists of PU, KU and COMSATS, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"pharm-d\"]<h2>Pharm-D: the morning seat is the hard one</h2><p>PU's morning Pharm-D closed at 91.34% in the 2025 last merit list, the highest figure on any program page of this site. The evening / replica / self-supporting seat at PU closed ten points lower, at 81.00%. KU shows a smaller gap: 84.27% morning against 80.00% evening in 2026.</p><p>COMSATS Lahore closed at 67.60% in its 2026 final list, but COMSATS weighs the NTS NAT at 50%, so that figure is not comparable with PU's, whose rules give 75% to the academic record and 25% to its entry test (the Pharm-D page itself prints \"as per basic criteria\", so confirm the split with the college). A pre-medical student with high board marks has the best chance at PU; a student with a strong NAT score and average board marks at COMSATS.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for Pharm-D?",
-          "a": "PU (Lahore, Morning): 91.34% in the 2025 last merit list. Among the universities with official closing merits on this page, it was the hardest Pharm-D seat to get."
+          "a": "PU (Lahore, Morning): 91.34% in the 2025 last merit list. That is the highest percentage on this page, but on PU's own formula: it does not prove the seat is harder to get than one at a university with a lower figure."
         },
         {
           "q": "Which university has the lowest merit for Pharm-D?",
@@ -9511,7 +9511,7 @@
           "a": "Is table mein sab se kam closing merit COMSATS (Lahore campus, Fall intake) ka tha: 67.60% (2026). Lekin yeh COMSATS ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan Pharm-D ka <strong>official closing merit</strong> 3 universities (PU, KU aur COMSATS) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 91.34% (PU) aur sab se kam 67.60% (COMSATS) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan Pharm-D ka <strong>official closing merit</strong> 3 universities (PU, KU aur COMSATS) ka aik table mein hai, har university alag. Sab se zyada 91.34% (PU) aur sab se kam 67.60% (COMSATS) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "Pharm-D ka merit kitna jata hai?",
       "sources": [
         {
@@ -9552,7 +9552,7 @@
       "description": "BS Cyber Security closing merit at 3 universities in one table: COMSATS, UET Lahore and PU. Highest 86.74%, lowest 74.38%. Official lists only.",
       "h1": "BS Cyber Security Merit List {season_year}: 3 Universities Compared",
       "crumb": "Cyber Security merit",
-      "subtitle": "Official closing merits of COMSATS, UET Lahore and PU, highest first",
+      "subtitle": "Official closing merits of COMSATS, UET Lahore and PU, by university",
       "parents": [
         "/merit-list/"
       ],
@@ -9565,11 +9565,11 @@
       "program": "cyber-security",
       "answer": "Official BS Cyber Security closing merits at 3 universities: highest COMSATS (Islamabad campus, Spring intake), 86.74% in the 2025 final list; lowest UET Lahore (Faisalabad, Morning), 74.38% in the 2026 4th list. By university: COMSATS 86.74% (2025); UET Lahore 74.38% to 85.60% (2026); PU 78.72% (2025). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
-      "content": "<p>BS Cyber Security closing merits from the official lists of COMSATS, UET Lahore and PU, in one table, highest first. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"cyber-security\"]<h2>Cyber security against computer science</h2><p>Cyber security is not a fallback from CS at UET Lahore: on the main campus it closed at 85.60% in the 2026 4th list, slightly above Computer Science (85.37%). On the KSK and Faisalabad campuses it closed about one to one and a half points below CS (78.71% against 79.75%, and 74.38% against 75.79%).</p><p>COMSATS Islamabad's Spring intake closed at 86.74%, under its CS (88.26%). At PU, cyber security is offered on the evening / replica / self-supporting side only in the 2025 list (78.72%), so there is no PU morning figure to compare.</p>",
+      "content": "<p>BS Cyber Security closing merits from the official lists of COMSATS, UET Lahore and PU, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"cyber-security\"]<h2>Cyber security against computer science</h2><p>Cyber security is not a fallback from CS at UET Lahore: on the main campus it closed at 85.60% in the 2026 4th list, slightly above Computer Science (85.37%). On the KSK and Faisalabad campuses it closed about one to one and a half points below CS (78.71% against 79.75%, and 74.38% against 75.79%).</p><p>COMSATS Islamabad's Spring intake closed at 86.74%, under its CS (88.26%). At PU, cyber security is offered on the evening / replica / self-supporting side only in the 2025 list (78.72%), so there is no PU morning figure to compare.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for BS Cyber Security?",
-          "a": "COMSATS (Islamabad campus, Spring intake): 86.74% in the 2025 final list. Among the universities with official closing merits on this page, it was the hardest BS Cyber Security seat to get."
+          "a": "COMSATS (Islamabad campus, Spring intake): 86.74% in the 2025 final list. That is the highest percentage on this page, but on COMSATS's own formula: it does not prove the seat is harder to get than one at a university with a lower figure."
         },
         {
           "q": "Which university has the lowest merit for BS Cyber Security?",
@@ -9602,7 +9602,7 @@
           "a": "Is table mein sab se kam closing merit UET Lahore (Faisalabad, Morning) ka tha: 74.38% (2026). Lekin yeh UET Lahore ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan Cyber Security ka <strong>official closing merit</strong> 3 universities (COMSATS, UET Lahore aur PU) ka aik table mein hai, sab se zyada se sab se kam tak. Sab se zyada 86.74% (COMSATS) aur sab se kam 74.38% (UET Lahore) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan Cyber Security ka <strong>official closing merit</strong> 3 universities (COMSATS, UET Lahore aur PU) ka aik table mein hai, har university alag. Sab se zyada 86.74% (COMSATS) aur sab se kam 74.38% (UET Lahore) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "Cyber Security ka merit kitna jata hai?",
       "sources": [
         {

@@ -18,9 +18,10 @@
    "part": "test",
    "min_pct": 50,
    "applies_to": "test-based BS programmes and Pharm-D",
-   "label": "KU entrance test minimum",
+   "label": "KU entrance test standard minimum",
    "source_url": "https://uokadmission.edu.pk/2027/prospectus/MP2027_1.pdf",
-   "source_note": "Prospectus 2027, Appendix B (p. 142) and B(i) (p. 145): admission on the Intermediate (or equivalent) examination after qualifying the Entrance Test with minimum 50% marks. Some programmes later also admitted candidates with 40, 35 or 25 against a separate closing % (closing PDF of 19 Oct 2026)."
+   "source_note": "Prospectus 2027, Appendix B (p. 142) and B(i) (p. 145): admission on the Intermediate (or equivalent) examination after qualifying the Entrance Test with minimum 50% marks. Some programmes later also admitted candidates with 40, 35 or 25 against a separate closing % (closing PDF of 19 Oct 2026).",
+   "note": "In 2026 some KU programmes later also took candidates with 40, 35 or 25 in the test, each against its own closing percentage: see the \"test score 25 to 49\" rows of the KU merit list."
   },
   {
    "part": "inter",
@@ -58,7 +59,8 @@
      "key": "hafiz",
      "label": "Hafiz-e-Quran (+20 marks, BS programmes only)",
      "part": "inter",
-     "marks": 20
+     "marks": 20,
+     "not": "Pharm"
     }
    ]
   }

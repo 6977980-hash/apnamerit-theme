@@ -298,6 +298,11 @@ function am_college_index_table( array $uni, array $all, array $finals, int $new
 		}
 	}
 	$prev = $finals[ $new - 1 ] ?? array();
+	$now  = am_season_now( $uni ); // season still running, newest list
+	$nowl = '';
+	foreach ( $all as $campus => $r ) {
+		$nowl = $now[ 'MBBS (public)|' . $campus ][1] ?? $nowl;
+	}
 	$rows = '';
 	foreach ( $all as $campus => $r ) {
 		$m    = (array) ( $uni['colleges'][ $campus ] ?? array() );
@@ -306,11 +311,12 @@ function am_college_index_table( array $uni, array $all, array $finals, int $new
 			$name = '<a href="' . esc_url( home_url( (string) $m['path'] ) ) . '">' . $name . '</a>';
 		}
 		$rows .= '<tr><th scope="row">' . $name . '</th><td><strong>' . esc_html( am_pct( $r['closing'] ) ) . '</strong></td><td>'
+			. ( '' !== $nowl ? esc_html( isset( $now[ 'MBBS (public)|' . $campus ] ) ? am_pct( $now[ 'MBBS (public)|' . $campus ][0] ) : '–' ) . '</td><td>' : '' )
 			. esc_html( isset( $first[ $campus ] ) ? am_pct( $first[ $campus ]['closing'] ) : '–' ) . '</td><td>'
 			. esc_html( isset( $prev[ $campus ] ) ? am_pct( $prev[ $campus ]['closing'] ) : '–' ) . '</td><td>'
 			. esc_html( ! empty( $r['position'] ) ? number_format( (int) $r['position'] ) : '–' ) . '</td></tr>';
 	}
-	return '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( 'Punjab public MBBS colleges: open-merit closing merit ' . $new . ' (UHS)' ) . '</caption><thead><tr><th scope="col">College</th><th scope="col">' . esc_html( 'Final ' . $new ) . '</th><th scope="col">' . esc_html( '1st list ' . $new ) . '</th><th scope="col">' . esc_html( 'Final ' . ( $new - 1 ) ) . '</th><th scope="col">Closing position</th></tr></thead><tbody>' . $rows . '</tbody></table></div>';
+	return '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( 'Punjab public MBBS colleges: open-merit closing merit ' . $new . ' (UHS)' ) . '</caption><thead><tr><th scope="col">College</th><th scope="col">' . esc_html( 'Final ' . $new ) . '</th>' . ( '' !== $nowl ? '<th scope="col">' . esc_html( ucfirst( $nowl ) ) . '</th>' : '' ) . '<th scope="col">' . esc_html( '1st list ' . $new ) . '</th><th scope="col">' . esc_html( 'Final ' . ( $new - 1 ) ) . '</th><th scope="col">Closing position</th></tr></thead><tbody>' . $rows . '</tbody></table></div>';
 }
 
 /**
