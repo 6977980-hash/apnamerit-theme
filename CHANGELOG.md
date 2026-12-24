@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.64.1 (2026-12-24)
+
+- /uhs-mbbs-admission/ description: four public MBBS selection lists out (4th on 17 Dec); BDS dates unchanged (UHS advertisement last modified 21 Oct 2026). From the 24 Dec GSC recheck.
+
 ## 0.64.0 (2026-12-18)
 
 - UHS 2026-27 public MBBS 4th selection list (15 Dec, revised 17 Dec; publicmbbs.uhs.edu.pk/merit-lists/4, all 3,946 rows read): open-merit closing per college as `list_trail` list_no 4 (19 colleges), less than 0.01 point below list 3. Private 4th list not published yet.
