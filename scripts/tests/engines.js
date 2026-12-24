@@ -32,6 +32,24 @@ eq('formula rows: test', AM.formulaRows(fr, puF('test')).map(function (r) { retu
 eq('formula rows: engineering', AM.formulaRows(fr, puF('engineering')).map(function (r) { return r.program; }).join(), 'BSc Electrical Engineering');
 eq('formula rows: exempt', AM.formulaRows(fr, puF('basic')).length, 0);
 eq('formula rows: UET non-ECAT', AM.formulaRows(fr, uni('uet').formulas[1]).length, 0);
+// Saved aggregate → predictor (2026-12-25): formula, missed minimums and bonus travel with the number.
+function cfg(slug) { var u = uni(slug); return u.formulas.map(function (f) { var o = {}; for (var k in f) o[k] = f[k]; o.elig = (u.eligibility || []).filter(function (e) { return f.parts.some(function (p) { return p.key === e.part; }); }); return o; }); }
+function ctxOf(slug, id, marks, bonus) { var F = cfg(slug), f = F.filter(function (x) { return x.id === id; })[0], v = vals(f, marks); for (var b in bonus || {}) v['b_' + b] = true; return AM.savedContext(F, { formula: id, values: v }); }
+function left(rows, c) { return AM.eligibleRows(AM.formulaRows(rows, c.f), c.fails).map(function (r) { return r.program; }).join(); }
+eq('saved PU exempt lists nothing', left(fr, ctxOf('pu', 'basic', { matric: 1000, fsc: 990 })), '');
+eq('saved PU engineering lists engineering', left(fr, ctxOf('pu', 'engineering', { fsc: 900, test: 250 })), 'BSc Electrical Engineering');
+eq('saved PU engineering, test under 33%', left(fr, ctxOf('pu', 'engineering', { fsc: 1000, test: 120 })), '');
+var med = [{ program: 'MBBS (public)' }, { program: 'BDS (public)' }];
+eq('saved UHS MDCAT 44%', left(med, ctxOf('uhs', 'pmdc', { mdcat: 80, fsc: 1080, matric: 1080 })), '');
+eq('saved UHS MDCAT 52.8%', left(med, ctxOf('uhs', 'pmdc', { mdcat: 95, fsc: 1080, matric: 1080 })), 'BDS (public)');
+eq('saved UHS MDCAT 94%', left(med, ctxOf('uhs', 'pmdc', { mdcat: 170, fsc: 1080, matric: 1080 })), 'MBBS (public),BDS (public)');
+eq('saved KU test 40', left([{ program: 'BS Physics' }], ctxOf('ku', 'academic', { inter: 950, test: 40 })), '');
+eq('saved KU Hafiz without bonus', ctxOf('ku', 'academic', { inter: 920, test: 60 }, { hafiz: 1 }).less.agg, 83.6364);
+eq('saved unknown formula', AM.savedContext(cfg('pu'), { formula: 'gone', values: {} }) === null, true);
+var low = ctxOf('uhs', 'pmdc', { mdcat: 95, fsc: 1080, matric: 1080 }), tok = low.fails.map(AM.floorToken).join(',');
+eq('low token', tok, 'mdcat55');
+eq('low round trip', AM.eligibleRows(med, AM.floorsFromLink(low.f, tok)).map(function (r) { return r.program; }).join(), 'BDS (public)');
+eq('low unknown token', AM.floorsFromLink(low.f, 'x9,').length, 0);
 var uhs = uni('uhs').formulas[0];
 var r = AM.aggregate(uhs, vals(uhs, (function () { var o = {}; uhs.parts.forEach(function (p) { o[p.key] = p.total * 0.9; }); return o; })()));
 eq('UHS 90% everywhere', r.aggregate, 90);

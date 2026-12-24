@@ -147,6 +147,44 @@
     });
   }
 
+  /** Token of a floor in a shared predictor link ("mdcat55"): which minimum was missed, never the marks. */
+  function floorToken(fl) { return fl.part + num(fl.min_pct); }
+
+  /** Floors named by a link's `low` value, e.g. "mdcat55,mdcat50"; unknown tokens are ignored. */
+  function floorsFromLink(f, low) {
+    var t = String(low || '').split(',');
+    return (f.elig || []).filter(function (fl) { return t.indexOf(floorToken(fl)) >= 0; }).map(function (fl) {
+      var o = {};
+      for (var k in fl) o[k] = fl[k];
+      o.partLabel = f.parts.filter(function (p) { return p.key === fl.part; }).map(function (p) { return p.label; })[0] || fl.part;
+      return o;
+    });
+  }
+
+  /** A bonus some programs do not add (KU: Hafiz +20 is for BS only, not Pharm-D): {not, agg without it} or null. */
+  function withoutBonus(f, values) {
+    var out = null;
+    (f.bonus || []).forEach(function (b) {
+      if (!b.not || !values['b_' + b.key]) return;
+      var v2 = {};
+      for (var k in values) if (k !== 'b_' + b.key) v2[k] = values[k];
+      var r = aggregate(f, v2);
+      if (!r.error) out = { not: b.not, agg: r.aggregate };
+    });
+    return out;
+  }
+
+  /**
+   * A calculator's saved entry {formula, values, agg} for the predictor: the formula, the minimums its
+   * marks miss, and the aggregate without a bonus some programs do not add. null = formula unknown.
+   */
+  function savedContext(formulas, entry) {
+    var f = (formulas || []).filter(function (x) { return x.id === entry.formula; })[0];
+    if (!f) return null;
+    var r = aggregate(f, entry.values || {});
+    return { f: f, fails: r.error ? [] : eligibility(f.elig, r.parts), less: r.error ? null : withoutBonus(f, entry.values) };
+  }
+
   /**
    * "In which list would I have got a seat?" (idea 2026-11-02 #1). cols = [[name, path, [closing per
    * list 1..n or null]]]. Per college: the first list whose closing was <= agg (list 0 = never), the
@@ -201,7 +239,7 @@
     return { values: values };
   }
 
-  var AM = { aggregate: aggregate, formulaRows: formulaRows, chance: chance, predict: predict, eligibility: eligibility, eligibleRows: eligibleRows, marksNeeded: marksNeeded, listWhen: listWhen, whatIf: whatIf, profileValues: profileValues };
+  var AM = { aggregate: aggregate, formulaRows: formulaRows, chance: chance, predict: predict, eligibility: eligibility, eligibleRows: eligibleRows, floorToken: floorToken, floorsFromLink: floorsFromLink, withoutBonus: withoutBonus, savedContext: savedContext, marksNeeded: marksNeeded, listWhen: listWhen, whatIf: whatIf, profileValues: profileValues };
   root.AM = AM;
   if (typeof module !== 'undefined' && module.exports) module.exports = AM;
   if (typeof document === 'undefined') return;
@@ -331,10 +369,19 @@
     return '<p class="am-muted"><strong>Older figures:</strong> ' + (old.length === list.length ? 'all programs below use ' : old.length + ' of the ' + list.length + ' programs below use ') + top + (old.some(function (r) { return r.year < top; }) ? ' or older' : '') + ' closing merits, the newest we have from ' + esc(uni) + ' for them. Treat them as a rough guide.</p>';
   }
 
+  // Rows that do not add a bonus are compared with the aggregate without it.
+  function lessBonus(list, less, rows, band, filter) {
+    if (!less || !list.length) return list;
+    var no = new RegExp(less.not), hit = function (r) { return no.test(r.program); };
+    var l2 = predict(less.agg, rows.filter(hit), band, filter);
+    l2.forEach(function (r) { r.agg0 = less.agg; });
+    return list.filter(function (r) { return !hit(r); }).concat(l2).sort(function (x, y) { return y.ref - x.ref; });
+  }
+
   // tail: 'none' (no merit rows to list), 'all' (list removed) or 'some' (matching programs removed).
   function eligNotice(fails, tail) {
     return '<div class="am-answer am-elig" role="status">' + fails.map(function (f) {
-      return '<p><strong>Below the ' + esc(f.label) + ' of ' + num(f.min_pct) + '%</strong> (your ' + esc(f.partLabel) + ': ' + (Math.floor(f.mine * 100) / 100).toFixed(2) + '%, <a href="' + esc(f.source_url) + '" rel="noopener" target="_blank">source</a>). With these marks you ' + (f.note ? 'do not meet the standard minimum for' : 'are not eligible for') + ' ' + esc(f.applies_to) + ' this year' +
+      return '<p><strong>Below the ' + esc(f.label) + ' of ' + num(f.min_pct) + '%</strong> (' + (f.mine == null ? esc(f.partLabel) : 'your ' + esc(f.partLabel) + ': ' + (Math.floor(f.mine * 100) / 100).toFixed(2) + '%') + ', <a href="' + esc(f.source_url) + '" rel="noopener" target="_blank">source</a>). With these marks you ' + (f.note ? 'do not meet the standard minimum for' : 'are not eligible for') + ' ' + esc(f.applies_to) + ' this year' +
         (tail === 'none' ? '.' : tail === 'all' || !f.programs ? ', so no colleges or programs are listed.' : ', so those programs are left out below.') + (f.note ? ' ' + esc(f.note) : '') + '</p>';
     }).join('') + '</div>';
   }
@@ -423,15 +470,8 @@
       var rowsOk = fRows.length ? eligibleRows(fRows, fails) : [];
       var blocked = fails.length && fRows.length && !rowsOk.length;
       var list = blocked || !rowsOk.length ? [] : predict(agg, rowsOk, cfg.band);
-      // A bonus some programs do not add (KU: Hafiz +20 is for BS only, not Pharm-D): those rows use the aggregate without it.
-      (f.bonus || []).forEach(function (b) {
-        if (!b.not || !values['b_' + b.key] || !list.length) return;
-        var v2 = {}, no = new RegExp(b.not), hit = function (r) { return no.test(r.program); };
-        for (var k2 in values) if (k2 !== 'b_' + b.key) v2[k2] = values[k2];
-        var a2 = aggregate(f, v2).aggregate, l2 = predict(a2, rowsOk.filter(hit), cfg.band);
-        l2.forEach(function (r) { r.agg0 = a2; });
-        list = list.filter(function (r) { return !hit(r); }).concat(l2).sort(function (x, y) { return y.ref - x.ref; });
-      });
+      var less = withoutBonus(f, values);
+      list = lessBonus(list, less, rowsOk, cfg.band);
       var summary = chanceSummary(list);
       var text = cfg.share.replace('{uni}', cfg.uni).replace('{aggregate}', agg.toFixed(2)).replace('{chances}', summary ? ' (' + summary + ')' : '').replace('{url}', resultUrl);
       var rows = '';
@@ -454,7 +494,7 @@
         html += cfg.noRows;
       }
       if (cfg.predUrl && !blocked && !(f.rows && !fRows.length)) {
-        html += '<p><a href="' + esc(cfg.predUrl + '#agg=' + agg.toFixed(2) + (fRows.length ? '&uni=' + encodeURIComponent(cfg.uni) : '') + (f.rows && f.rows.field ? '&field=' + f.rows.field : '')) + '">Open this aggregate in the merit predictor</a></p>';
+        html += '<p><a href="' + esc(cfg.predUrl + '#agg=' + agg.toFixed(2) + (fRows.length ? '&uni=' + encodeURIComponent(cfg.uni) : '') + (f.rows && f.rows.field ? '&field=' + f.rows.field : '') + (fRows.length ? '&f=' + f.id + (fails.length ? '&low=' + fails.map(floorToken).join(',') : '') + (less ? '&agg0=' + less.agg.toFixed(2) : '') : '')) + '">Open this aggregate in the merit predictor</a></p>';
       }
       // Reverse calculator (idea 2): marks needed in one part (default: the test) for a target program.
       if (fRows.length) {
@@ -536,16 +576,32 @@
       ['uni', 'field', 'prov', 'sector'].forEach(function (k) { if (form[k]) form[k].value = qs[k] || ''; });
       saved = true;
     }
+    // Which formula and which missed minimums an aggregate stands for: kept for that aggregate and
+    // university only, from the link or from the last visit (saved-aggregate bypass, 2026-12-25).
+    var from = qs.agg ? qs : saved || {};
+    var known = from.f ? { agg: num(from.agg), uni: from.uni, f: from.f, low: from.low || '', agg0: from.agg0 || '' } : null;
     // Aggregates saved by the calculators on this device → one-tap buttons.
     var box = $('.am-saved', form);
     var mine = (cfg.saved || []).map(function (s) {
       var v = store.get('am:calc:' + s.id);
-      return v && typeof v.agg === 'number' ? { uni: s.uni, agg: v.agg } : null;
+      return v && typeof v.agg === 'number' ? { uni: s.uni, agg: v.agg, ctx: savedContext(s.formulas, v), many: s.formulas.length > 1 } : null;
     }).filter(Boolean);
+    // {f, fails, less} for the aggregate in the box, or null when it was typed by hand.
+    function context(agg, uni) {
+      var s = (cfg.saved || []).filter(function (x) { return x.uni === uni; })[0];
+      if (!s) return null;
+      if (known && known.uni === uni && Math.abs(known.agg - agg) < 0.006) {
+        var f = s.formulas.filter(function (x) { return x.id === known.f; })[0];
+        var not = f && (f.bonus || []).filter(function (b) { return b.not; })[0];
+        if (f) return { f: f, fails: floorsFromLink(f, known.low), less: not && num(known.agg0) > 0 ? { not: not.not, agg: num(known.agg0) } : null };
+      }
+      var m = mine.filter(function (x) { return x.uni === uni && x.ctx && x.agg.toFixed(2) === agg.toFixed(2); })[0];
+      return m ? m.ctx : null;
+    }
     var used = null; // the saved aggregate a chip put in the box, named at the top of the result (F-21)
     if (box && mine.length) {
       box.innerHTML = '<p class="am-muted">Or use a saved aggregate:</p>' + mine.map(function (m) {
-        return '<button type="button" class="am-btn" data-uni="' + esc(m.uni) + '" data-agg="' + m.agg.toFixed(2) + '">' + esc(m.uni) + ' ' + pct(m.agg) + '</button>';
+        return '<button type="button" class="am-btn" data-uni="' + esc(m.uni) + '" data-agg="' + m.agg.toFixed(2) + '">' + esc(m.uni) + ' ' + pct(m.agg) + (m.ctx && m.many ? ' (' + esc(m.ctx.f.label.replace(/[:(].*$/, '').trim()) + ')' : '') + '</button>';
       }).join(' ');
       box.hidden = false;
       box.addEventListener('click', function (e) {
@@ -553,6 +609,9 @@
         if (!b) return;
         form.agg.value = b.getAttribute('data-agg');
         if (form.uni) form.uni.value = b.getAttribute('data-uni');
+        // The saved aggregate brings its own formula: a Field picked for another one would list the wrong programs.
+        var c = (known = null, context(num(form.agg.value), b.getAttribute('data-uni')));
+        if (form.field) form.field.value = (c && c.f.rows && c.f.rows.field) || '';
         used = { uni: b.getAttribute('data-uni'), agg: form.agg.value };
         run(false);
       });
@@ -576,22 +635,39 @@
         return;
       }
       var filter = { uni: form.uni ? form.uni.value : '', field: form.field ? form.field.value : '', prov: form.prov ? form.prov.value : '', sector: form.sector ? form.sector.value : '' };
-      store.set(key, { agg: form.agg.value, uni: filter.uni, field: filter.field, prov: filter.prov, sector: filter.sector });
+      var ctx = context(agg, filter.uni), fails = ctx ? ctx.fails : [];
+      var keep = ctx ? { f: ctx.f.id, low: fails.map(floorToken).join(','), agg0: ctx.less ? ctx.less.agg.toFixed(2) : '' } : {};
+      store.set(key, { agg: form.agg.value, uni: filter.uni, field: filter.field, prov: filter.prov, sector: filter.sector, f: keep.f, low: keep.low, agg0: keep.agg0 });
       out.hidden = false;
-      var list = predict(agg, cfg.rows, cfg.band, filter);
+      var head = used && used.agg === form.agg.value && used.uni === filter.uni ? '<p class="am-result-main">Using your saved ' + esc(used.uni) + ' aggregate ' + esc(used.agg) + '%</p>' : '';
+      var uniCfg = (cfg.saved || []).filter(function (s) { return s.uni === filter.uni; })[0];
+      var calcLink = uniCfg && uniCfg.url ? '<a href="' + esc(uniCfg.url) + '">' + esc(filter.uni) + ' calculator</a>' : 'calculator';
+      var rows = cfg.rows.filter(function (r) { return r.uni === filter.uni; });
+      // The same rules as the calculator: only programs this formula ranks, minus those whose minimum the marks miss.
+      var ranked = ctx ? formulaRows(rows, ctx.f) : rows, rowsOk = eligibleRows(ranked, fails);
+      if (ctx && !rowsOk.length) {
+        out.innerHTML = head + (fails.length ? eligNotice(fails, ranked.length ? 'all' : 'none') : '') +
+          (ranked.length ? '' : '<div class="am-answer"><p><strong>' + esc(ctx.f.label) + '.</strong> ' + esc((ctx.f.rows || {}).note || '') + '</p></div>') + '<p class="am-muted">Change your marks or formula in the ' + calcLink + '.</p>';
+        return;
+      }
+      var list = lessBonus(predict(agg, rowsOk, cfg.band, filter), ctx && ctx.less, rowsOk, cfg.band, filter);
       // Programs of the same university ranked by another formula (PU engineering): out, unless their field is picked.
-      var other = list.filter(function (r) { return r.ff && filter.field !== r.ff.field; });
-      list = list.filter(function (r) { return !(r.ff && filter.field !== r.ff.field); });
+      var other = ctx ? predict(agg, rows, cfg.band, filter).filter(function (r) { return r.ff && !formulaRows([r], ctx.f).length; }) : list.filter(function (r) { return r.ff && filter.field !== r.ff.field; });
+      if (!ctx) list = list.filter(function (r) { return !(r.ff && filter.field !== r.ff.field); });
       var below = list.filter(function (r) { return r.min && agg < r.min; });
       var note = other.length && filter.uni ? '<p class="am-muted"><strong>' + other.length + ' ' + esc(other[0].ff.field) + ' programs left out:</strong> they use another formula (' + esc(other[0].ff.label) + '). Work out that aggregate, then set Field to ' + esc(other[0].ff.field.charAt(0).toUpperCase() + other[0].ff.field.slice(1)) + '.</p>' : '';
+      if (fails.length) note = eligNotice(fails, 'some') + note;
+      if (!ctx && uniCfg && uniCfg.formulas.length > 1) {
+        var as = uniCfg.formulas.filter(function (x) { return filter.field && x.rows && x.rows.field === filter.field; })[0] || uniCfg.formulas[0];
+        note = '<p class="am-muted"><strong>Formula assumed:</strong> ' + esc(as.label) + '. An aggregate from another ' + esc(filter.uni) + ' formula, or with marks below a minimum, does not compare with this list: check it in the ' + calcLink + '.</p>' + note;
+      }
       if (below.length) {
         list = list.filter(function (r) { return !(r.min && agg < r.min); });
         var ex = below[0];
         note += '<div class="am-answer am-elig" role="status"><p><strong>' + below.length + ' program' + (below.length > 1 ? 's' : '') + ' left out:</strong> an aggregate under ' + pct(ex.min) + ' cannot meet the ' + esc(ex.uni) + ' eligibility minimums (' + esc(ex.minNote) + ') for ' + esc(ex.program) + (below.length > 1 ? ' (and ' + (below.length - 1) + ' more with their own minimums)' : '') + '. Check your marks in that university\'s calculator.</p></div>';
       }
-      var head = used && used.agg === form.agg.value ? '<p class="am-result-main">Using your saved ' + esc(used.uni) + ' aggregate ' + esc(used.agg) + '%</p>' : '';
       // Shareable result: the inputs go into the copied link and the WhatsApp text (idea 1).
-      var link = { agg: agg.toFixed(2), uni: filter.uni, field: filter.field, prov: filter.prov, sector: filter.sector };
+      var link = { agg: agg.toFixed(2), uni: filter.uni, field: filter.field, prov: filter.prov, sector: filter.sector, f: keep.f, low: keep.low, agg0: keep.agg0 };
       var resultUrl = withMarks(location.origin + location.pathname, link);
       var summary = chanceSummary(list);
       var text = (cfg.share || 'Mera aggregate {aggregate}% hai{chances}. Apna check karo: {url}').replace('{uni}', filter.uni || '').replace('{aggregate}', agg.toFixed(2))
@@ -991,7 +1067,7 @@
             cell = '<strong>' + pct(r.aggregate) + '</strong>';
             var gate = (it.f.elig || []).filter(function (fl) { return it.map[fl.part] === 'zero'; })[0];
             next = fails.length ? 'Below the minimum to apply (' + esc(fails[0].partLabel) + ' ' + esc(fails[0].min_pct) + '%)' :
-              it.pr ? '<a href="' + esc(d.pred + '#agg=' + r.aggregate.toFixed(2) + '&uni=' + encodeURIComponent(it.u) + (it.f.rows && it.f.rows.field ? '&field=' + it.f.rows.field : '')) + '">See your chances</a>' : '<a href="' + esc(it.url) + '">Open calculator</a>';
+              it.pr ? '<a href="' + esc(d.pred + '#agg=' + r.aggregate.toFixed(2) + '&uni=' + encodeURIComponent(it.u) + (it.f.rows && it.f.rows.field ? '&field=' + it.f.rows.field : '') + '&f=' + it.f.id) + '">See your chances</a>' : '<a href="' + esc(it.url) + '">Open calculator</a>';
             if (gate && !fails.length) next += ' (also needs ' + esc(gate.min_pct) + '% in the ' + esc(it.u) + ' test)';
           }
         }

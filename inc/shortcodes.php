@@ -908,8 +908,10 @@ function am_sc_predictor( $atts ): string {
 			}
 			if ( ! empty( $uni['formulas'] ) ) {
 				$saved[] = array(
-					'id'  => am_slug( (string) ( $uni['slug'] ?? $slug ) ),
-					'uni' => $short,
+					'id'       => am_slug( (string) ( $uni['slug'] ?? $slug ) ),
+					'uni'      => $short,
+					'url'      => ! empty( $uni['calculator_path'] ) ? home_url( (string) $uni['calculator_path'] ) : '',
+					'formulas' => array_map( fn( $f ) => am_formula_cfg( $uni, $f ), array_values( (array) $uni['formulas'] ) ),
 				);
 			}
 		}

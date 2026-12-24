@@ -23,7 +23,7 @@ function am_gtm_id(): string {
  * parameters (utm_…) stay. A marks link opened on the same page only changes the hash: hand it over a reload.
  */
 function am_marks_guard(): void {
-	echo '<script>(function(w,l){var K=/^(agg|[otb]_\\w+)=/,M=/^(f|uni|field|prov|sector|agg|[otb]_\\w+)=/,S="am:q";'
+	echo '<script>(function(w,l){var K=/^(agg|[otb]_\\w+)=/,M=/^(f|low|uni|field|prov|sector|agg0?|[otb]_\\w+)=/,S="am:q";'
 		. 'function c(h){var a=l.search.slice(1).split("&"),b=h?l.hash.slice(1).split("&"):[],m=a.concat(b);if(!m.some(function(x){return K.test(x)}))return "";'
 		. 'var r=a.filter(function(x){return x&&!M.test(x)}).join("&"),g=b.some(function(x){return K.test(x)});'
 		. 'try{history.replaceState(null,"",l.pathname+(r?"?"+r:"")+(g?"":l.hash))}catch(e){}'

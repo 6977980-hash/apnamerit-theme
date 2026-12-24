@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.70.0 (2026-12-25)
+
+Saved-aggregate bypass (re-audit, approved by the owner):
+- The predictor applies the calculator's rules to a saved or linked aggregate: only programs its formula ranks, minus those whose minimum the marks miss. Before, a PU no-test aggregate or an MDCAT under 55% showed "Strong" rows.
+- Predictor links and the remembered last visit carry `f` (formula), `low` (missed minimum, e.g. mdcat55, never the marks) and `agg0` (KU aggregate without Hafiz marks). Old saved values are matched to the calculator entry on the device.
+- A typed aggregate at a university with more than one formula names the formula it assumes.
+- Texts no longer say every public college has a page (17 of 19 do).
+
 ## 0.69.0 (2026-12-25)
 
 Re-audit follow-up, approved by the owner:
