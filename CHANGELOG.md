@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.68.0 (2026-12-25)
+
+Batch D of the 25 Dec audit verification:
+- "Updated" dates follow the data: `updated_from_data` may be a list of university slugs or "updates"; uhs.json and comsats.json carry their real last data date; `scripts/check.py` fails when a page is older than the data it prints.
+- "Added within 48 hours" (lists) is now "usually within a few days"; the 48-hour promise for corrections stays.
+- Program pages and the predictor link to a table row only when it is in the default view.
+- Documents a university removed (`gone`, `archive` in data/sources.json): links go to the archived copy, or a note replaces the dead link. FAST result link goes to the portal.
+- UET 2026 figures in the predictor, home and merit-list FAQs; more internal links to four guides.
+
 ## 0.67.0 (2026-12-25)
 
 Batch C of the 25 Dec audit verification:

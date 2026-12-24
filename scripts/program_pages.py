@@ -21,6 +21,7 @@ PAGES = ROOT / "data/pages.json"
 PROGRAMS = ROOT / "data/programs.json"
 HUB = "/merit-list/"
 TODAY = "2026-12-03"
+UPDATED = "2026-12-25"  # last change of the page template or its text
 
 
 def pct(v: float) -> str:
@@ -195,6 +196,7 @@ def build(cfg: dict, unis: dict, data_year: int, source_labels: dict) -> list[di
             "type": "content",
             "template": "default",
             "published": TODAY,
+            "updated": UPDATED,
             "updated_from_data": True,
             "generated": True,
             "trust_label": f"Figures from official {joined} lists",

@@ -184,7 +184,8 @@
     {
      "label": "Undergraduate Prospectus Fall 2026: merit formula p. 20, categories pp. 22-25",
      "url": "https://admission.uet.edu.pk/uploads/downloads/262b6351-9035-409a-ba3d-f8bd8f9d549a.pdf",
-     "fetched": "2026-11-02"
+     "fetched": "2026-11-02",
+     "gone": "2026-12-25"
     },
     {
      "label": "Merit List No. 1, Undergraduate Fall 2026: minimum aggregate report",
@@ -275,7 +276,22 @@
     {
      "label": "Islamabad campus: Fall 2026 Undergraduate 3rd Closing Merits (image)",
      "url": "https://ww2.comsats.edu.pk/admissionoffice/assets/images/3rdClosingFA26.jpeg",
-     "fetched": "2026-10-31"
+     "fetched": "2026-10-31",
+     "gone": "2026-12-25",
+     "archive": "https://web.archive.org/web/20261206001204/https://ww2.comsats.edu.pk/admissionoffice/assets/images/3rdClosingFA26.jpeg"
+    },
+    {
+     "label": "Islamabad campus: Spring 2026 Undergraduate 1st Closing Merit (image)",
+     "url": "https://ww2.comsats.edu.pk/admissionoffice/assets/images/Closing-merit-SP26.jpg",
+     "fetched": "2026-12-11",
+     "gone": "2026-12-25",
+     "archive": "https://web.archive.org/web/20260106075208/https://ww2.comsats.edu.pk/admissionoffice/assets/images/Closing-merit-SP26.jpg"
+    },
+    {
+     "label": "Islamabad campus: Spring 2026 Undergraduate 3rd Closing Merit (image)",
+     "url": "https://ww2.comsats.edu.pk/admissionoffice/assets/images/3rd-merit-list.jpg",
+     "fetched": "2026-12-11",
+     "gone": "2026-12-25"
     }
    ]
   },

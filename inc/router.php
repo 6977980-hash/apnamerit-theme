@@ -93,7 +93,17 @@ add_action(
 function am_page_updated( array $page ): string {
 	$ymd  = fn( $d ) => is_string( $d ) && preg_match( '/^\d{4}-\d{2}-\d{2}$/', $d );
 	$date = $ymd( $page['updated'] ?? null ) ? (string) $page['updated'] : ( $ymd( $page['published'] ?? null ) ? (string) $page['published'] : '' );
-	if ( ! empty( $page['updated_from_data'] ) && function_exists( 'am_unis' ) ) {
+	$from = $page['updated_from_data'] ?? false; // true, a list of university slugs, or "updates" (data/updates.json).
+	if ( 'updates' === $from ) {
+		foreach ( (array) ( am_data( 'updates' )['updates'] ?? array() ) as $u ) {
+			$ymd( $u['date'] ?? null ) && $u['date'] > $date && ( $date = (string) $u['date'] );
+		}
+	} elseif ( is_array( $from ) ) {
+		foreach ( $from as $slug ) {
+			$u = (string) ( am_uni( (string) $slug )['updated'] ?? '' );
+			$ymd( $u ) && $u > $date && ( $date = $u );
+		}
+	} elseif ( $from && function_exists( 'am_unis' ) ) {
 		$only = preg_match( '/uni="([a-z0-9-]+)"/', (string) ( $page['content'] ?? '' ), $m ) && ! empty( $page['college'] ) ? $m[1] : '';
 		foreach ( am_unis() as $uni ) {
 			if ( '' !== $only && ( $uni['slug'] ?? '' ) !== $only ) {

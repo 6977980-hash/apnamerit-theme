@@ -50,7 +50,7 @@ function am_program_rows( array $prog ): array {
 				'uni'         => (string) $slug,
 				'short'       => (string) ( $uni['short'] ?? $slug ),
 				'name'        => (string) ( $uni['name'] ?? $slug ),
-				'url'         => '' !== $path ? $path . '#' . $r['anchor'] : '',
+				'url'         => '' !== $path ? $path . ( '' !== $r['anchor'] ? '#' . $r['anchor'] : '' ) : '',
 				'calc'        => (string) ( $uni['calculator_path'] ?? '' ),
 				'program'     => $r['program'],
 				'campus'      => $r['campus'],

@@ -210,6 +210,49 @@ function am_source_label( string $url ): string {
 }
 
 /**
+ * Official documents a university has taken down: url => [date noticed, archive copy or '']
+ * (`gone` / `archive` in data/sources.json; audit V-12).
+ */
+function am_gone_docs(): array {
+	static $gone = null;
+	if ( null === $gone ) {
+		$gone = array();
+		foreach ( (array) ( am_data( 'sources' )['universities'] ?? array() ) as $u ) {
+			foreach ( (array) ( $u['documents'] ?? array() ) as $d ) {
+				if ( ! empty( $d['gone'] ) ) {
+					$gone[ (string) $d['url'] ] = array( (string) ( $d['fetched'] ?? '' ), (string) ( $d['archive'] ?? '' ) );
+				}
+			}
+		}
+	}
+	return $gone;
+}
+
+/** Point links to removed documents at their archived copy, or replace the dead link with a note. */
+function am_gone_links( string $html ): string {
+	foreach ( am_gone_docs() as $url => $g ) {
+		if ( ! str_contains( $html, 'href="' . esc_url( $url ) . '"' ) ) {
+			continue;
+		}
+		$ts   = strtotime( $g[0] );
+		$html = (string) preg_replace_callback(
+			'~<a\b[^>]*href="' . preg_quote( esc_url( $url ), '~' ) . '"[^>]*>(.*?)</a>~s',
+			function ( $m ) use ( $g, $ts ) {
+				if ( 'original address' === $m[1] ) {
+					return 'original address removed';
+				}
+				if ( '' !== $g[1] ) {
+					return '<a href="' . esc_url( $g[1] ) . '" rel="noopener" target="_blank">' . $m[1] . '</a> <small>(archived copy)</small>';
+				}
+				return $m[1] . ' <small>(removed from the university site' . ( $ts ? '; we read it on ' . esc_html( gmdate( 'j F Y', $ts ) ) : '' ) . ')</small>';
+			},
+			$html
+		);
+	}
+	return $html;
+}
+
+/**
  * Reference closing merit per program for the predictor (master plan 4.3; method on /methodology/):
  * default list + category, the newest year of each program (am_uni_year, or the year before
  * when a program has no row that year). Reference = that one record's closing, labelled with its own year.
@@ -243,6 +286,12 @@ function am_predict_rows( array $uni ): array {
 		if ( $year > $rows[ $key ]['year'] ) {
 			$rows[ $key ]['ref']  = (float) $r['closing'];
 			$rows[ $key ]['year'] = $year;
+		}
+	}
+	// The merit table opens on the newest year: an older row is not in that view, so it has no anchor.
+	foreach ( $rows as $key => $r ) {
+		if ( $r['year'] !== $dy ) {
+			$rows[ $key ]['anchor'] = '';
 		}
 	}
 	foreach ( am_season_now( $uni ) as $k => $n ) {
@@ -886,7 +935,7 @@ function am_sc_predictor( $atts ): string {
 			// Public or private college (Tier 2 idea 9): UHS and NUMS name private seats "(private)".
 			$r['sector']             = preg_match( '/\(private\)/i', (string) $r['program'] ) ? 'Private' : 'Public';
 			$sectors[ $r['sector'] ] = true;
-			$r['url']  = $url ? $url . '#' . $r['anchor'] : '';
+			$r['url']  = $url ? $url . ( '' !== $r['anchor'] ? '#' . $r['anchor'] : '' ) : '';
 			unset( $r['anchor'] );
 			$rows[] = $r;
 			if ( $r['field'] ) {

@@ -8,7 +8,7 @@ defined( 'ABSPATH' ) || exit;
 
 $am_page     = am_virtual_page();
 $am_template = in_array( $am_page['template'] ?? 'default', AM_PAGE_TEMPLATES, true ) ? $am_page['template'] : 'default';
-$am_main     = am_render_page( $am_page );
+$am_main     = am_gone_links( am_render_page( $am_page ) );
 
 get_header();
 ?>

@@ -176,7 +176,7 @@ function am_live_html( string $slug ): string {
 	$html  = '<div class="am-live' . ( $out ? ' am-live--out' : '' ) . '" role="status" data-am-live="' . esc_attr( (string) $live['date'] ) . '">'
 		. '<p><strong>' . ( $out ? 'Out now: ' : 'List day: ' ) . esc_html( (string) $live['step'] ) . ', ' . esc_html( am_season_date( (string) $live['date'] ) ) . '.</strong> '
 		. ( $out
-			? 'Official list: <a href="' . esc_url( (string) $live['url'] ) . '" rel="noopener" target="_blank">' . esc_html( am_source_label( (string) $live['url'] ) ) . '</a>. Our tables are updated within 48 hours.'
+			? 'Official list: <a href="' . esc_url( (string) $live['url'] ) . '" rel="noopener" target="_blank">' . esc_html( am_source_label( (string) $live['url'] ) ) . '</a>. Our tables follow, usually within a few days.'
 			: 'Checked ' . esc_html( $at ) . ': not published yet. This box changes as soon as it is out.' )
 		. ( ! empty( $live['note'] ) ? ' ' . esc_html( (string) $live['note'] ) : '' )
 		. ( $guide ? ' <a href="' . esc_url( home_url( (string) $guide['path'] ) ) . '">What to do now</a>' : '' )

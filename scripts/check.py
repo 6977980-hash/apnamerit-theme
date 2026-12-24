@@ -240,6 +240,21 @@ def check_pages(loaded: dict[str, object]) -> None:
             err("pages", f"{where} {path}: primary keyword missing")
         if p.get("type", "content") not in {"content", "trust"}:
             err("pages", f"{where} {path}: type must be content or trust")
+        # Audit V-08: a page that prints a university's newest merit data follows that data's date.
+        body = str(p.get("content") or "")
+        if p.get("content_file") and (ROOT / "content" / Path(p["content_file"]).name).is_file():
+            body += (ROOT / "content" / Path(p["content_file"]).name).read_text(encoding="utf-8")
+        if not p.get("updated_from_data"):
+            for tag in re.findall(r"\[am_(?:merit_table|college_index|newest_list|bds_low)[^\]]*\]", body):
+                m = re.search(r'uni="([\w-]+)"', tag)
+                u = loaded.get(f"data/universities/{m.group(1)}.json") if m and "campus=" not in tag else None
+                if isinstance(u, dict) and str(u.get("updated", "")) > str(p.get("updated") or p.get("published") or ""):
+                    err("pages", f"{where} {path}: updated is older than {m.group(1)}.json ({u['updated']}): set updated_from_data")
+            if re.search(r"\[am_(?:predictor|compare|data_catalog|updates)\b", body):
+                err("pages", f"{where} {path}: shows all data, set updated_from_data")
+        for s_ in p["updated_from_data"] if isinstance(p.get("updated_from_data"), list) else []:
+            if f"data/universities/{s_}.json" not in loaded:
+                err("pages", f"{where} {path}: updated_from_data: unknown university {s_}")
         cf = p.get("content_file")
         if cf:
             f = ROOT / "content" / Path(cf).name

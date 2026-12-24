@@ -10,7 +10,7 @@
       "description": "Free aggregate calculator for MDCAT, UET, NUST, COMSATS, FAST and PU. Get your aggregate, then see last year's closing merit and where you can get in.",
       "h1": "Aggregate Calculator for Pakistani Universities ({season_year})",
       "content": "<p class=\"am-lead\">Calculate your aggregate and, for universities that publish closing merits, see where you could get in, and open the full merit list for MDCAT, UET, NUST, COMSATS, FAST, PU and more.</p>\n<p>Need your Matric or FSc percentage first? Use the <a href=\"/percentage-calculator/\">percentage calculator</a>. Already know your aggregate? The <a href=\"/predictor/\">merit predictor</a> checks it against {predict_count} programs. Or browse <a href=\"/aggregate-calculator/\">all aggregate calculators</a> and <a href=\"/merit-list/\">all merit lists</a>.</p>\n<h2>Start with MDCAT</h2>\n<ul>\n<li><a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a>: the PMDC formula (50% MDCAT, 40% FSc, 10% Matric) with last year's MBBS and BDS closing merits.</li>\n<li><a href=\"/mdcat-merit-list/\">MDCAT merit list {season_year}</a>: MBBS and BDS closing merit {year:uhs} for every UHS Punjab public and private college.</li>\n<li><a href=\"/mdcat-passing-marks/\">MDCAT passing marks</a> (55% MBBS, 50% BDS, FSc 60%) and the <a href=\"/uhs-mbbs-admission/\">UHS MBBS/BDS admission schedule</a> with every official date.</li>\n<li><a href=\"/guides/mdcat-aggregate-formula/\">How to calculate MDCAT aggregate</a> and <a href=\"/guides/what-is-closing-merit/\">what closing merit means</a>.</li>\n</ul>\n<h2>Engineering and computing</h2>\n<ul>\n<li><a href=\"/uet-taxila-aggregate-calculator/\">UET Taxila aggregate calculator</a> (33% ECAT, 50% FSc Part-I, 17% Matric) and the <a href=\"/uet-taxila-merit-list/\">UET Taxila merit list</a> with official closing merits.</li>\n<li><a href=\"/nust-aggregate-calculator/\">NUST aggregate calculator</a> (75% NET, 15% FSc Part-1, 10% Matric).</li>\n<li><a href=\"/comsats-aggregate-calculator/\">COMSATS aggregate calculator</a> (50% NTS, 40% FSc, 10% Matric).</li>\n<li><a href=\"/uet-peshawar-aggregate-calculator/\">UET Peshawar aggregate calculator</a> (50% entrance test, 40% FSc Part-I, 10% Matric).</li>\n<li><a href=\"/ned-aggregate-calculator/\">NED aggregate calculator</a> (60% NED test, 40% HSC Part-I).</li>\n<li><a href=\"/fast-aggregate-calculator/\">FAST aggregate calculator</a> for computing and engineering programs.</li>\n<li><a href=\"/giki-aggregate-calculator/\">GIKI aggregate calculator</a> (85% test, 15% Matric).</li>\n<li><a href=\"/guides/1st-2nd-final-merit-list/\">1st vs 2nd vs final merit list</a>: how much merit drops between lists.</li>\n</ul>\n<h2>Punjab University and general universities</h2>\n<ul>\n<li><a href=\"/pu-aggregate-calculator/\">PU aggregate calculator</a>: Punjab University's basic criteria, (Matric ÷ 4 + FSc) ÷ 1375, plus the 75/25 entry-test formula.</li>\n<li><a href=\"/pu-merit-list/\">PU merit list {season_year}</a>: closing merit {year:pu} for 257 BS programs and shifts, including <a href=\"/pu-merit-list/#pucit\">PUCIT</a>.</li>\n<li><a href=\"/iiui-aggregate-calculator/\">IIUI aggregate calculator</a> (40% Matric, 60% FSc; or 15/25/60 with a test).</li>\n<li><a href=\"/uaf-aggregate-calculator/\">UAF aggregate calculator</a> (30% Matric, 30% FSc Part-I, 40% entry test).</li>\n<li><a href=\"/air-aggregate-calculator/\">Air University aggregate calculator</a> (engineering 10/50/40, other programs 15/35/50).</li>\n<li><a href=\"/bahria-aggregate-calculator/\">Bahria aggregate calculator</a> (60% test, 30% FSc, 10% Matric) and <a href=\"/itu-aggregate-calculator/\">ITU aggregate calculator</a> (BS CS: 15% Matric, 35% FSc, 50% test).</li>\n<li><a href=\"/ku-merit-list/\">KU merit list {season_year}</a>: Karachi University closing percentages for test-based programmes, Pharm-D and Visual Studies.</li>\n</ul>\n<p>What changed this year? Read the <a href=\"/merit-data-report-2026/\">merit data report 2026</a>. UET Lahore and more universities are being added next. Every number links to its official source; see how we collect them in our <a href=\"/methodology/\">methodology</a>.</p>",
-      "updated": "2026-10-31",
+      "updated": "2026-12-25",
       "related": [
         "/predictor/",
         "/aggregate-calculator/",
@@ -51,7 +51,7 @@
         },
         {
           "q": "Merit kitna jata hai?",
-          "a": "Har university aur program ka alag. Misaal: 2025 mein Punjab ke government MBBS colleges 93.51% se 94.87%, UET Lahore main campus Computer Science 85.83% aur PUCIT Computer Science (New Campus) 87.18% par close hue. Apni university ka page merit lists mein dekhein.",
+          "a": "Har university aur program ka alag. Misaal: 2025 mein Punjab ke government MBBS colleges 93.51% se 94.87%, PUCIT Computer Science (New Campus) 87.18% aur Fall 2026 mein UET Lahore main campus Computer Science 85.37% par close hue. Apni university ka page merit lists mein dekhein.",
           "lang": "ur-Latn"
         }
       ],
@@ -100,7 +100,7 @@
       "type": "trust",
       "template": "default",
       "published": "2026-10-31",
-      "updated": "2026-10-31"
+      "updated": "2026-12-25"
     },
     {
       "path": "/data-sources/",
@@ -127,7 +127,7 @@
       "type": "trust",
       "template": "default",
       "published": "2026-10-31",
-      "updated": "2026-10-31"
+      "updated": "2026-12-25"
     },
     {
       "path": "/contact/",
@@ -310,7 +310,7 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
-      "updated": "2026-11-12",
+      "updated": "2026-12-25",
       "answer": "Newest: in the 4th UHS list of 2026-27 (17 December 2026), public MBBS closed between 95.37% (KEMU) and 93.21% (Mandi Bahauddin). In the final 2025 list, the last complete season, Punjab public MBBS colleges closed between 94.87% (King Edward Medical University) and 93.51% (Narowal Medical College) on open merit, about 0.7 to 1.2 points lower than in 2024. Private MBBS colleges closed between 90.84% and 61.00%, and public BDS colleges at about 93.4%.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content_file": "mdcat-merit-list.html",
@@ -448,7 +448,10 @@
         "/guides/not-selected-in-first-merit-list/",
         "/guides/uhs-college-preference-order/"
       ],
-      "ru_heading": "MBBS ka merit kitna jata hai?"
+      "ru_heading": "MBBS ka merit kitna jata hai?",
+      "updated_from_data": [
+        "uhs"
+      ]
     },
     {
       "path": "/mdcat-merit-list/kemu/",
@@ -5234,6 +5237,9 @@
         "/guides/uhs-provisional-merit-list/",
         "/compare/",
         "/guides/mdcat-marks-needed/"
+      ],
+      "updated_from_data": [
+        "uhs"
       ]
     },
     {
@@ -5325,6 +5331,9 @@
         "/uhs-mbbs-admission/",
         "/guides/1st-2nd-final-merit-list/",
         "/guides/uhs-provisional-merit-list/"
+      ],
+      "updated_from_data": [
+        "uhs"
       ]
     },
     {
@@ -5501,7 +5510,10 @@
         "/mdcat-merit-list/private/",
         "/guides/uhs-provisional-merit-list/"
       ],
-      "ru_heading": "NUMS ka merit kitna jata hai?"
+      "ru_heading": "NUMS ka merit kitna jata hai?",
+      "updated_from_data": [
+        "nums"
+      ]
     },
     {
       "path": "/guides/",
@@ -5515,7 +5527,7 @@
       "template": "default",
       "schema_type": "CollectionPage",
       "published": "2026-11-01",
-      "updated": "2026-11-01",
+      "updated": "2026-12-11",
       "answer": "The two formulas most students need: the MDCAT aggregate is 50% MDCAT + 40% FSc + 10% Matric (PMDC regulations 2026), and the ECAT aggregate for UET Lahore and Taxila is 33% ECAT + 50% FSc Part-I + 17% Matric. Each guide below explains one rule with a worked example.",
       "answer_source": "https://pmdc.pk/Documents/law/PM%26DC%20%28ADMISSIONS%2C%20CURRICULUM%20AND%20CONDUCT%29%20POLICY%20AND%20REGULATIONS%202026.pdf",
       "content_file": "guides.html",
@@ -5687,7 +5699,7 @@
         },
         {
           "q": "Merit kitna jata hai ka matlab kya hai?",
-          "a": "Iska matlab hai ke pichhle saal kisi program mein aakhri admission kis aggregate par hua, yani closing merit. Misaal: Fall 2025 mein UET Lahore main campus Computer Science 85.83% par close hui.",
+          "a": "Iska matlab hai ke pichhle saal kisi program mein aakhri admission kis aggregate par hua, yani closing merit. Misaal: Fall 2026 mein UET Lahore main campus Computer Science 85.37% par close hui.",
           "lang": "ur-Latn"
         }
       ],
@@ -6778,7 +6790,10 @@
         "/merit-list/computer-science/",
         "/merit-list/electrical-engineering/"
       ],
-      "ru_heading": "UET Lahore ka merit kitna jata hai?"
+      "ru_heading": "UET Lahore ka merit kitna jata hai?",
+      "updated_from_data": [
+        "uet"
+      ]
     },
     {
       "path": "/uet-merit-list/ksk/",
@@ -7238,7 +7253,10 @@
         "/merit-list/software-engineering/",
         "/merit-list/electrical-engineering/"
       ],
-      "ru_heading": "UET Taxila ka merit kitna jata hai?"
+      "ru_heading": "UET Taxila ka merit kitna jata hai?",
+      "updated_from_data": [
+        "uet-taxila"
+      ]
     },
     {
       "path": "/comsats-merit-list/",
@@ -7359,7 +7377,10 @@
         "/merit-list/computer-science/",
         "/merit-list/software-engineering/"
       ],
-      "ru_heading": "COMSATS ka merit kitna jata hai?"
+      "ru_heading": "COMSATS ka merit kitna jata hai?",
+      "updated_from_data": [
+        "comsats"
+      ]
     },
     {
       "path": "/guides/1st-2nd-final-merit-list/",
@@ -7820,7 +7841,10 @@
         "/merit-list/computer-science/",
         "/merit-list/pharm-d/"
       ],
-      "ru_heading": "Punjab University ka merit kitna jata hai?"
+      "ru_heading": "Punjab University ka merit kitna jata hai?",
+      "updated_from_data": [
+        "pu"
+      ]
     },
     {
       "path": "/ku-merit-list/",
@@ -7950,7 +7974,10 @@
         "/merit-list/computer-science/",
         "/merit-list/pharm-d/"
       ],
-      "ru_heading": "Karachi University ka merit kitna jata hai?"
+      "ru_heading": "Karachi University ka merit kitna jata hai?",
+      "updated_from_data": [
+        "ku"
+      ]
     },
     {
       "path": "/ku-merit-calculator/",
@@ -7963,7 +7990,7 @@
       "type": "content",
       "template": "calculator",
       "published": "2026-11-01",
-      "updated": "2026-11-01",
+      "updated": "2026-12-25",
       "answer": "Karachi University does not add the entrance test to merit. For test-based programmes and Pharm-D you need at least 50% in the KU entrance test; KU then ranks you by your Intermediate percentage (+20 marks for Hafiz-e-Quran in BS). Compare that percentage with KU's closing %, e.g. BS Computer Science 80.00% in the Admissions 2027 list.",
       "answer_source": "https://uokadmission.edu.pk/2027/prospectus/MP2027_1.pdf",
       "content_file": "ku-merit-calculator.html",
@@ -8407,7 +8434,10 @@
         "/merit-list/computer-science/",
         "/merit-list/artificial-intelligence/"
       ],
-      "ru_heading": "ITU ka merit kitna jata hai?"
+      "ru_heading": "ITU ka merit kitna jata hai?",
+      "updated_from_data": [
+        "itu"
+      ]
     },
     {
       "path": "/air-aggregate-calculator/",
@@ -8495,7 +8525,7 @@
       "type": "content",
       "template": "calculator",
       "published": "2026-10-31",
-      "updated": "2026-11-02",
+      "updated": "2026-12-25",
       "answer": "The merit predictor compares your aggregate with the closing merit of each program in the last completed admission (final list, open merit), one university at a time. Within a band of 1.5 points (UHS MBBS) to {band:uet} points (UET Lahore), set by how much each university's merit really moves, is Borderline; above it Strong, below it Unlikely. In 2025, public MBBS in Punjab closed at 93.51% to 94.87% and PUCIT Computer Science at 87.18%.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content_file": "predictor.html",
@@ -8522,7 +8552,7 @@
         },
         {
           "q": "Is 80% aggregate good?",
-          "a": "It depends on the university, because each has its own formula. In the newest official lists, 80% was at or above the closing merit of 67 of 75 UET Lahore A1 rows (Fall 2025), but below every public MBBS college in Punjab (lowest 93.51% in 2025) and below PUCIT Computer Science (87.18%)."
+          "a": "It depends on the university, because each has its own formula. In the newest official lists, 80% was at or above the closing merit of 61 of 72 UET Lahore A1 rows (Fall 2026), but below every public MBBS college in Punjab (lowest 93.51% in 2025) and below PUCIT Computer Science (87.18%)."
         },
         {
           "q": "What if my aggregate equals last year's closing merit?",
@@ -8578,7 +8608,8 @@
         "/methodology/",
         "/guides/uhs-college-preference-order/"
       ],
-      "ru_heading": "Mere aggregate par kahan admission ho sakta hai?"
+      "ru_heading": "Mere aggregate par kahan admission ho sakta hai?",
+      "updated_from_data": true
     },
     {
       "path": "/compare/",
@@ -8643,7 +8674,8 @@
         "/mdcat-merit-list/kemu/",
         "/mdcat-merit-list/aimc/",
         "/uet-merit-list/"
-      ]
+      ],
+      "updated_from_data": true
     },
     {
       "path": "/aggregate-calculator/",
@@ -8657,7 +8689,7 @@
       "template": "default",
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
-      "updated": "2026-11-02",
+      "updated": "2026-12-25",
       "answer": "Apna Merit has aggregate calculators for MDCAT (50% MDCAT, 40% FSc, 10% Matric), NUST (75% NET, 15% FSc, 10% Matric), UET Taxila, UET Peshawar, NED, FAST, GIKI, COMSATS, PU, IIUI, UAF, Air, Bahria and ITU. Each one uses the university's published formula, links its official source and compares your result with closing merits.",
       "answer_source": "https://pmdc.pk/Documents/law/PM%26DC%20%28ADMISSIONS%2C%20CURRICULUM%20AND%20CONDUCT%29%20POLICY%20AND%20REGULATIONS%202026.pdf",
       "content_file": "aggregate-calculator.html",
@@ -8907,8 +8939,8 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
-      "updated": "2026-12-11",
-      "answer": "Official closing merits on Apna Merit: Punjab public MBBS 93.51% to 94.87% in 2025 (UHS final list), Punjab University from 91.34% for Pharm-D and 87.18% for PUCIT CS, Karachi University Pharm-D 84.27% and CS 80.00% (Admissions 2027), and UET Taxila Software Engineering 79.44% (2024 entry).",
+      "updated": "2026-12-25",
+      "answer": "Official closing merits on Apna Merit: Punjab public MBBS 93.51% to 94.87% in 2025 (UHS final list) and 93.21% to 95.37% in the 4th list of 2026-27, Punjab University from 91.34% for Pharm-D and 87.18% for PUCIT CS, Karachi University Pharm-D 84.27% and CS 80.00% (Admissions 2027), and UET Taxila Software Engineering 79.44% (2024 entry).",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content_file": "merit-list.html",
       "faq": [
@@ -8978,7 +9010,8 @@
         "/comsats-merit-list/",
         "/uet-merit-list/"
       ],
-      "ru_heading": "Pichhle saal ka merit kahan dekhein?"
+      "ru_heading": "Pichhle saal ka merit kahan dekhein?",
+      "updated_from_data": true
     },
     {
       "path": "/merit-list/computer-science/",
@@ -8994,6 +9027,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
+      "updated": "2026-12-25",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official COMSATS, PU, UET Lahore, ITU, KU and UET Taxila lists",
@@ -9130,6 +9164,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
+      "updated": "2026-12-25",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official COMSATS, PU, UET Lahore, UET Taxila and KU lists",
@@ -9256,6 +9291,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
+      "updated": "2026-12-25",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official COMSATS, PU, ITU, UET Lahore and KU lists",
@@ -9367,6 +9403,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
+      "updated": "2026-12-25",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official UET Lahore, PU, COMSATS and UET Taxila lists",
@@ -9468,6 +9505,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
+      "updated": "2026-12-25",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official PU, KU and COMSATS lists",
@@ -9559,6 +9597,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
+      "updated": "2026-12-25",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official COMSATS, UET Lahore and PU lists",
@@ -9825,7 +9864,8 @@
         "/embed/",
         "/methodology/",
         "/data-sources/"
-      ]
+      ],
+      "updated_from_data": true
     },
     {
       "path": "/guides/mdcat-result-next-steps/",
@@ -10210,8 +10250,8 @@
           "fetched": "2026-12-02"
         },
         {
-          "label": "FAST-NUCES online applicant result login",
-          "url": "https://admissions.nu.edu.pk/Result/Login",
+          "label": "FAST-NUCES online admission portal (applicant login)",
+          "url": "https://admissions.nu.edu.pk/",
           "fetched": "2026-12-02"
         }
       ],
@@ -11084,13 +11124,13 @@
       "template": "default",
       "schema_type": "CollectionPage",
       "subtitle": "What changed, when, with alerts by RSS feed and phone calendar",
-      "answer": "This page lists, by date, every official merit list we parse, every new page and every schedule change. To be told when a list is out, subscribe to the RSS feed, and add the official UHS 2026-27 dates to your phone from the calendar file on the UHS admission page. Lists are added within 48 hours of the official release.",
+      "answer": "This page lists, by date, every official merit list we parse, every new page and every schedule change. To be told when a list is out, subscribe to the RSS feed, and add the official UHS 2026-27 dates to your phone from the calendar file on the UHS admission page. Lists are usually added within a few days of their official release.",
       "answer_source": "https://www.uhs.edu.pk/images/mbbsbdsadm.jpg",
       "content_file": "updates.html",
       "faq": [
         {
           "q": "How fast are new merit lists added?",
-          "a": "Within 48 hours of the official release. Each entry on this page links to the page that changed and the official document behind it."
+          "a": "Usually within a few days of the official release; the date on each entry is the day we added it. Each entry on this page links to the page that changed and the official document behind it."
         },
         {
           "q": "How do I get an alert when a merit list is out?",
@@ -11118,7 +11158,8 @@
         "/guides/"
       ],
       "published": "2026-11-01",
-      "updated": "2026-11-01"
+      "updated": "2026-11-01",
+      "updated_from_data": "updates"
     }
   ]
 }
