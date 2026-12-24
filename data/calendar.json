@@ -134,13 +134,14 @@
         "guide": "/guides/not-selected-in-first-merit-list/"
       },
       "session": "2026-27",
-      "label": "Public-sector MBBS and BDS admissions, Punjab (UHS)",
+      "label": "MBBS and BDS admissions, Punjab (UHS)",
       "source_url": "https://www.uhs.edu.pk/images/mbbsbdsadm.jpg",
       "source_label": "UHS advertisement: MBBS & BDS Admissions, Public Sector Medical & Dental Colleges of Punjab, Session 2026-2027",
-      "checked": "2026-11-01",
+      "checked": "2026-12-25",
       "columns": [
         "MBBS",
-        "BDS"
+        "BDS",
+        "BDS (private)"
       ],
       "steps": [
         {
@@ -152,42 +153,48 @@
         {
           "step": "Online application closes (5:00 PM)",
           "MBBS": "2026-10-30",
-          "BDS": "2026-12-30",
+          "BDS": "2027-01-14",
+          "BDS (private)": "2027-01-15",
           "guide": "/guides/uhs-college-preference-order/"
         },
         {
           "step": "Medical board for students with disabilities (UHS City Campus)",
           "MBBS": "2026-11-03/2026-11-05",
-          "BDS": "2027-01-03/2027-01-05"
+          "BDS": "2027-01-18/2027-01-20"
         },
         {
           "step": "Provisional order of merit",
           "MBBS": "2026-11-13",
-          "BDS": "2027-01-06",
+          "BDS": "2027-01-22",
+          "BDS (private)": "2027-01-25",
           "guide": "/guides/uhs-provisional-merit-list/"
         },
         {
           "step": "Final order of merit",
           "MBBS": "2026-11-16",
-          "BDS": "2027-01-09",
+          "BDS": "2027-01-25",
+          "BDS (private)": "2027-01-27",
           "guide": "/guides/uhs-provisional-merit-list/"
         },
         {
           "step": "First college-wise selection list",
           "MBBS": "2026-11-17",
-          "BDS": "2027-01-11",
+          "BDS": "2027-01-27",
+          "BDS (private)": "2027-01-29",
           "guide": "/guides/not-selected-in-first-merit-list/"
         },
         {
           "step": "Second selection / upgradation list",
           "MBBS": "2026-11-23",
-          "BDS": "2027-01-15",
+          "BDS": "2027-02-01",
+          "BDS (private)": "2027-02-03",
           "guide": "/guides/not-selected-in-first-merit-list/"
         },
         {
           "step": "Third selection / upgradation list",
           "MBBS": "2026-12-01",
-          "BDS": "2027-01-21",
+          "BDS": "2027-02-04",
+          "BDS (private)": "2027-02-09",
           "guide": "/guides/not-selected-in-first-merit-list/"
         },
         {
@@ -196,8 +203,10 @@
           "BDS": "2027-03-01"
         }
       ],
-      "note": "UHS says the schedule may change on PM&DC or Government of Punjab directives, including the number of selection lists. More upgradation lists usually follow the third one (the 2025-26 public MBBS cycle ran to a 13th list).",
-      "page": "/uhs-mbbs-admission/"
+      "note": "MBBS and BDS columns are the public-sector colleges; \"BDS (private)\" is the private dental colleges. BDS seats for other provinces and regions in public colleges: apply by 12 Jan, provisional merit 20 Jan, final merit 22 Jan, first list 28 Jan, second 1 Feb and third 4 Feb 2027. UHS says the schedule may change on PM&DC or Government of Punjab directives, including the number of selection lists. More upgradation lists usually follow the third one (the 2025-26 public MBBS cycle ran to a 13th list).",
+      "page": "/uhs-mbbs-admission/",
+      "notice_url": "https://www.uhs.edu.pk/downloads/Extensionapplication.pdf",
+      "notice_label": "UHS public notice of 24 December 2026: extension of BDS applications"
     }
   }
 }

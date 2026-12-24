@@ -16,6 +16,23 @@ function am_gtm_id(): string {
 	return preg_match( '/^GTM-[A-Z0-9]{4,12}$/', $id ) ? $id : '';
 }
 
+/**
+ * Marks guard (privacy, 2026-12-25). Shared results carry marks in the link (#agg=…, #f=…&o_mdcat=…;
+ * older links and the "Check my chances" forms use "?"). Before GTM, GA4 or AdSense can read the page
+ * address, move those inputs into window.amQ (read by am.js) and leave a clean address. Other
+ * parameters (utm_…) stay. A marks link opened on the same page only changes the hash: hand it over a reload.
+ */
+function am_marks_guard(): void {
+	echo '<script>(function(w,l){var K=/^(agg|[otb]_\\w+)=/,M=/^(f|uni|field|prov|sector|agg|[otb]_\\w+)=/,S="am:q";'
+		. 'function c(h){var a=l.search.slice(1).split("&"),b=h?l.hash.slice(1).split("&"):[],m=a.concat(b);if(!m.some(function(x){return K.test(x)}))return "";'
+		. 'var r=a.filter(function(x){return x&&!M.test(x)}).join("&"),g=b.some(function(x){return K.test(x)});'
+		. 'try{history.replaceState(null,"",l.pathname+(r?"?"+r:"")+(g?"":l.hash))}catch(e){}'
+		. 'return m.filter(function(x){return M.test(x)}).join("&")}'
+		. 'w.amQ=c(1);try{var s=sessionStorage.getItem(S);if(s){sessionStorage.removeItem(S);w.amQ=w.amQ||s}}catch(e){}'
+		. 'w.addEventListener("hashchange",function(){var q=c(1);if(q){try{sessionStorage.setItem(S,q)}catch(e){}l.reload()}})})(window,location)</script>' . "\n"; // phpcs:ignore WordPress.Security.EscapeOutput -- static script
+}
+add_action( 'wp_head', 'am_marks_guard', 0 );
+
 add_action(
 	'wp_head',
 	function () {

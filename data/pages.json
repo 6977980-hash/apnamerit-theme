@@ -154,7 +154,7 @@
       "type": "trust",
       "template": "default",
       "published": "2026-10-31",
-      "updated": "2026-11-30"
+      "updated": "2026-12-25"
     },
     {
       "path": "/terms/",
@@ -5251,7 +5251,7 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-11-01",
-      "updated": "2026-11-12",
+      "updated": "2026-12-25",
       "answer": "In the 2025-26 UHS lists (open merit), the 4 public dental colleges closed between 93.42% and 93.46% in the 13th (final) list, led by de' Montmorency College of Dentistry, Lahore. Private BDS colleges closed from 73.13% (Sharif, Lahore) to 55.87% (Shahida Islam, Lodhran) in the 3rd list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicbdsom25.php",
       "content_file": "mdcat-merit-list-bds.html",
@@ -5286,6 +5286,11 @@
       "roman_urdu": "<p>Yeh Punjab ke <strong>BDS (dental) colleges</strong> ka official closing merit hai (UHS, 2025-26). Sarkari dental colleges final list mein 93.42% se 93.46% par close hue, aur private dental colleges teesri list mein 55.87% se 73.13% par.</p><p>Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">MDCAT calculator</a> se nikalein aur upar ke table se milayein.</p>",
       "ru_heading": "BDS ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UHS public notice of 24 December 2026: extension of BDS applications and revised BDS schedule (public, quota and private)",
+          "url": "https://www.uhs.edu.pk/downloads/Extensionapplication.pdf",
+          "fetched": "2026-12-25"
+        },
         {
           "label": "UHS 13th selection list, public BDS, open merit, 2025-26",
           "url": "https://uhs.edu.pk/13selecionlistpublicbdsom25.php",
@@ -5817,29 +5822,29 @@
       "path": "/uhs-mbbs-admission/",
       "keyword": "uhs mbbs admission",
       "title": "UHS MBBS/BDS Admission {session:uhs}: Dates & Merit Lists",
-      "description": "UHS MBBS/BDS admission 2026-27: four public MBBS selection lists out (4th on 17 Dec), BDS applications close 30 Dec, BDS 1st list 11 Jan 2027.",
+      "description": "UHS MBBS/BDS admission 2026-27: four public MBBS selection lists out (4th on 17 Dec), BDS applications extended to 14 Jan 2027, BDS 1st list 27 Jan.",
       "h1": "UHS MBBS & BDS Admission {session:uhs}: Schedule and Merit Lists",
       "crumb": "UHS MBBS admission",
       "subtitle": "Public-sector medical and dental colleges of Punjab, official UHS dates",
       "type": "content",
       "template": "default",
       "published": "2026-11-01",
-      "updated": "2026-12-11",
-      "answer": "UHS took applications for 2026-27 public-sector MBBS from 16 to 30 October 2026. The provisional order of merit is due on Friday 13 November, the final merit on 16 November and the first college-wise selection list on 17 November 2026; MBBS classes start on 1 February 2027. BDS applications run from 15 to 30 December 2026.",
-      "answer_source": "https://www.uhs.edu.pk/images/mbbsbdsadm.jpg",
+      "updated": "2026-12-25",
+      "answer": "For 2026-27, UHS has published four public MBBS selection lists (the 4th revised on 17 December 2026) and MBBS classes start on 1 February 2027. BDS applications have been extended: public dental colleges close on 14 January 2027 at 5:00 PM and private ones on 15 January. The public BDS provisional merit is due on 22 January and the first selection list on 27 January 2027.",
+      "answer_source": "https://www.uhs.edu.pk/downloads/Extensionapplication.pdf",
       "content_file": "uhs-mbbs-admission.html",
       "faq": [
         {
           "q": "When will the UHS MBBS merit list 2026 come out?",
-          "a": "The provisional order of merit for 2026-27 public MBBS is due on Friday 13 November 2026, the final order of merit on 16 November and the first college-wise selection list on 17 November 2026, according to the UHS admission notice."
+          "a": "It is out. UHS published the provisional order of merit for 2026-27 public MBBS on 13 November 2026, the final order of merit on 16 November and the first college-wise selection list in the week of 17 November. The 4th list, revised on 17 December, is the newest one on this page."
         },
         {
           "q": "When are the second and third UHS selection lists?",
-          "a": "For MBBS, the second selection/upgradation list is due on 23 November and the third on 1 December 2026. UHS says the number of lists can change; in 2025-26 the public MBBS cycle ran to a 13th list."
+          "a": "For public MBBS, the second list was dated 24 November, the third 3 December and the fourth 17 December 2026. For public BDS, UHS has scheduled the second list for 1 February and the third for 4 February 2027. The number of lists can change; in 2025-26 the public MBBS cycle ran to a 13th list."
         },
         {
-          "q": "When do UHS BDS admissions open?",
-          "a": "BDS applications for public dental colleges run from 15 December to 30 December 2026. The BDS provisional merit is due on 6 January and the first selection list on 11 January 2027."
+          "q": "When do UHS BDS admissions close?",
+          "a": "BDS applications opened on 15 December 2026. UHS extended the closing date from 30 December to 14 January 2027 (5:00 PM) for public dental colleges, 12 January for the other-province quota and 15 January for private dental colleges. The public BDS provisional merit is due on 22 January and the first selection list on 27 January 2027."
         },
         {
           "q": "What was the UHS MBBS closing merit last year?",
@@ -5855,11 +5860,11 @@
         },
         {
           "q": "How many merit lists does UHS display?",
-          "a": "In 2025 the public MBBS cycle ran to 13 selection lists and the private MBBS cycle to 5. For 2026-27 UHS has announced dates for the first three public MBBS lists and says the number of lists can change."
+          "a": "In 2025 the public MBBS cycle ran to 13 selection lists and the private MBBS cycle to 5. In 2026-27 UHS had published four public and three private MBBS lists by 25 December 2026, and it says the number of lists can change."
         },
         {
           "q": "UHS ki merit list kab aaye gi?",
-          "a": "Government MBBS ki provisional merit list 13 November 2026 ko, final merit 16 November ko aur pehli selection list 17 November 2026 ko aaye gi.",
+          "a": "Government MBBS ki lists aa chuki hain: provisional merit 13 November, final merit 16 November aur ab tak 4 selection lists (chauthi 17 December 2026). Government BDS ki provisional merit 22 January aur pehli selection list 27 January 2027 ko hai.",
           "lang": "ur-Latn"
         },
         {
@@ -5868,12 +5873,17 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>UHS ne session 2026-27 ke liye government MBBS ki applications <strong>16 se 30 October 2026</strong> tak li hain. <strong>Provisional merit list 13 November</strong>, final merit 16 November aur <strong>pehli selection list 17 November 2026</strong> ko aaye gi. BDS ki applications 15 se 30 December 2026 tak hain.</p><p>Pichhle saal (2025) government MBBS colleges 93.51% se 94.87% par close hue. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">calculator</a> se nikalein aur <a href=\"/mdcat-passing-marks/\">eligibility</a> check karein.</p>",
+      "roman_urdu": "<p>UHS session 2026-27 ki government MBBS ki <strong>4 selection lists</strong> aa chuki hain (chauthi 17 December 2026). BDS ki applications ki aakhri tareekh barha di gayi hai: government dental colleges ke liye <strong>14 January 2027, shaam 5 baje</strong>, doosre provinces ke quota ke liye 12 January aur private ke liye 15 January. Government BDS ki provisional merit list 22 January aur <strong>pehli selection list 27 January 2027</strong> ko hai.</p><p>Pichhle saal (2025) government MBBS colleges 93.51% se 94.87% par close hue. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">calculator</a> se nikalein aur <a href=\"/mdcat-passing-marks/\">eligibility</a> check karein.</p>",
       "sources": [
         {
           "label": "UHS admission notice: MBBS & BDS, public-sector colleges of Punjab, session 2026-2027 (schedule, eligibility, procedure)",
           "url": "https://www.uhs.edu.pk/images/mbbsbdsadm.jpg",
           "fetched": "2026-11-01"
+        },
+        {
+          "label": "UHS public notice of 24 December 2026: extension of BDS applications and revised BDS schedule (public, quota and private)",
+          "url": "https://www.uhs.edu.pk/downloads/Extensionapplication.pdf",
+          "fetched": "2026-12-25"
         },
         {
           "label": "Punjab Admission Policy MBBS/BDS session 2026-27 (S&ME Department, 14 October 2026)",
@@ -9820,7 +9830,7 @@
         "/guides/"
       ],
       "subtitle": "Six steps from result card to college, with the official 2026-27 rules and dates",
-      "answer": "After the MDCAT result, calculate your aggregate (10% Matric, 40% FSc, 50% MDCAT), check the floors (55% MDCAT for MBBS, 50% for BDS, 60% FSc), apply on the UHS portal before the deadline with all documents, order your college preferences carefully, then watch the provisional merit (13 Nov 2026), first selection list (17 Nov) and upgradation lists.",
+      "answer": "After the MDCAT result, calculate your aggregate (10% Matric, 40% FSc, 50% MDCAT), check the floors (55% MDCAT for MBBS, 50% for BDS, 60% FSc), apply on the UHS portal before the deadline with all documents, order your college preferences carefully, then watch the provisional merit, the first selection list and the upgradation lists. For 2026-27 the MBBS lists are running and BDS applications close on 14 January 2027 (public) and 15 January (private).",
       "answer_source": "https://www.uhs.edu.pk/images/mbbsbdsadm.jpg",
       "content_file": "guide-mdcat-result-next-steps.html",
       "faq": [
@@ -9842,7 +9852,7 @@
         },
         {
           "q": "What happens after the first selection list?",
-          "a": "Selected students pay the college fee within three working days and report to the college; vacant seats go to the next students through upgradation lists (23 Nov and 1 Dec 2026 for MBBS, with more if needed)."
+          "a": "Selected students pay the college fee within three working days and report to the college; vacant seats go to the next students through upgradation lists (four public MBBS lists by 17 December 2026, with more if needed)."
         },
         {
           "q": "MDCAT result ke baad sab se pehle kya karein?",
@@ -9855,13 +9865,18 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>MDCAT result ke baad pehle <a href=\"/mdcat-aggregate-calculator/\">calculator</a> se aggregate nikalein, phir dekhein ke MDCAT mein 55% (BDS 50%) aur FSc mein 60% hain. UHS portal par deadline se pehle apply karein, saari documents upload karein aur college preference ki list soch kar bharein, kyunke deadline ke baad order change nahi hota.</p><p>Phir 13 November ko provisional merit, 17 November ko pehli selection list aur us ke baad upgradation lists dekhein. Har list sirf uhs.edu.pk par aati hai.</p>",
+      "roman_urdu": "<p>MDCAT result ke baad pehle <a href=\"/mdcat-aggregate-calculator/\">calculator</a> se aggregate nikalein, phir dekhein ke MDCAT mein 55% (BDS 50%) aur FSc mein 60% hain. UHS portal par deadline se pehle apply karein, saari documents upload karein aur college preference ki list soch kar bharein, kyunke deadline ke baad order change nahi hota.</p><p>Phir provisional merit, pehli selection list aur upgradation lists dekhein. BDS ki applications 14 January 2027 tak hain (private 15 January) aur government BDS ki pehli list 27 January ko hai. Har list sirf uhs.edu.pk par aati hai.</p>",
       "ru_heading": "MDCAT result ke baad kya karein?",
       "sources": [
         {
           "label": "UHS admission notice: MBBS & BDS, public-sector colleges of Punjab, session 2026-2027 (schedule, eligibility, procedure)",
           "url": "https://www.uhs.edu.pk/images/mbbsbdsadm.jpg",
           "fetched": "2026-11-01"
+        },
+        {
+          "label": "UHS public notice of 24 December 2026: extension of BDS applications and revised BDS schedule (public, quota and private)",
+          "url": "https://www.uhs.edu.pk/downloads/Extensionapplication.pdf",
+          "fetched": "2026-12-25"
         },
         {
           "label": "Punjab Admission Policy MBBS/BDS session 2026-27 (S&ME Department, 14 October 2026)",
@@ -9894,13 +9909,13 @@
         "/predictor/"
       ],
       "published": "2026-11-01",
-      "updated": "2026-11-01"
+      "updated": "2026-12-25"
     },
     {
       "path": "/guides/uhs-provisional-merit-list/",
       "keyword": "uhs provisional merit list",
       "title": "UHS Provisional Merit List: Check Your Aggregate, Fix Errors",
-      "description": "UHS provisional merit list (13 Nov 2026): what to check in your row, how much one wrong mark moves your aggregate, and how to report a mistake in time.",
+      "description": "UHS provisional merit list (BDS 22 Jan 2027): what to check in your row, how much one wrong mark moves your aggregate, how to report a mistake in time.",
       "h1": "UHS Provisional Merit List: What to Check and How to Report a Mistake",
       "crumb": "Provisional merit list check",
       "type": "content",
@@ -9908,14 +9923,14 @@
       "parents": [
         "/guides/"
       ],
-      "subtitle": "Three days between the provisional (13 Nov) and final (16 Nov 2026) order of merit",
-      "answer": "The UHS provisional order of merit for 2026-27 public MBBS is due on 13 November 2026 and the final order on 16 November. Check your Matric, FSc and MDCAT marks, your aggregate (recalculate it with our calculator), your seat category and identity details, and report any discrepancy to UHS as the notice with the list directs, before the final merit is published.",
+      "subtitle": "Public MBBS was out on 13 November 2026; public BDS is due on 22 January 2027",
+      "answer": "UHS published the provisional order of merit for 2026-27 public MBBS on 13 November 2026 and the final order on 16 November. For public BDS they are due on 22 and 25 January 2027. Check your Matric, FSc and MDCAT marks, your aggregate (recalculate it with our calculator), your seat category and identity details, and report any discrepancy to UHS as the notice with the list directs, before the final merit is published.",
       "answer_source": "https://www.uhs.edu.pk/images/mbbsbdsadm.jpg",
       "content_file": "guide-uhs-provisional-merit-list.html",
       "faq": [
         {
           "q": "When is the UHS provisional merit list 2026?",
-          "a": "Friday 13 November 2026 for public MBBS and Wednesday 6 January 2027 for public BDS, according to the UHS advertisement for session 2026-27. The final order of merit follows on 16 November and 9 January."
+          "a": "For public MBBS it came out on Friday 13 November 2026 and the final order of merit on 16 November. For BDS, the revised UHS schedule gives 22 January 2027 for public dental colleges (final merit 25 January), 20 January for the other-province quota and 25 January for private dental colleges."
         },
         {
           "q": "What should I check in the provisional merit list?",
@@ -9931,11 +9946,11 @@
         },
         {
           "q": "Does the provisional merit list allot colleges?",
-          "a": "No. It only ranks eligible applicants by aggregate. College-wise allotment starts with the first selection list on 17 November 2026."
+          "a": "No. It only ranks eligible applicants by aggregate. College-wise allotment starts with the first selection list: 27 January 2027 for public BDS and 29 January for private BDS."
         },
         {
           "q": "Provisional merit list mein aggregate ghalat ho to kya karein?",
-          "a": "Pehle calculator se apna aggregate dobara nikalein. Phir list ke saath lagi UHS notice parhein jis mein discrepancy report karne ka tareeqa aur aakhri tareekh likhi hoti hai, aur final merit (16 November) se pehle report karein.",
+          "a": "Pehle calculator se apna aggregate dobara nikalein. Phir list ke saath lagi UHS notice parhein jis mein discrepancy report karne ka tareeqa aur aakhri tareekh likhi hoti hai, aur final merit list (government BDS: 25 January 2027) se pehle report karein.",
           "lang": "ur-Latn"
         },
         {
@@ -9944,13 +9959,18 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>13 November 2026 ko UHS <strong>provisional order of merit</strong> jari karega: har student ke Matric, FSc, MDCAT marks aur aggregate rank ke saath. Apni line ghaur se dekhein: marks, aggregate, category aur CNIC. Aggregate <a href=\"/mdcat-aggregate-calculator/\">calculator</a> se dobara nikalein.</p><p>Ghalti ho to list ke saath lagi notice ke mutabiq UHS ko report karein, final merit (16 November) se pehle. MDCAT ka aik number aggregate ko taqreeban 0.28 points hilata hai, aur 2025 mein colleges ke darmiyan farq aksar 0.05 se 0.15 points tha.</p>",
+      "roman_urdu": "<p>UHS ki <strong>provisional order of merit</strong> MBBS ke liye 13 November 2026 ko aa chuki hai aur government BDS ke liye 22 January 2027 ko aani hai. Is mein har student ke Matric, FSc, MDCAT marks aur aggregate rank ke saath hote hain. Apni line ghaur se dekhein: marks, aggregate, category aur CNIC. Aggregate <a href=\"/mdcat-aggregate-calculator/\">calculator</a> se dobara nikalein.</p><p>Ghalti ho to list ke saath lagi notice ke mutabiq UHS ko report karein, final merit se pehle (government BDS: 25 January 2027). MDCAT ka aik number aggregate ko taqreeban 0.28 points hilata hai, aur 2025 mein colleges ke darmiyan farq aksar 0.05 se 0.15 points tha.</p>",
       "ru_heading": "Provisional merit list mein aggregate ghalat ho to kya karein?",
       "sources": [
         {
           "label": "UHS admission notice: MBBS & BDS, public-sector colleges of Punjab, session 2026-2027 (schedule, eligibility, procedure)",
           "url": "https://www.uhs.edu.pk/images/mbbsbdsadm.jpg",
           "fetched": "2026-11-01"
+        },
+        {
+          "label": "UHS public notice of 24 December 2026: extension of BDS applications and revised BDS schedule (public, quota and private)",
+          "url": "https://www.uhs.edu.pk/downloads/Extensionapplication.pdf",
+          "fetched": "2026-12-25"
         },
         {
           "label": "Punjab Admission Policy MBBS/BDS session 2026-27 (S&ME Department, 14 October 2026)",
@@ -9972,7 +9992,7 @@
         "/predictor/"
       ],
       "published": "2026-11-01",
-      "updated": "2026-11-01"
+      "updated": "2026-12-25"
     },
     {
       "path": "/guides/not-selected-in-first-merit-list/",
@@ -9987,7 +10007,7 @@
         "/guides/"
       ],
       "subtitle": "Upgradation lists, how far merit fell in 2025, and your options this year",
-      "answer": "If your name is not in the first UHS selection list, later upgradation lists (23 November and 1 December 2026 for MBBS, more if needed) fill the seats of students who moved up or did not join. In 2025 public MBBS closing merits fell only by fractions of a point between the 1st and the 13th list, so your chance depends on how close you already are; private colleges, NUMS and next year remain open.",
+      "answer": "If your name is not in the first UHS selection list, later upgradation lists (four public MBBS lists so far in 2026-27, more if needed) fill the seats of students who moved up or did not join. In 2025 public MBBS closing merits fell only by fractions of a point between the 1st and the 13th list, so your chance depends on how close you already are; private colleges, NUMS and next year remain open.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content_file": "guide-not-selected-in-first-merit-list.html",
       "faq": [
@@ -9997,7 +10017,7 @@
         },
         {
           "q": "When is the second UHS merit list 2026?",
-          "a": "The second selection/upgradation list for public MBBS is due on 23 November 2026 and the third on 1 December 2026; UHS says more lists follow until seats are filled (13 in 2025)."
+          "a": "The second list for public MBBS was dated 24 November 2026, the third 3 December and the fourth 17 December; UHS says more lists follow until seats are filled (13 in 2025). For public BDS the second list is due on 1 February 2027 and the third on 4 February."
         },
         {
           "q": "How much does the closing merit drop after the first list?",
@@ -10013,11 +10033,11 @@
         },
         {
           "q": "What are my options if public MBBS is out of reach?",
-          "a": "Private MBBS/BDS through the separate UHS private preference list (Rs 600,000 deposit within three working days of selection), NUMS colleges through their own process, public BDS (portal 15 to 30 December 2026), or reapplying next year since MDCAT scores are valid for three years."
+          "a": "Private MBBS/BDS through the separate UHS private preference list (Rs 600,000 deposit within three working days of selection), NUMS colleges through their own process, public BDS (applications extended to 14 January 2027), or reapplying next year since MDCAT scores are valid for three years."
         },
         {
           "q": "Pehli merit list mein naam nahi aaya to kya karein?",
-          "a": "Agli upgradation lists (23 November, 1 December aur mazeed) dekhein. 2025 mein government MBBS ka merit pehli se aakhri list tak sirf 0.04 se 0.13 points gira, is liye agar aap kisi college ke qareeb hain to intezar karein, warna private, NUMS ya BDS ka option dekhein.",
+          "a": "Agli upgradation lists dekhein (2026-27 mein ab tak government MBBS ki 4 lists aa chuki hain). 2025 mein government MBBS ka merit pehli se aakhri list tak sirf 0.04 se 0.13 points gira, is liye agar aap kisi college ke qareeb hain to intezar karein, warna private, NUMS ya BDS ka option dekhein.",
           "lang": "ur-Latn"
         },
         {
@@ -10026,9 +10046,14 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>Pehli selection list aakhri nahi hoti. Jo students upar ke college mein upgrade hote hain ya fee jama nahi karte, un ki seats agli lists mein agle students ko milti hain. MBBS ki doosri list 23 November aur teesri 1 December 2026 ko hai; 2025 mein 13 lists aayi thin.</p><p>Lekin government colleges ka merit har list mein bohat thora girta hai (2025 mein 0.04 se 0.13 points). Apna aggregate <a href=\"/predictor/\">predictor</a> mein daal kar dekhein ke aap kis college ke kitne qareeb hain, aur saath private MBBS, <a href=\"/nums-merit-list/\">NUMS</a> aur BDS ke option bhi dekhein.</p>",
+      "roman_urdu": "<p>Pehli selection list aakhri nahi hoti. Jo students upar ke college mein upgrade hote hain ya fee jama nahi karte, un ki seats agli lists mein agle students ko milti hain. 2026-27 mein government MBBS ki 4 lists aa chuki hain (chauthi 17 December 2026); 2025 mein 13 lists aayi thin.</p><p>Lekin government colleges ka merit har list mein bohat thora girta hai (2025 mein 0.04 se 0.13 points). Apna aggregate <a href=\"/predictor/\">predictor</a> mein daal kar dekhein ke aap kis college ke kitne qareeb hain, aur saath private MBBS, <a href=\"/nums-merit-list/\">NUMS</a> aur BDS ke option bhi dekhein.</p>",
       "ru_heading": "Pehli merit list mein naam nahi aaya to kya karein?",
       "sources": [
+        {
+          "label": "UHS public notice of 24 December 2026: extension of BDS applications and revised BDS schedule (public, quota and private)",
+          "url": "https://www.uhs.edu.pk/downloads/Extensionapplication.pdf",
+          "fetched": "2026-12-25"
+        },
         {
           "label": "UHS 1st selection list, public MBBS 2025-26 (open merit)",
           "url": "https://uhs.edu.pk/1selecionlistpublicom25.php",
@@ -10070,7 +10095,7 @@
         "/guides/check-name-in-merit-list/"
       ],
       "published": "2026-11-01",
-      "updated": "2026-11-01"
+      "updated": "2026-12-25"
     },
     {
       "path": "/guides/check-name-in-merit-list/",

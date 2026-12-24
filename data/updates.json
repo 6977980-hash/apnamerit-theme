@@ -2,6 +2,12 @@
   "_note": "Student-facing change log (idea 5, 2026-11-01). One entry per new official list parsed, new page or date change: date YYYY-MM-DD, title (<= 110 chars), text (one sentence), url (site path or https). Rendered by [am_updates] on /updates/ and as RSS at /updates/feed/. The owner posts each entry on the WhatsApp Channel (site.json social.whatsapp_channel). Add the newest entry anywhere; the page sorts by date.",
   "updates": [
     {
+      "date": "2026-12-25",
+      "title": "UHS extends BDS applications 2026-27: public colleges to 14 January, private to 15 January",
+      "text": "The UHS notice of 24 December moves the public BDS closing date from 30 December to 14 January 2027 (other-province quota 12 January), the provisional merit to 22 January and the first selection list to 27 January.",
+      "url": "/uhs-mbbs-admission/"
+    },
+    {
       "date": "2026-12-17",
       "title": "UHS 4th selection list 2026-27 (public MBBS): closing merit almost unchanged",
       "text": "Public MBBS closed from 95.37% (KEMU) to 93.21% (Mandi Bahauddin) in the revised 4th list of 17 December, less than 0.01 point below the 3rd list at every college; the private 4th list is not out yet.",

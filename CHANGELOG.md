@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.65.0 (2026-12-25)
+
+Batch A of the 25 Dec audit verification (owner approved batches A-D):
+- UHS BDS dates: UHS public notice of 24 December 2026 extends BDS applications (public 14 Jan 2027, other-province quota 12 Jan, private 15 Jan) and moves every later BDS step. New "BDS (private)" column, notice link, .ics, guides, BDS hub, updates entry; MBBS texts moved to the past tense.
+- Privacy: marks no longer sit in the page address, where GA4 and AdSense read them. Shared links use "#"; `am_marks_guard()` (inc/analytics.php) cleans old "?" links before GTM/AdSense load; WhatsApp buttons keep the text out of href.
+- A damaged %-code in a link no longer stops the predictor form.
+
 ## 0.64.1 (2026-12-24)
 
 - /uhs-mbbs-admission/ description: four public MBBS selection lists out (4th on 17 Dec); BDS dates unchanged (UHS advertisement last modified 21 Oct 2026). From the 24 Dec GSC recheck.

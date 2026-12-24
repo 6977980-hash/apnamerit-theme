@@ -217,13 +217,25 @@
     try { return s ? JSON.parse(s.textContent) : null; } catch (e) { return null; }
   }
   function waLink(text) { return 'https://wa.me/?text=' + encodeURIComponent(text); }
-  // Query string as an object; setQuery() writes a result's inputs into the address bar so the
-  // link can be shared (the page reads them back on load). Canonical stays the clean URL.
+  // Privacy (2026-12-25): marks and aggregates never sit in the address bar, where Analytics and ad
+  // tags read them. Shared links carry them after "#"; am_marks_guard() (inc/analytics.php) moves them
+  // (and old "?" links) into window.amQ before any tag loads. WhatsApp buttons keep the text in
+  // data-am-walink, not in href, for the same reason (outbound-click tracking).
+  function waAttr(text) { return 'href="https://wa.me/" data-am-walink="' + esc(waLink(text)) + '"'; }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-am-walink]');
+    if (!a) return;
+    e.preventDefault();
+    var u = a.getAttribute('data-am-walink'), w = window.open(u, '_blank');
+    if (w) { try { w.opener = null; } catch (x) { /* cross-origin */ } } else location.href = u;
+  });
+  // Inputs of a shared link as an object. A damaged %-code is kept as typed instead of stopping the page.
   function getQuery() {
-    var qs = {};
-    location.search.replace(/[?&]([^=&]+)=([^&]*)/g, function (m, k, v) { qs[decodeURIComponent(k)] = decodeURIComponent(v.replace(/\+/g, ' ')); });
+    var qs = {}, dec = function (s) { try { return decodeURIComponent(s.replace(/\+/g, ' ')); } catch (e) { return s; } };
+    ('&' + (window.amQ || '') + '&' + location.search.slice(1)).replace(/&([^=&]+)=([^&]*)/g, function (m, k, v) { qs[dec(k)] = dec(v); });
     return qs;
   }
+  function withMarks(base, obj) { return withQuery(base, obj).replace('?', '#'); }
   function withQuery(base, obj) {
     var parts = [];
     for (var k in obj) if (obj[k] !== '' && obj[k] != null && obj[k] !== false) parts.push(encodeURIComponent(k) + '=' + encodeURIComponent(obj[k] === true ? '1' : obj[k]));
@@ -385,11 +397,10 @@
       }
       store.set(key, { formula: f.id, values: values, agg: r.aggregate });
       var agg = r.aggregate;
-      // Shareable result: marks go into the address bar and the WhatsApp text carries the chances (idea 1).
+      // Shareable result: the copied link carries the marks after "#", the WhatsApp text the chances (idea 1).
       var link = { f: f.id };
       for (var vk in values) if (values[vk] !== '' && values[vk] !== false) link[vk] = values[vk];
-      setQuery(link);
-      var resultUrl = withQuery(cfg.url, link);
+      var resultUrl = withMarks(cfg.url, link);
       var fails = eligibility(f.elig, r.parts);
       var rowsOk = cfg.rows && cfg.rows.length ? eligibleRows(cfg.rows, fails) : [];
       var blocked = fails.length && cfg.rows && cfg.rows.length && !rowsOk.length;
@@ -402,7 +413,7 @@
       });
       var html = '<p class="am-result-main">Your ' + esc(cfg.uni) + ' aggregate is <strong>' + pct(agg) + '</strong></p>' +
         '<div class="am-table-wrap am-fit"><table class="am-table"><caption>How your aggregate adds up</caption><thead><tr><th scope="col">Part</th><th scope="col">Marks</th><th scope="col">Weight</th><th scope="col">Points</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
-        '<div class="am-share"><a class="am-btn am-btn--wa" target="_blank" rel="noopener" href="' + esc(waLink(text)) + '">Share on WhatsApp</a> <button type="button" class="am-btn" data-am-copy="' + esc(text) + '">Copy message</button> <button type="button" class="am-btn" data-am-copy="' + esc(resultUrl) + '">Copy link</button>' +
+        '<div class="am-share"><a class="am-btn am-btn--wa" ' + waAttr(text) + '>Share on WhatsApp</a> <button type="button" class="am-btn" data-am-copy="' + esc(text) + '">Copy message</button> <button type="button" class="am-btn" data-am-copy="' + esc(resultUrl) + '">Copy link</button>' +
         ' <button type="button" class="am-btn" data-am-img data-uni="' + esc(cfg.uni) + '" data-agg="' + agg.toFixed(2) + '" data-sum="' + esc(summary) + '">Save as image</button></div>';
       if (fails.length) html += eligNotice(fails, !(cfg.rows && cfg.rows.length) ? 'none' : blocked ? 'all' : 'some');
       if (blocked) {
@@ -414,7 +425,7 @@
         html += cfg.noRows;
       }
       if (cfg.predUrl && !blocked) {
-        html += '<p><a href="' + esc(cfg.predUrl + '?agg=' + agg.toFixed(2) + (cfg.rows && cfg.rows.length ? '&uni=' + encodeURIComponent(cfg.uni) : '')) + '">Open this aggregate in the merit predictor</a></p>';
+        html += '<p><a href="' + esc(cfg.predUrl + '#agg=' + agg.toFixed(2) + (cfg.rows && cfg.rows.length ? '&uni=' + encodeURIComponent(cfg.uni) : '')) + '">Open this aggregate in the merit predictor</a></p>';
       }
       // Reverse calculator (idea 2): marks needed in one part (default: the test) for a target program.
       if (cfg.rows && cfg.rows.length) {
@@ -539,14 +550,13 @@
         note = '<div class="am-answer am-elig" role="status"><p><strong>' + below.length + ' program' + (below.length > 1 ? 's' : '') + ' left out:</strong> an aggregate under ' + pct(ex.min) + ' cannot meet the ' + esc(ex.uni) + ' eligibility minimums (' + esc(ex.minNote) + ') for ' + esc(ex.program) + (below.length > 1 ? ' (and ' + (below.length - 1) + ' more with their own minimums)' : '') + '. Check your marks in that university\'s calculator.</p></div>';
       }
       var head = used && used.agg === form.agg.value ? '<p class="am-result-main">Using your saved ' + esc(used.uni) + ' aggregate ' + esc(used.agg) + '%</p>' : '';
-      // Shareable result: the inputs go into the address bar and into the WhatsApp text (idea 1).
+      // Shareable result: the inputs go into the copied link and the WhatsApp text (idea 1).
       var link = { agg: agg.toFixed(2), uni: filter.uni, field: filter.field, prov: filter.prov, sector: filter.sector };
-      setQuery(link);
-      var resultUrl = withQuery(location.origin + location.pathname, link);
+      var resultUrl = withMarks(location.origin + location.pathname, link);
       var summary = chanceSummary(list);
       var text = (cfg.share || 'Mera aggregate {aggregate}% hai{chances}. Apna check karo: {url}').replace('{uni}', filter.uni || '').replace('{aggregate}', agg.toFixed(2))
         .replace('{chances}', summary ? ': ' + summary + (filter.uni ? ' (' + filter.uni + ')' : '') : '').replace('{url}', resultUrl);
-      var share = list.length ? '<div class="am-share"><a class="am-btn am-btn--wa" target="_blank" rel="noopener" href="' + esc(waLink(text)) + '">Share on WhatsApp</a> <button type="button" class="am-btn" data-am-copy="' + esc(text) + '">Copy message</button> <button type="button" class="am-btn" data-am-copy="' + esc(resultUrl) + '">Copy link</button></div>' : '';
+      var share = list.length ? '<div class="am-share"><a class="am-btn am-btn--wa" ' + waAttr(text) + '>Share on WhatsApp</a> <button type="button" class="am-btn" data-am-copy="' + esc(text) + '">Copy message</button> <button type="button" class="am-btn" data-am-copy="' + esc(resultUrl) + '">Copy link</button></div>' : '';
       // "All universities": aggregates from different formulas are not comparable (audit FE).
       var unis = {};
       list.forEach(function (r) { unis[r.uni] = true; });
@@ -901,10 +911,9 @@
         var nm = r.path ? '<a href="' + esc(r.path) + '">' + esc(r.name) + '</a>' : esc(r.name);
         return '<tr><th scope="row">' + nm + '</th>' + (r.list ? '<td><strong>' + ord(r.list) + ' list</strong></td><td>' + pct(r.closing) + ' · <a href="' + esc(d.s[r.list - 1]) + '" rel="noopener" target="_blank">uhs.edu.pk</a></td>' : '<td>Not reached</td><td>' + r.short.toFixed(2) + ' short of the last list (' + pct(r.closing) + ')</td>') + '</tr>';
       }).join('');
-      out.innerHTML = '<p class="am-result-main">With <strong>' + pct(agg) + '</strong> you would have reached <strong>' + got + ' of ' + rows.length + '</strong> public colleges in the ' + d.y + '-' + String(d.y + 1).slice(2) + ' lists.' + (got ? '' : ' Private MBBS, BDS and NUMS close lower: <a href="/predictor/?agg=' + agg + '&amp;uni=UHS%20Punjab">check them in the predictor</a>.') + '</p>' +
+      out.innerHTML = '<p class="am-result-main">With <strong>' + pct(agg) + '</strong> you would have reached <strong>' + got + ' of ' + rows.length + '</strong> public colleges in the ' + d.y + '-' + String(d.y + 1).slice(2) + ' lists.' + (got ? '' : ' Private MBBS, BDS and NUMS close lower: <a href="/predictor/#agg=' + agg + '&amp;uni=UHS%20Punjab">check them in the predictor</a>.') + '</p>' +
         '<div class="am-table-wrap am-fit"><table class="am-table"><caption>' + esc(d.p + ' ' + d.y + ', open merit: first of ' + d.n + ' UHS selection lists that reached ' + pct(agg)) + '</caption><thead><tr><th scope="col">College</th><th scope="col">First list that reached you</th><th scope="col">Closing in that list</th></tr></thead><tbody>' + tr + '</tbody></table></div>';
       store.set('am:listwhen', form.agg.value);
-      if (!quiet) setQuery({ agg: form.agg.value });
     }
     var qs = getQuery(), mdcat = store.get('am:calc:uhs');
     // A predictor link for another university (?uni=PU) is not an MDCAT aggregate.
@@ -945,7 +954,7 @@
             var fails = eligibility(it.f.elig, r.parts).filter(function (fl) { return it.map[fl.part] !== 'zero'; });
             cell = '<strong>' + pct(r.aggregate) + '</strong>';
             next = fails.length ? 'Below the minimum to apply (' + esc(fails[0].partLabel) + ' ' + esc(fails[0].min_pct) + '%)' :
-              it.pr ? '<a href="' + esc(d.pred + '?agg=' + r.aggregate.toFixed(2) + '&uni=' + encodeURIComponent(it.u)) + '">See your chances</a>' : '<a href="' + esc(it.url) + '">Open calculator</a>';
+              it.pr ? '<a href="' + esc(d.pred + '#agg=' + r.aggregate.toFixed(2) + '&uni=' + encodeURIComponent(it.u)) + '">See your chances</a>' : '<a href="' + esc(it.url) + '">Open calculator</a>';
           }
         }
         return '<tr><th scope="row">' + name + '</th><td>' + esc(it.f.label) + '</td><td>' + cell + '</td><td>' + next + '</td></tr>';
