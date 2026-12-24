@@ -42,7 +42,7 @@
         },
         {
           "q": "Can I tell if I will get admission?",
-          "a": "The merit predictor compares your aggregate with last season's official closing merit of each program at the university you pick and marks it Strong, Borderline or Unlikely. It is a guide, not a guarantee, and does not check eligibility, domicile or quota."
+          "a": "The merit predictor compares your aggregate with the newest official closing merit of each program at the university you pick and marks it Strong, Borderline or Unlikely. It is a guide, not a guarantee, and does not check eligibility, domicile or quota."
         },
         {
           "q": "Aggregate kaise nikalte hain?",
@@ -180,7 +180,7 @@
       "type": "trust",
       "template": "default",
       "published": "2026-10-31",
-      "updated": "2026-10-31"
+      "updated": "2026-12-25"
     },
     {
       "path": "/mdcat-aggregate-calculator/",
@@ -8521,12 +8521,12 @@
       "description": "Merit predictor: enter your aggregate and see which MBBS, BDS, PU, KU, UET, COMSATS, NUMS and ITU programs you could get, from official closing merits.",
       "h1": "Merit Predictor {season_year}: Which University Can You Get Into?",
       "crumb": "Merit predictor",
-      "subtitle": "Your aggregate against last season's official closing merits, {predict_count} programs",
+      "subtitle": "Your aggregate against each university's newest official closing merits, {predict_count} programs",
       "type": "content",
       "template": "calculator",
       "published": "2026-10-31",
       "updated": "2026-12-25",
-      "answer": "The merit predictor compares your aggregate with the closing merit of each program in the last completed admission (final list, open merit), one university at a time. Within a band of 1.5 points (UHS MBBS) to {band:uet} points (UET Lahore), set by how much each university's merit really moves, is Borderline; above it Strong, below it Unlikely. In 2025, public MBBS in Punjab closed at 93.51% to 94.87% and PUCIT Computer Science at 87.18%.",
+      "answer": "The merit predictor compares your aggregate with the closing merit of each program in the newest final list its university has published (open merit), one university at a time. Within a band of 1.5 points (UHS MBBS) to {band:uet} points (UET Lahore), set by how much each university's merit really moves, is Borderline; above it Strong, below it Unlikely. In 2025, public MBBS in Punjab closed at 93.51% to 94.87% and PUCIT Computer Science at 87.18%.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content_file": "predictor.html",
       "faq": [
@@ -8536,7 +8536,7 @@
         },
         {
           "q": "How accurate is the merit predictor?",
-          "a": "It is a guide based on official closing merits of the last completed admission. Merit rises or falls every year, by about a point for UHS MBBS and by {band:pu} to {band:uet} points at PU and UET Lahore, so results within that university's band are marked Borderline. It compares merit only: it does not check your subjects, minimum marks, domicile, quota or seat category."
+          "a": "It is a guide based on the newest official closing merits each university has published; the year is on every row. Merit rises or falls every year, by about a point for UHS MBBS and by {band:pu} to {band:uet} points at PU and UET Lahore, so results within that university's band are marked Borderline. It compares merit only: it does not check your subjects, minimum marks, domicile, quota or seat category."
         },
         {
           "q": "Can I use my MDCAT aggregate for PU or UET?",
@@ -10980,7 +10980,7 @@
         "/guides/"
       ],
       "published": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-25",
       "path": "/guides/does-merit-go-up-every-year/",
       "keyword": "will merit go up this year",
       "title": "Does Merit Go Up Every Year? What Official Lists Show",

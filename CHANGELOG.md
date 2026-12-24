@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.69.0 (2026-12-25)
+
+Re-audit follow-up, approved by the owner:
+- Home "Next" line reads every UHS date (MBBS, BDS public / private / other-province quota), not only the MBBS column. The quota dates are now fields in data/calendar.json.
+- Chance lists say "newest published final closing merits" instead of "last completed admission", and flag rows two or more admissions old (UET Taxila and some PU rows, 2024).
+- MDCAT hub table: rows for the two new public colleges (Mianwali, Mandi Bahauddin), marked subject to PM&DC approval, no page of their own.
+
 ## 0.68.0 (2026-12-25)
 
 Batch D of the 25 Dec audit verification:

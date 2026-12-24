@@ -323,6 +323,14 @@
   // What a chance label does not cover (audit V-06), under every chance list.
   var LIMITS = '<p class="am-muted"><strong>Merit comparison only.</strong> It does not check your subjects, minimum marks, domicile, quota or seat category. Read the official admission notice before you apply.</p>';
 
+  // Rows two or more admissions old: the university has published nothing newer for them.
+  function oldNote(list, uni, year) {
+    var old = list.filter(function (r) { return r.year <= year; });
+    if (!old.length) return '';
+    var top = Math.max.apply(null, old.map(function (r) { return r.year; }));
+    return '<p class="am-muted"><strong>Older figures:</strong> ' + (old.length === list.length ? 'all programs below use ' : old.length + ' of the ' + list.length + ' programs below use ') + top + (old.some(function (r) { return r.year < top; }) ? ' or older' : '') + ' closing merits, the newest we have from ' + esc(uni) + ' for them. Treat them as a rough guide.</p>';
+  }
+
   // tail: 'none' (no merit rows to list), 'all' (list removed) or 'some' (matching programs removed).
   function eligNotice(fails, tail) {
     return '<div class="am-answer am-elig" role="status">' + fails.map(function (f) {
@@ -438,7 +446,7 @@
       if (blocked) {
         // Not eligible anywhere: aggregate and breakdown stay, the "Where can you get in?" list goes.
       } else if (fRows.length) {
-        html += '<h2>Where can you get in?</h2><p class="am-muted">Compared with the ' + esc(cfg.uni) + ' closing merits of the last completed admission (open merit, ' + esc(cfg.listName) + '; the year is shown on each row)' + (cfg.nowNote ? '. ' + esc(cfg.nowNote) : '') + '. Borderline = within ±' + cfg.band + ' of the closing aggregate. <a href="' + esc(cfg.meritUrl || '#') + '">Full merit list</a>.</p>' +
+        html += '<h2>Where can you get in?</h2><p class="am-muted">Compared with the ' + esc(cfg.uni) + ' newest published final closing merits (open merit, ' + esc(cfg.listName) + '; the year is shown on each row)' + (cfg.nowNote ? '. ' + esc(cfg.nowNote) : '') + '. Borderline = within ±' + cfg.band + ' of the closing aggregate. <a href="' + esc(cfg.meritUrl || '#') + '">Full merit list</a>.</p>' + oldNote(list, cfg.uni, cfg.oldYear) +
           (f.rows ? '<p class="am-muted">' + esc(f.rows.note) + '</p>' : '') + chanceList(list, 'No programs to compare yet.') + LIMITS;
       } else if (f.rows) {
         html += '<div class="am-answer"><p>' + esc(f.rows.note) + (cfg.meritUrl ? ' <a href="' + esc(cfg.meritUrl) + '">' + esc(cfg.uni) + ' merit list</a>.' : '') + '</p></div>';
@@ -596,7 +604,7 @@
           feeNote += '<p class="am-muted"><strong>Fee:</strong> ' + esc(cfg.fees[u].text) + ' <a href="' + esc(cfg.fees[u].url) + '" rel="noopener" target="_blank">Official prospectus</a></p>';
         }
       });
-      out.innerHTML = head + note + '<h2>Your merit chances' + (filter.uni ? ' at ' + esc(filter.uni) : '') + '</h2>' + ((cfg.nowNote || {})[filter.uni] ? '<p class="am-muted">' + esc(cfg.nowNote[filter.uni]) + '.</p>' : '') + chanceList(list, below.length ? 'No other programs match these filters.' : 'No programs match these filters yet.') + (list.length ? LIMITS : '') + feeNote + prefList(list, cfg.band, cfg.prefUrl) + share;
+      out.innerHTML = head + note + '<h2>Your merit chances' + (filter.uni ? ' at ' + esc(filter.uni) : '') + '</h2>' + ((cfg.nowNote || {})[filter.uni] ? '<p class="am-muted">' + esc(cfg.nowNote[filter.uni]) + '.</p>' : '') + oldNote(list, filter.uni, cfg.oldYear) + chanceList(list, below.length ? 'No other programs match these filters.' : 'No programs match these filters yet.') + (list.length ? LIMITS : '') + feeNote + prefList(list, cfg.band, cfg.prefUrl) + share;
     }
     form.addEventListener('submit', function (e) { e.preventDefault(); run(false); });
     if (saved) run(true);
@@ -832,8 +840,8 @@
     for (var i = 0; i < steps.length; i++) if (steps[i].e >= today) { next = steps[i]; break; }
     if (!next || !span) { p.hidden = true; return; }
     var days = Math.round((Date.parse(next.s) - Date.parse(today)) / 86400000);
-    var when = days <= 0 ? 'now' : days === 1 ? 'tomorrow' : 'in ' + days + ' days';
-    span.innerHTML = esc(next.t) + ', ' + esc(next.w) + ' (' + when + ').' + (next.g ? ' <a href="' + esc(next.g) + '">What to do now</a>' : '');
+    var when = days <= 0 ? (next.m ? 'today' : 'now') : days === 1 ? 'tomorrow' : 'in ' + days + ' days';
+    span.innerHTML = esc(next.t) + ', ' + esc(next.w) + ' (' + (next.m ? 'first date ' : '') + when + ').' + (next.g ? ' <a href="' + esc(next.g) + '">What to do now</a>' : '');
   });
 
   // ---------------------------------------------------------------- percentage calculator
@@ -1016,7 +1024,7 @@
     var sum = btn.getAttribute('data-sum');
     g.fillStyle = '#1a1a1a'; g.font = font(600, 44);
     if (sum) {
-      g.fillText('Compared with last year\'s closing merit:', W / 2, 760);
+      g.fillText('Compared with official closing merits:', W / 2, 760);
       g.font = font(700, 50); g.fillText(sum, W / 2, 840);
     }
     g.fillStyle = '#555'; g.font = font(400, 36);

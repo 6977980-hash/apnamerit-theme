@@ -11,6 +11,7 @@ Report: project files `apnamerit.com/audit/2026-12-25-chatgpt-verify/chatgpt-ver
 - On each new list: move `updated` in data/universities/<slug>.json to the date you added it; pages follow (`updated_from_data`), check.py fails otherwise.
 - University removed a document: add `"gone": "<date>"` (and `"archive"`) to its entry in data/sources.json.
 - UHS BDS 2026-27: apply until 14 Jan 2027 (public), 15 Jan (private); 1st list 27 Jan.
+- v0.69.0: home "Next" line reads every MBBS/BDS date key of calendar.json steps (extra keys such as "BDS (other-province quota)" show there, not in the schedule table). Chance lists flag rows two or more admissions old (`oldYear`). Hub table lists new colleges without a final list. Mianwali / Mandi Bahauddin pages wait for PM&DC listing or the 2026-27 final list; KU title stays 2026 (GSC).
 - Open: UET ADP Fall 2026 has a 3rd list on the UET portal (site shows the 1st); KU Hafiz can still pass 100% (kept, audit TL-01).
 
 ## AdSense "Low value content" P0 (v0.59.0, 2026-12-11)

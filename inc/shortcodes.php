@@ -496,7 +496,7 @@ function am_sc_calculator( $atts ): string {
 		array(
 			'id'          => $id,
 			'name'        => $short . ' Aggregate Calculator',
-			'description' => 'Calculates the ' . $short . ' admission aggregate from the official formula and compares it with last year\'s closing merits.',
+			'description' => 'Calculates the ' . $short . ' admission aggregate from the official formula and compares it with the newest official closing merits.',
 		)
 	);
 
@@ -540,6 +540,7 @@ function am_sc_calculator( $atts ): string {
 		'band'     => am_uni_band( $uni ),
 		'listName' => lcfirst( am_list_label( (string) ( $uni['defaults']['list'] ?? 'Final' ) ) ),
 		'nowNote'  => $prows ? am_season_now_note( $uni ) : '',
+		'oldYear'  => (int) am_site( 'season_year' ) - 2,
 		'meritUrl' => ! empty( $uni['meritlist_path'] ) ? home_url( (string) $uni['meritlist_path'] ) : '',
 		'url'      => (string) apply_filters( 'am_calc_url', home_url( am_request_path() ), $uni ),
 		'share'    => (string) am_site( 'share.whatsapp' ),
@@ -954,7 +955,7 @@ function am_sc_predictor( $atts ): string {
 		array(
 			'id'          => 'predictor',
 			'name'        => 'Admission Chance Predictor',
-			'description' => 'Compares your aggregate with the final-list, open-merit closing aggregate of each program in the last completed admission, one university at a time.',
+			'description' => 'Compares your aggregate with the final-list, open-merit closing aggregate of each program in the newest final list its university has published, one university at a time.',
 		)
 	);
 	$select = function ( string $key, string $label, array $opts ): string {
@@ -990,6 +991,7 @@ function am_sc_predictor( $atts ): string {
 				'prefUrl' => am_find_page( '/guides/uhs-college-preference-order/' ) ? home_url( '/guides/uhs-college-preference-order/' ) : '',
 				'fees'    => am_predictor_fees(),
 				'nowNote' => (object) $notes,
+				'oldYear' => (int) am_site( 'season_year' ) - 2,
 			)
 		)
 		. '</form>';

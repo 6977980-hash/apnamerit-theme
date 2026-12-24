@@ -303,6 +303,16 @@ function am_college_index_table( array $uni, array $all, array $finals, int $new
 	foreach ( $all as $campus => $r ) {
 		$nowl = $now[ 'MBBS (public)|' . $campus ][1] ?? $nowl;
 	}
+	// Colleges that opened this season have no final list yet: they get a row, not a page.
+	$fresh = array();
+	foreach ( $now as $k => $n ) {
+		$campus = str_starts_with( $k, 'MBBS (public)|' ) ? substr( $k, 14 ) : '';
+		if ( '' !== $campus && ! isset( $all[ $campus ] ) ) {
+			$fresh[ $campus ] = $n[0];
+		}
+	}
+	arsort( $fresh );
+	$seats = (array) ( $uni['seats']['mbbs'] ?? array() );
 	$rows = '';
 	foreach ( $all as $campus => $r ) {
 		$m    = (array) ( $uni['colleges'][ $campus ] ?? array() );
@@ -315,6 +325,9 @@ function am_college_index_table( array $uni, array $all, array $finals, int $new
 			. esc_html( isset( $first[ $campus ] ) ? am_pct( $first[ $campus ]['closing'] ) : '–' ) . '</td><td>'
 			. esc_html( isset( $prev[ $campus ] ) ? am_pct( $prev[ $campus ]['closing'] ) : '–' ) . '</td><td>'
 			. esc_html( ! empty( $r['position'] ) ? number_format( (int) $r['position'] ) : '–' ) . '</td></tr>';
+	}
+	foreach ( $fresh as $campus => $c ) {
+		$rows .= '<tr><th scope="row">' . esc_html( $campus ) . '<br><small>New' . ( ! empty( $seats[ $campus ]['pending_pmdc'] ) ? '; subject to PM&amp;DC approval' : '' ) . '</small></th><td>–</td><td>' . esc_html( am_pct( $c ) ) . '</td><td>–</td><td>–</td><td>–</td></tr>';
 	}
 	return '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( 'Punjab public MBBS colleges: open-merit closing merit ' . $new . ' (UHS)' ) . '</caption><thead><tr><th scope="col">College</th><th scope="col">' . esc_html( 'Final ' . $new ) . '</th>' . ( '' !== $nowl ? '<th scope="col">' . esc_html( ucfirst( $nowl ) ) . '</th>' : '' ) . '<th scope="col">' . esc_html( '1st list ' . $new ) . '</th><th scope="col">' . esc_html( 'Final ' . ( $new - 1 ) ) . '</th><th scope="col">Closing position</th></tr></thead><tbody>' . $rows . '</tbody></table></div>';
 }

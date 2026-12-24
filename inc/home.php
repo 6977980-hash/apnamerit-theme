@@ -86,20 +86,42 @@ function am_home_next(): string {
 	$season = (array) ( am_data( 'calendar' )['seasons']['uhs'] ?? array() );
 	$steps  = array();
 	foreach ( (array) ( $season['steps'] ?? array() ) as $st ) {
-		$d = (string) ( $st['MBBS'] ?? '' );
 		// Steps for every applicant only: the disability medical board is for a few students.
-		if ( ! preg_match( '/^\d{4}-\d{2}-\d{2}(\/\d{4}-\d{2}-\d{2})?$/', $d ) || ( empty( $st['guide'] ) && ! preg_match( '/classes/i', (string) $st['step'] ) ) ) {
+		if ( empty( $st['guide'] ) && ! preg_match( '/classes/i', (string) $st['step'] ) ) {
 			continue;
 		}
-		$p       = explode( '/', $d );
-		$steps[] = array(
-			's' => $p[0],
-			'e' => $p[1] ?? $p[0],
-			't' => 'UHS MBBS: ' . (string) $st['step'],
-			'w' => am_season_date( $d ),
+		$base = array(
+			't' => (string) $st['step'],
 			'g' => ! empty( $st['guide'] ) ? home_url( (string) $st['guide'] ) : '',
 		);
+		// Every date key of the step: "MBBS", "BDS" (public), "BDS (private)", "BDS (other-province quota)".
+		$bds = array();
+		foreach ( $st as $k => $d ) {
+			if ( ! is_string( $d ) || ! preg_match( '/^(MBBS|BDS)\b/', (string) $k, $m ) || ! preg_match( '/^\d{4}-\d{2}-\d{2}(\/\d{4}-\d{2}-\d{2})?$/', $d ) ) {
+				continue;
+			}
+			$p = explode( '/', $d );
+			if ( 'MBBS' === $m[1] ) {
+				$steps[] = array( 's' => $p[0], 'e' => $p[1] ?? $p[0], 'w' => am_season_date( $d ), 't' => 'UHS MBBS: ' . $base['t'] ) + $base;
+			} else {
+				$bds[] = array( $p[0], $p[1] ?? $p[0], $d, preg_match( '/\((.+)\)/', (string) $k, $q ) ? $q[1] : 'public' );
+			}
+		}
+		// One BDS line per step with the dates still ahead: the first date goes once it has passed.
+		usort( $bds, fn( $a, $b ) => strcmp( $a[1], $b[1] ) );
+		foreach ( array_keys( $bds ) as $i ) {
+			$left = array_slice( $bds, $i );
+			$last    = count( $left ) - 1;
+			$steps[] = array(
+				's' => $left[0][0],
+				'e' => $left[0][1],
+				'w' => implode( ', ', array_map( fn( $x, $j ) => ( $j < $last ? preg_replace( '/ \d{4}$/', '', am_season_date( $x[2] ) ) : am_season_date( $x[2] ) ) . ( count( $bds ) > 1 ? ' (' . $x[3] . ')' : '' ), $left, array_keys( $left ) ) ),
+				't' => 'UHS BDS: ' . $base['t'],
+				'm' => count( $left ) > 1 ? 1 : 0,
+			) + $base;
+		}
 	}
+	usort( $steps, fn( $a, $b ) => strcmp( $a['e'], $b['e'] ) ); // PHP 8 sorts are stable: schedule order on equal dates.
 	$today = gmdate( 'Y-m-d', time() + 5 * HOUR_IN_SECONDS );
 	$next  = null;
 	foreach ( $steps as $st ) {
@@ -112,7 +134,11 @@ function am_home_next(): string {
 		return '';
 	}
 	$page = (string) ( $season['page'] ?? '' );
-	return '<p class="am-hero-next" data-am-steps="' . esc_attr( (string) wp_json_encode( $steps ) ) . '"' . ( $page ? ' data-am-all="' . esc_url( home_url( $page ) ) . '"' : '' ) . '><strong>Next:</strong> <span>' . esc_html( $next['t'] . ', ' . $next['w'] ) . '.'
+	// Same words as am.js, so the line keeps its height when the script refreshes it.
+	$days = (int) round( ( strtotime( $next['s'] . ' UTC' ) - strtotime( $today . ' UTC' ) ) / DAY_IN_SECONDS );
+	$many = ! empty( $next['m'] );
+	$when = ( $many ? 'first date ' : '' ) . ( $days <= 0 ? ( $many ? 'today' : 'now' ) : ( 1 === $days ? 'tomorrow' : 'in ' . $days . ' days' ) );
+	return '<p class="am-hero-next" data-am-steps="' . esc_attr( (string) wp_json_encode( $steps ) ) . '"' . ( $page ? ' data-am-all="' . esc_url( home_url( $page ) ) . '"' : '' ) . '><strong>Next:</strong> <span>' . esc_html( $next['t'] . ', ' . $next['w'] . ' (' . $when . ')' ) . '.'
 		. ( $next['g'] ? ' <a href="' . esc_url( $next['g'] ) . '">What to do now</a>' : '' ) . '</span>'
 		. ( $page ? ' <a href="' . esc_url( home_url( $page ) ) . '">All dates</a>' : '' ) . '</p>';
 }
@@ -128,7 +154,7 @@ function am_home_chances(): string {
 			$opts .= '<option>' . esc_html( (string) $uni['short'] ) . '</option>';
 		}
 	}
-	return '<section class="am-band am-chances"><div><h2>Already know your aggregate?</h2><p>Pick the university whose formula gave it and see every program there, marked Strong, Borderline or Unlikely against last year\'s closing merit.</p></div>'
+	return '<section class="am-band am-chances"><div><h2>Already know your aggregate?</h2><p>Pick the university whose formula gave it and see every program there, marked Strong, Borderline or Unlikely against its newest official closing merit.</p></div>'
 		. '<form action="' . esc_url( home_url( '/predictor/' ) ) . '" method="get" class="am-chances-form">'
 		. '<div class="am-field"><label for="am-home-agg">Your aggregate (%)</label><input id="am-home-agg" name="agg" type="number" inputmode="decimal" min="1" max="100" step="any" required placeholder="e.g. 88.5"></div>'
 		. '<div class="am-field"><label for="am-home-uni">University</label><select id="am-home-uni" name="uni" required>' . $opts . '</select></div>'
@@ -155,7 +181,7 @@ function am_home_top(): string {
 			. ( isset( $now[ $top['program'] . '|' . ( $top['campus'] ?? '' ) ] ) ? '<small>' . esc_html( $now[ $top['program'] . '|' . $top['campus'] ][1] . ' so far: ' . am_pct( $now[ $top['program'] . '|' . $top['campus'] ][0] ) ) . '</small>' : '' )
 			. '<span class="am-stat-more">' . count( $cur ) . ' programs →</span></a>';
 	}
-	return $cards ? '<section><h2>Highest closing merit at each university</h2><div class="am-grid am-grid--4">' . $cards . '</div><p class="am-muted">Highest open-merit closing aggregate in the list named on each card (the last completed admission we have). Each university has its own formula, so do not compare the cards with each other. Tap a card for the full table. <a href="' . esc_url( home_url( '/merit-list/' ) ) . '">All merit lists</a>.</p></section>' : '';
+	return $cards ? '<section><h2>Highest closing merit at each university</h2><div class="am-grid am-grid--4">' . $cards . '</div><p class="am-muted">Highest open-merit closing aggregate in the list named on each card (the newest final list each university has published). Each university has its own formula, so do not compare the cards with each other. Tap a card for the full table. <a href="' . esc_url( home_url( '/merit-list/' ) ) . '">All merit lists</a>.</p></section>' : '';
 }
 
 /** GSC audit 2026-12-01: one line of links to every Punjab government medical college page (crawl path). */
