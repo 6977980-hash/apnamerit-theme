@@ -2,6 +2,17 @@
 
 
 
+## 25 Dec audit verification, batches A-D (v0.65.0 to v0.68.0, 2026-12-25)
+
+Report: project files `apnamerit.com/audit/2026-12-25-chatgpt-verify/chatgpt-verify-report-2026-12-25.md`. Owner approved A-D (not E: Mianwali / Mandi Bahauddin pages, www redirect hop).
+- Marks never go into a `?` address: `am_marks_guard()` in inc/analytics.php runs before GTM/AdSense; share links use `#`. Keep it first in wp_head.
+- PU default formula = 75% academic + 25% test; formula `rows` {match, exclude, field, note} says which programs a formula ranks; `exempt: true` = never compared.
+- Predictor needs a university. Running season (UHS 2026-27) prints next to the last final list by itself from list_trail / private_trail (`am_season_now`).
+- On each new list: move `updated` in data/universities/<slug>.json to the date you added it; pages follow (`updated_from_data`), check.py fails otherwise.
+- University removed a document: add `"gone": "<date>"` (and `"archive"`) to its entry in data/sources.json.
+- UHS BDS 2026-27: apply until 14 Jan 2027 (public), 15 Jan (private); 1st list 27 Jan.
+- Open: UET ADP Fall 2026 has a 3rd list on the UET portal (site shows the 1st); KU Hafiz can still pass 100% (kept, audit TL-01).
+
 ## AdSense "Low value content" P0 (v0.59.0, 2026-12-11)
 
 AdSense review 10 Dec: Needs attention, Low value content. Diagnosis: /mnt/project-files/apnamerit.com/adsense/adsense-low-value-content-2026-12-11.md. Owner picked P0+P1+P2.
