@@ -2,6 +2,12 @@
   "_note": "Student-facing change log (idea 5, 2026-11-01). One entry per new official list parsed, new page or date change: date YYYY-MM-DD, title (<= 110 chars), text (one sentence), url (site path or https). Rendered by [am_updates] on /updates/ and as RSS at /updates/feed/. The owner posts each entry on the WhatsApp Channel (site.json social.whatsapp_channel). Add the newest entry anywhere; the page sorts by date.",
   "updates": [
     {
+      "date": "2026-12-22",
+      "title": "NUMS 7th MBBS selection list 2026-27: six of eight colleges now close below 86.4%",
+      "text": "Open merit closed from 88.24% (CMH Multan) to 85.24% (KIMS Karachi); Kharian, QIMS, Wah, HITEC and KIMS fell by 2 to 2.6 points since the 3rd list of 8 December.",
+      "url": "/nums-merit-list/"
+    },
+    {
       "date": "2026-12-25",
       "title": "UHS extends BDS applications 2026-27: public colleges to 14 January, private to 15 January",
       "text": "The UHS notice of 24 December moves the public BDS closing date from 30 December to 14 January 2027 (other-province quota 12 January), the provisional merit to 22 January and the first selection list to 27 January.",

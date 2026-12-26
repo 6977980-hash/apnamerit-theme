@@ -361,11 +361,12 @@ function am_sc_mdcat_needed( $atts ): string {
 	$atts  = shortcode_atts( array( 'uni' => 'uhs', 'list' => '' ), (array) $atts, 'am_mdcat_needed' );
 	$uni   = am_uni( am_uni_attr( $atts ) );
 	$first = 'first' === $atts['list'];
+	$new   = 'newest' === $atts['list']; // newest list of the running season, from list_trail / private_trail
 	$marks = array( 900, 1000, 1050 );
 	$rows  = '';
 	$year  = 0;
 	foreach ( array( 'MBBS (public)' => 55, 'BDS (public)' => 50, 'MBBS (private)' => 55, 'BDS (private)' => 50 ) as $prog => $min ) {
-		$all = $first ? am_pcollege_first( $uni, $prog ) : am_pcollege_newest( $uni, $prog );
+		$all = $new ? am_trail_newest( $uni, $prog ) : ( $first ? am_pcollege_first( $uni, $prog ) : am_pcollege_newest( $uni, $prog ) );
 		if ( ! $all ) {
 			continue;
 		}
@@ -379,7 +380,7 @@ function am_sc_mdcat_needed( $atts ): string {
 				$need   = am_college_mdcat_needed( $uni, (float) $r['closing'], (float) $m );
 				$cells .= '<td>' . esc_html( ! $need ? 'not reachable' : ( $need < $floor ? $floor . ' (pass mark)' : (string) $need ) ) . '</td>';
 			}
-			$rows .= '<tr><th scope="row">' . esc_html( $prog . ', ' . strtolower( $which ) ) . '<small>' . esc_html( $campus . ', ' . am_pct( $r['closing'] ) ) . '</small></th>' . $cells . '</tr>';
+			$rows .= '<tr><th scope="row">' . esc_html( $prog . ', ' . strtolower( $which ) . ( $new ? ', ' . am_ordinal( (int) $r['list_no'] ) . ' list' : '' ) ) . '<small>' . esc_html( $campus . ', ' . am_pct( $r['closing'] ) ) . '</small></th>' . $cells . '</tr>';
 		}
 	}
 	if ( '' === $rows ) {
@@ -389,9 +390,37 @@ function am_sc_mdcat_needed( $atts ): string {
 	foreach ( $marks as $m ) {
 		$head .= '<th scope="col">' . esc_html( 'FSc and Matric ' . $m . '/1100' ) . '</th>';
 	}
-	$cap = $first
+	$cap = $new
+		? 'MDCAT score out of 180 that reached the newest ' . $year . '-' . substr( (string) ( $year + 1 ), 2 ) . ' selection list closing merit (UHS Punjab, open merit)'
+		: ( $first
 		? 'MDCAT score out of 180 that reached the ' . $year . ' 1st selection list closing merit (UHS Punjab, open merit)'
-		: 'MDCAT score out of 180 that reached the ' . $year . ' closing merit (UHS Punjab, open merit, last list of each sector)';
+		: 'MDCAT score out of 180 that reached the ' . $year . ' closing merit (UHS Punjab, open merit, last list of each sector)' );
 	return '<div class="am-table-wrap"><table class="am-table"><caption>' . esc_html( $cap ) . '</caption><thead><tr><th scope="col">Sector and college</th>' . $head . '</tr></thead><tbody>' . $rows . '</tbody></table></div>';
+}
+
+/** Open-merit rows of the newest list of the newest trail season of a program, by campus, highest first. */
+function am_trail_newest( array $uni, string $program ): array {
+	$out  = array();
+	$best = array( 0, 0 );
+	foreach ( array_merge( (array) ( $uni['list_trail'] ?? array() ), (array) ( $uni['private_trail'] ?? array() ) ) as $t ) {
+		if ( ! is_array( $t ) || ( $t['program'] ?? '' ) !== $program || ! is_numeric( $t['closing'] ?? null ) ) {
+			continue;
+		}
+		$k = array( (int) $t['year'], (int) $t['list_no'] );
+		if ( ( $k <=> $best ) > 0 ) {
+			$best = $k;
+			$out  = array();
+		}
+		if ( $k === $best ) {
+			$out[ (string) $t['campus'] ] = $t;
+		}
+	}
+	// A program whose running season has no list yet (BDS until January) is left out, not mixed in from last year.
+	$season = max( array( 0, ...array_map( fn( $t ) => (int) ( $t['year'] ?? 0 ), (array) ( $uni['list_trail'] ?? array() ) ) ) );
+	if ( $best[0] < $season ) {
+		return array();
+	}
+	uasort( $out, fn( $a, $b ) => $b['closing'] <=> $a['closing'] );
+	return $out;
 }
 add_action( 'init', fn() => add_shortcode( 'am_mdcat_needed', 'am_sc_mdcat_needed' ) );

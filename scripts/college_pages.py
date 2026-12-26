@@ -299,11 +299,12 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
                     "a": f"{ordinal(i + 1)} of {n} {us} private MBBS colleges by {year} closing merit" + (f", between {' and '.join(nb)}." if len(nb) == 2 else f", next to {nb[0]}." if nb else ".")})
         bds = meta.get("bds_campus")
         if bds:
-            b = sorted([p for p in uni["merit"] if p["campus"] == bds and p["category"] == "Open merit"], key=lambda p: (p["year"], p["list"]))
+            b = sorted([p for p in uni["merit"] if p["program"].startswith("BDS") and p["campus"] == bds and p["category"] == "Open merit"], key=lambda p: (p["year"], p["list"]))
             if nums:
-                bn = [p for p in b if p["year"] == year]
-                if bn:
-                    faq.append({"q": f"What was the BDS merit at {s}?", "a": f"{pct(bn[-1]['closing'])} in NUMS's newest {sess} BDS list ({bds})."})
+                bn = [p for p in b if p["list"] not in ("1st", "1st list")]
+                if bn:  # BDS lists come out weeks after MBBS: name the BDS list's own session
+                    by = bn[-1]["year"]
+                    faq.append({"q": f"What was the BDS merit at {s}?", "a": f"{pct(bn[-1]['closing'])} in NUMS's newest {by}-{str(by + 1)[2:]} BDS list ({bds})."})
             else:
                 b1 = next((p for p in b if p["year"] == year and p["list"] == "1st"), None)
                 bl = next((p for p in b if p["year"] == year and p["list"] != "1st"), None)
@@ -328,10 +329,10 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
             alt = [". Every list and rank."] if len(desc_head) + len(first) > 155 else []
         desc = fit(desc_head, [first] + alt + [" Official data.", " Updated."])
         if nums:
-            sources = [{"label": f"NUMS newest {sess} MBBS selection list, {s}", "url": r["source_url"], "fetched": "2026-11-12"}]
+            sources = [{"label": f"NUMS newest {sess} MBBS selection list, {s}", "url": r["source_url"], "fetched": uni["updated"]}]
             if z is not None:
                 sources.append({"label": f"NUMS last {year - 1}-{str(year)[2:]} MBBS selection list, {s}", "url": prev["source_url"].replace("http://", "https://", 1), "fetched": "2026-11-01"})
-            sources.append({"label": f"NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session {sess}",
+            sources.append({"label": f"NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
                             "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26", "fetched": "2026-10-31"})
             parents, hub = ["/nums-merit-list/"], "/nums-merit-list/"
         else:
@@ -474,6 +475,23 @@ def hub_descriptions(uhs: dict) -> dict[str, str]:
     return out
 
 
+def private_hub_answer(uhs: dict) -> str:
+    """GSC audit 2026-12-26: searchers of the private hub type the new session, so its answer block
+    leads with the newest list; the last final list follows. Generated, so a new list needs no edit."""
+    rows = [t for t in uhs["private_trail"] if t["program"] == "MBBS (private)"]
+    y, k = max((t["year"], t["list_no"]) for t in rows)
+    r = sorted((t for t in rows if (t["year"], t["list_no"]) == (y, k)), key=lambda t: -t["closing"])
+    fin = [m for m in uhs["merit"] if m["program"] == "MBBS (private)" and m["category"] == "Open merit" and m["list"] != "1st"]
+    fy = max(m["year"] for m in fin)
+    f = sorted((m for m in fin if m["year"] == fy), key=lambda m: -m["closing"])
+    low = sum(1 for t in r if t["closing"] <= 80)
+    a = (f"In the newest {y}-{str(y + 1)[2:]} UHS private MBBS list (the {ordinal(k)}, open merit), {r[0]['campus']} closed highest at {pct(r[0]['closing'])} "
+         f"and {re.sub(r' [(].*[)]', '', r[-1]['campus'])} lowest at {pct(r[-1]['closing'])}; {low} of {len(r)} colleges closed at or below 80%.")
+    if y > fy:
+        a += f" The final {fy}-{str(fy + 1)[2:]} list ran from {pct(f[0]['closing'])} to {pct(f[-1]['closing'])}."
+    return a
+
+
 def main() -> int:
     uhs = json.loads(UHS.read_text(encoding="utf-8"))
     data = json.loads(PAGES.read_text(encoding="utf-8"))
@@ -504,8 +522,9 @@ def main() -> int:
             p["trust_label"] = "Figures from official NUMS lists"
     have = [p for p in pages if p.get("college")]
     hubs = hub_descriptions(uhs)
+    private = private_hub_answer(uhs)
     if "--check" in sys.argv:
-        if have != want or any(p.get("description") != hubs[p["path"]] for p in pages if p.get("path") in hubs):
+        if have != want or any(p.get("answer") != private for p in pages if p.get("path") == "/mdcat-merit-list/private/") or any(p.get("description") != hubs[p["path"]] for p in pages if p.get("path") in hubs):
             print("college pages in data/pages.json differ from data/universities/uhs.json: run python3 scripts/college_pages.py")
             return 1
         return 0
@@ -513,6 +532,9 @@ def main() -> int:
     for p in rest:
         if p.get("path") in hubs:
             p["description"] = hubs[p["path"]]
+        if p.get("path") == "/mdcat-merit-list/private/":
+            p["answer"] = private
+            p["answer_source"] = max((t for t in uhs["private_trail"] if t["program"] == "MBBS (private)"), key=lambda t: (t["year"], t["list_no"]))["source_url"]
     at = next(i for i, p in enumerate(rest) if p.get("path") == PREFIX) + 1
     data["pages"] = rest[:at] + want + rest[at:]
     PAGES.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
