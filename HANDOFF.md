@@ -2,14 +2,6 @@
 
 
 
-## GSC audit #5 fixes (v0.71.0, 2026-12-27)
-
-Report: project files `apnamerit.com/gsc/gsc-audit-2026-12-26.md`. Owner picked P0 + P1.
-- New NUMS list: numspak.edu.pk opens only in the owner's Chrome, and lists 5+ are Google Drive previews with download off: read each college's last row on screen, never store names. Update the "Latest published" rows and `updated` in nums.json, content/nums-merit-list.html, the calculator and NUMS vs UHS texts, the 8 NUMS texts in college_profiles.json, updates.json; then run `scripts/college_pages.py`.
-- After 14/15 January 2027: take "BDS Last Date 14 Jan" out of the /uhs-mbbs-admission/ title and refresh both BDS descriptions (then again with the BDS 1st list, 27 January).
-- New UHS MBBS list: the private hub answer and the "newest" MDCAT table follow the data; the sentences around that table in content/guide-mdcat-marks-needed.html and its FAQ need a hand edit.
-- Next GSC recheck about 8 January.
-
 ## 25 Dec audit verification, batches A-D (v0.65.0 to v0.68.0, 2026-12-25)
 
 Report: project files `apnamerit.com/audit/2026-12-25-chatgpt-verify/chatgpt-verify-report-2026-12-25.md`. Owner approved A-D (not E: Mianwali / Mandi Bahauddin pages, www redirect hop).

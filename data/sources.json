@@ -128,11 +128,6 @@
    "field": "medical",
    "documents": [
     {
-     "label": "Merit lists, MBBS open merit, session 2026-27 (seventh selection list, 22 Dec 2026)",
-     "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
-     "fetched": "2026-12-27"
-    },
-    {
      "label": "Merit lists, private-sector affiliated medical colleges, MBBS open merit, session 2025-26 (sixth selection list, 27 Jan 2026)",
      "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
      "fetched": "2026-10-31"
