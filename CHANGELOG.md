@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.71.0 (2026-12-27)
+
+GSC audit #5, P0 + P1 (approved by the owner):
+- NUMS: 7th MBBS selection list of 22 December 2026 replaces the 3rd list as the newest 2026-27 list on the hub, the 8 college pages, the predictor, the calculator page and the NUMS vs UHS guide.
+- NUMS college pages: the BDS answer names the BDS list's own session (CMH Lahore showed its MBBS figure as BDS 2026-27).
+- UHS admission title and description lead with the BDS last date; BDS hub title names the 2025 closing merit and the 2026-27 dates.
+- MDCAT marks guide: `[am_mdcat_needed list="newest"]` shows the newest lists of the running season instead of the 1st lists.
+- Private MBBS: the trend guide is titled as a comparison and links to the merit list first; the private hub's answer block is generated from the newest list.
+
 ## 0.70.0 (2026-12-25)
 
 Saved-aggregate bypass (re-audit, approved by the owner):

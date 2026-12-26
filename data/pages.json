@@ -4507,7 +4507,7 @@
       "path": "/nums-merit-list/cmh-multan/",
       "keyword": "cmh multan merit list",
       "title": "CMH Multan Merit List {year:nums}: MBBS Closing Merit",
-      "description": "CMH Multan merit list 2026-27: MBBS closed at 88.75% in the newest NUMS list, 86.54% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
+      "description": "CMH Multan merit list 2026-27: MBBS closed at 88.24% in the newest NUMS list, 86.54% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
       "h1": "CMH Multan Institute of Medical Sciences, Multan Cantt Merit List {year:nums}",
       "crumb": "CMH Multan merit",
       "parents": [
@@ -4518,25 +4518,29 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "cmh-multan",
-      "answer": "CMH Multan Institute of Medical Sciences, Multan Cantt closed at 88.75% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 86.54% in 2025-26. It had the highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "CMH Multan Institute of Medical Sciences, Multan Cantt closed at 88.24% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 86.54% in 2025-26. It had the highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content": "[am_pcollege uni=\"nums\" college=\"cmh-multan\"]",
       "faq": [
         {
           "q": "What was the CMH Multan merit in 2026-27?",
-          "a": "88.75% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for CMH Multan."
+          "a": "88.24% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for CMH Multan."
         },
         {
           "q": "What was the CMH Multan merit in 2025-26?",
-          "a": "86.54% in the last NUMS selection list of session 2025-26, so 2026-27 closed 2.21 points higher."
+          "a": "86.54% in the last NUMS selection list of session 2025-26, so 2026-27 closed 1.70 points higher."
         },
         {
           "q": "How many NUMS MDCAT marks are needed for CMH Multan?",
-          "a": "With 1000/1100 in both FSc and Matric, about 174/200 in NUMS MDCAT reaches 88.75%, the 2026 closing merit. With 900/1100 in both, about 192/200."
+          "a": "With 1000/1100 in both FSc and Matric, about 172/200 in NUMS MDCAT reaches 88.24%, the 2026 closing merit. With 900/1100 in both, about 190/200."
         },
         {
           "q": "Where does CMH Multan rank among private medical colleges?",
-          "a": "1st of 8 NUMS private MBBS colleges by 2026 closing merit, next to QIMS Quetta (88.31%)."
+          "a": "1st of 8 NUMS private MBBS colleges by 2026 closing merit, next to CMH Lahore (88.02%)."
+        },
+        {
+          "q": "What was the BDS merit at CMH Multan?",
+          "a": "84.88% in NUMS's newest 2025-26 BDS list (CIMS Dental Section, Multan)."
         },
         {
           "q": "Does CMH Multan admit through UHS?",
@@ -4545,16 +4549,16 @@
         {
           "q": "CMH Multan ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "NUMS ki newest 2026-27 list mein CMH Multan ka MBBS open merit 88.75% par close hua; 2025-26 mein 86.54% tha."
+          "a": "NUMS ki newest 2026-27 list mein CMH Multan ka MBBS open merit 88.24% par close hua; 2025-26 mein 86.54% tha."
         }
       ],
-      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 174/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 172/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "CMH Multan ke liye NUMS MDCAT mein kitne number chahiye?",
       "sources": [
         {
           "label": "NUMS newest 2026-27 MBBS selection list, CMH Multan",
-          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
-          "fetched": "2026-11-12"
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS last 2025-26 MBBS selection list, CMH Multan",
@@ -4562,7 +4566,7 @@
           "fetched": "2026-11-01"
         },
         {
-          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
           "fetched": "2026-10-31"
         },
@@ -4591,7 +4595,7 @@
       "path": "/nums-merit-list/cmh-kharian/",
       "keyword": "cmh kharian merit list",
       "title": "CMH Kharian Merit List {year:nums}: MBBS Closing Merit",
-      "description": "CMH Kharian merit list 2026-27: MBBS closed at 87.85% in the newest NUMS list, 84.48% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
+      "description": "CMH Kharian merit list 2026-27: MBBS closed at 85.68% in the newest NUMS list, 84.48% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
       "h1": "CMH Kharian Medical College, Kharian Cantt Merit List {year:nums}",
       "crumb": "CMH Kharian merit",
       "parents": [
@@ -4602,25 +4606,25 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "cmh-kharian",
-      "answer": "CMH Kharian Medical College, Kharian Cantt closed at 87.85% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 84.48% in 2025-26. It had the 5th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "CMH Kharian Medical College, Kharian Cantt closed at 85.68% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 84.48% in 2025-26. It had the 5th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content": "[am_pcollege uni=\"nums\" college=\"cmh-kharian\"]",
       "faq": [
         {
           "q": "What was the CMH Kharian merit in 2026-27?",
-          "a": "87.85% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for CMH Kharian."
+          "a": "85.68% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for CMH Kharian."
         },
         {
           "q": "What was the CMH Kharian merit in 2025-26?",
-          "a": "84.48% in the last NUMS selection list of session 2025-26, so 2026-27 closed 3.37 points higher."
+          "a": "84.48% in the last NUMS selection list of session 2025-26, so 2026-27 closed 1.20 points higher."
         },
         {
           "q": "How many NUMS MDCAT marks are needed for CMH Kharian?",
-          "a": "With 1000/1100 in both FSc and Matric, about 170/200 in NUMS MDCAT reaches 87.85%, the 2026 closing merit. With 900/1100 in both, about 188/200."
+          "a": "With 1000/1100 in both FSc and Matric, about 161/200 in NUMS MDCAT reaches 85.68%, the 2026 closing merit. With 900/1100 in both, about 180/200."
         },
         {
           "q": "Where does CMH Kharian rank among private medical colleges?",
-          "a": "5th of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Bahawalpur (88.01%) and Wah Medical College (87.47%)."
+          "a": "5th of 8 NUMS private MBBS colleges by 2026 closing merit, between QIMS Quetta (85.75%) and Wah Medical College (85.47%)."
         },
         {
           "q": "Which hospital is CMH Kharian Medical College attached to?",
@@ -4629,16 +4633,16 @@
         {
           "q": "CMH Kharian ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "NUMS ki newest 2026-27 list mein CMH Kharian ka MBBS open merit 87.85% par close hua; 2025-26 mein 84.48% tha."
+          "a": "NUMS ki newest 2026-27 list mein CMH Kharian ka MBBS open merit 85.68% par close hua; 2025-26 mein 84.48% tha."
         }
       ],
-      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 170/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 161/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "CMH Kharian ke liye NUMS MDCAT mein kitne number chahiye?",
       "sources": [
         {
           "label": "NUMS newest 2026-27 MBBS selection list, CMH Kharian",
-          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
-          "fetched": "2026-11-12"
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS last 2025-26 MBBS selection list, CMH Kharian",
@@ -4646,7 +4650,7 @@
           "fetched": "2026-11-01"
         },
         {
-          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
           "fetched": "2026-10-31"
         },
@@ -4675,7 +4679,7 @@
       "path": "/nums-merit-list/cmh-lahore/",
       "keyword": "cmh lahore merit list",
       "title": "CMH Lahore Merit List {year:nums}: MBBS Closing Merit",
-      "description": "CMH Lahore merit list 2026-27: MBBS closed at 88.31% in the newest NUMS list, 85.32% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
+      "description": "CMH Lahore merit list 2026-27: MBBS closed at 88.02% in the newest NUMS list, 85.32% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
       "h1": "CMH Lahore Medical College and Institute of Dentistry, Lahore Cantt Merit List {year:nums}",
       "crumb": "CMH Lahore merit",
       "parents": [
@@ -4686,29 +4690,29 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "cmh-lahore",
-      "answer": "CMH Lahore Medical College and Institute of Dentistry, Lahore Cantt closed at 88.31% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 85.32% in 2025-26. It had the 3rd highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "CMH Lahore Medical College and Institute of Dentistry, Lahore Cantt closed at 88.02% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 85.32% in 2025-26. It had the 2nd highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content": "[am_pcollege uni=\"nums\" college=\"cmh-lahore\"]",
       "faq": [
         {
           "q": "What was the CMH Lahore merit in 2026-27?",
-          "a": "88.31% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for CMH Lahore."
+          "a": "88.02% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for CMH Lahore."
         },
         {
           "q": "What was the CMH Lahore merit in 2025-26?",
-          "a": "85.32% in the last NUMS selection list of session 2025-26, so 2026-27 closed 2.99 points higher."
+          "a": "85.32% in the last NUMS selection list of session 2025-26, so 2026-27 closed 2.70 points higher."
         },
         {
           "q": "How many NUMS MDCAT marks are needed for CMH Lahore?",
-          "a": "With 1000/1100 in both FSc and Matric, about 172/200 in NUMS MDCAT reaches 88.31%, the 2026 closing merit. With 900/1100 in both, about 190/200."
+          "a": "With 1000/1100 in both FSc and Matric, about 171/200 in NUMS MDCAT reaches 88.02%, the 2026 closing merit. With 900/1100 in both, about 189/200."
         },
         {
           "q": "Where does CMH Lahore rank among private medical colleges?",
-          "a": "3rd of 8 NUMS private MBBS colleges by 2026 closing merit, between QIMS Quetta (88.31%) and CMH Bahawalpur (88.01%)."
+          "a": "2nd of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Multan (88.24%) and CMH Bahawalpur (86.33%)."
         },
         {
           "q": "What was the BDS merit at CMH Lahore?",
-          "a": "88.31% in NUMS's newest 2026-27 BDS list (CMH Lahore Medical College and Institute of Dentistry, Lahore Cantt)."
+          "a": "84.75% in NUMS's newest 2025-26 BDS list (CMH Lahore Medical College and Institute of Dentistry, Lahore Cantt)."
         },
         {
           "q": "Does CMH Lahore Medical College admit through UHS?",
@@ -4717,16 +4721,16 @@
         {
           "q": "CMH Lahore ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "NUMS ki newest 2026-27 list mein CMH Lahore ka MBBS open merit 88.31% par close hua; 2025-26 mein 85.32% tha."
+          "a": "NUMS ki newest 2026-27 list mein CMH Lahore ka MBBS open merit 88.02% par close hua; 2025-26 mein 85.32% tha."
         }
       ],
-      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 172/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 171/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "CMH Lahore ke liye NUMS MDCAT mein kitne number chahiye?",
       "sources": [
         {
           "label": "NUMS newest 2026-27 MBBS selection list, CMH Lahore",
-          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
-          "fetched": "2026-11-12"
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS last 2025-26 MBBS selection list, CMH Lahore",
@@ -4734,7 +4738,7 @@
           "fetched": "2026-11-01"
         },
         {
-          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
           "fetched": "2026-10-31"
         },
@@ -4763,7 +4767,7 @@
       "path": "/nums-merit-list/kims/",
       "keyword": "kims karachi merit list",
       "title": "KIMS Karachi Merit List {year:nums}: MBBS Closing Merit",
-      "description": "KIMS Karachi merit list 2026-27: MBBS closed at 87.40% in the newest NUMS list, 83.85% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
+      "description": "KIMS Karachi merit list 2026-27: MBBS closed at 85.24% in the newest NUMS list, 83.85% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
       "h1": "Karachi Institute of Medical Sciences, Malir Cantt Merit List {year:nums}",
       "crumb": "KIMS Karachi merit",
       "parents": [
@@ -4774,25 +4778,25 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "kims",
-      "answer": "Karachi Institute of Medical Sciences, Malir Cantt closed at 87.40% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 83.85% in 2025-26. It had the lowest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "Karachi Institute of Medical Sciences, Malir Cantt closed at 85.24% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 83.85% in 2025-26. It had the lowest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content": "[am_pcollege uni=\"nums\" college=\"kims\"]",
       "faq": [
         {
           "q": "What was the KIMS Karachi merit in 2026-27?",
-          "a": "87.40% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for KIMS Karachi."
+          "a": "85.24% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for KIMS Karachi."
         },
         {
           "q": "What was the KIMS Karachi merit in 2025-26?",
-          "a": "83.85% in the last NUMS selection list of session 2025-26, so 2026-27 closed 3.55 points higher."
+          "a": "83.85% in the last NUMS selection list of session 2025-26, so 2026-27 closed 1.39 points higher."
         },
         {
           "q": "How many NUMS MDCAT marks are needed for KIMS Karachi?",
-          "a": "With 1000/1100 in both FSc and Matric, about 168/200 in NUMS MDCAT reaches 87.40%, the 2026 closing merit. With 900/1100 in both, about 186/200."
+          "a": "With 1000/1100 in both FSc and Matric, about 160/200 in NUMS MDCAT reaches 85.24%, the 2026 closing merit. With 900/1100 in both, about 178/200."
         },
         {
           "q": "Where does KIMS Karachi rank among private medical colleges?",
-          "a": "8th of 8 NUMS private MBBS colleges by 2026 closing merit, next to HITEC IMS Taxila (87.45%)."
+          "a": "8th of 8 NUMS private MBBS colleges by 2026 closing merit, next to HITEC IMS Taxila (85.28%)."
         },
         {
           "q": "Which hospital is KIMS Karachi attached to?",
@@ -4801,16 +4805,16 @@
         {
           "q": "KIMS Karachi ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "NUMS ki newest 2026-27 list mein KIMS Karachi ka MBBS open merit 87.40% par close hua; 2025-26 mein 83.85% tha."
+          "a": "NUMS ki newest 2026-27 list mein KIMS Karachi ka MBBS open merit 85.24% par close hua; 2025-26 mein 83.85% tha."
         }
       ],
-      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 168/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 160/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "KIMS Karachi ke liye NUMS MDCAT mein kitne number chahiye?",
       "sources": [
         {
           "label": "NUMS newest 2026-27 MBBS selection list, KIMS Karachi",
-          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
-          "fetched": "2026-11-12"
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS last 2025-26 MBBS selection list, KIMS Karachi",
@@ -4818,7 +4822,7 @@
           "fetched": "2026-11-01"
         },
         {
-          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
           "fetched": "2026-10-31"
         },
@@ -4847,7 +4851,7 @@
       "path": "/nums-merit-list/cmh-bahawalpur/",
       "keyword": "cmh bahawalpur merit list",
       "title": "CMH Bahawalpur Merit List {year:nums}: MBBS Closing Merit",
-      "description": "CMH Bahawalpur merit list 2026-27: MBBS closed at 88.01% in the newest NUMS list, 84.80% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
+      "description": "CMH Bahawalpur merit list 2026-27: MBBS closed at 86.33% in the newest NUMS list, 84.80% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
       "h1": "CMH Institute of Medical Sciences, Bahawalpur Cantt Merit List {year:nums}",
       "crumb": "CMH Bahawalpur merit",
       "parents": [
@@ -4858,25 +4862,25 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "cmh-bahawalpur",
-      "answer": "CMH Institute of Medical Sciences, Bahawalpur Cantt closed at 88.01% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 84.80% in 2025-26. It had the 4th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "CMH Institute of Medical Sciences, Bahawalpur Cantt closed at 86.33% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 84.80% in 2025-26. It had the 3rd highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content": "[am_pcollege uni=\"nums\" college=\"cmh-bahawalpur\"]",
       "faq": [
         {
           "q": "What was the CMH Bahawalpur merit in 2026-27?",
-          "a": "88.01% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for CMH Bahawalpur."
+          "a": "86.33% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for CMH Bahawalpur."
         },
         {
           "q": "What was the CMH Bahawalpur merit in 2025-26?",
-          "a": "84.80% in the last NUMS selection list of session 2025-26, so 2026-27 closed 3.21 points higher."
+          "a": "84.80% in the last NUMS selection list of session 2025-26, so 2026-27 closed 1.53 points higher."
         },
         {
           "q": "How many NUMS MDCAT marks are needed for CMH Bahawalpur?",
-          "a": "With 1000/1100 in both FSc and Matric, about 171/200 in NUMS MDCAT reaches 88.01%, the 2026 closing merit. With 900/1100 in both, about 189/200."
+          "a": "With 1000/1100 in both FSc and Matric, about 164/200 in NUMS MDCAT reaches 86.33%, the 2026 closing merit. With 900/1100 in both, about 182/200."
         },
         {
           "q": "Where does CMH Bahawalpur rank among private medical colleges?",
-          "a": "4th of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Lahore (88.31%) and CMH Kharian (87.85%)."
+          "a": "3rd of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Lahore (88.02%) and QIMS Quetta (85.75%)."
         },
         {
           "q": "Is CMH Bahawalpur the same as QAMC?",
@@ -4885,16 +4889,16 @@
         {
           "q": "CMH Bahawalpur ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "NUMS ki newest 2026-27 list mein CMH Bahawalpur ka MBBS open merit 88.01% par close hua; 2025-26 mein 84.80% tha."
+          "a": "NUMS ki newest 2026-27 list mein CMH Bahawalpur ka MBBS open merit 86.33% par close hua; 2025-26 mein 84.80% tha."
         }
       ],
-      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 171/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 164/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "CMH Bahawalpur ke liye NUMS MDCAT mein kitne number chahiye?",
       "sources": [
         {
           "label": "NUMS newest 2026-27 MBBS selection list, CMH Bahawalpur",
-          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
-          "fetched": "2026-11-12"
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS last 2025-26 MBBS selection list, CMH Bahawalpur",
@@ -4902,7 +4906,7 @@
           "fetched": "2026-11-01"
         },
         {
-          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
           "fetched": "2026-10-31"
         },
@@ -4931,7 +4935,7 @@
       "path": "/nums-merit-list/wah-medical-college/",
       "keyword": "wah medical college merit list",
       "title": "Wah Medical College Merit List {year:nums}: MBBS Closing Merit",
-      "description": "Wah Medical College merit list 2026-27: MBBS closed at 87.47% in the newest NUMS list, 84.10% in 2025-26. Rank and MDCAT needed. Official data.",
+      "description": "Wah Medical College merit list 2026-27: MBBS closed at 85.47% in the newest NUMS list, 84.10% in 2025-26. Rank and MDCAT needed. Official data.",
       "h1": "Wah Medical College, Wah Cantt Merit List {year:nums}",
       "crumb": "Wah Medical College merit",
       "parents": [
@@ -4942,39 +4946,39 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "wah",
-      "answer": "Wah Medical College, Wah Cantt closed at 87.47% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 84.10% in 2025-26. It had the 6th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "Wah Medical College, Wah Cantt closed at 85.47% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 84.10% in 2025-26. It had the 6th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content": "[am_pcollege uni=\"nums\" college=\"wah\"]",
       "faq": [
         {
           "q": "What was the Wah Medical College merit in 2026-27?",
-          "a": "87.47% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for Wah Medical College."
+          "a": "85.47% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for Wah Medical College."
         },
         {
           "q": "What was the Wah Medical College merit in 2025-26?",
-          "a": "84.10% in the last NUMS selection list of session 2025-26, so 2026-27 closed 3.37 points higher."
+          "a": "84.10% in the last NUMS selection list of session 2025-26, so 2026-27 closed 1.37 points higher."
         },
         {
           "q": "How many NUMS MDCAT marks are needed for Wah Medical College?",
-          "a": "With 1000/1100 in both FSc and Matric, about 169/200 in NUMS MDCAT reaches 87.47%, the 2026 closing merit. With 900/1100 in both, about 187/200."
+          "a": "With 1000/1100 in both FSc and Matric, about 161/200 in NUMS MDCAT reaches 85.47%, the 2026 closing merit. With 900/1100 in both, about 179/200."
         },
         {
           "q": "Where does Wah Medical College rank among private medical colleges?",
-          "a": "6th of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Kharian (87.85%) and HITEC IMS Taxila (87.45%)."
+          "a": "6th of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Kharian (85.68%) and HITEC IMS Taxila (85.28%)."
         },
         {
           "q": "Wah Medical College ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "NUMS ki newest 2026-27 list mein Wah Medical College ka MBBS open merit 87.47% par close hua; 2025-26 mein 84.10% tha."
+          "a": "NUMS ki newest 2026-27 list mein Wah Medical College ka MBBS open merit 85.47% par close hua; 2025-26 mein 84.10% tha."
         }
       ],
-      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 169/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 161/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "Wah Medical College ke liye NUMS MDCAT mein kitne number chahiye?",
       "sources": [
         {
           "label": "NUMS newest 2026-27 MBBS selection list, Wah Medical College",
-          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
-          "fetched": "2026-11-12"
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS last 2025-26 MBBS selection list, Wah Medical College",
@@ -4982,7 +4986,7 @@
           "fetched": "2026-11-01"
         },
         {
-          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
           "fetched": "2026-10-31"
         }
@@ -5001,7 +5005,7 @@
       "path": "/nums-merit-list/hitec/",
       "keyword": "hitec ims taxila merit list",
       "title": "HITEC IMS Taxila Merit List {year:nums}: MBBS Closing Merit",
-      "description": "HITEC IMS Taxila merit list 2026-27: MBBS closed at 87.45% in the newest NUMS list, 83.97% in 2025-26. Rank and MDCAT needed. Official data.",
+      "description": "HITEC IMS Taxila merit list 2026-27: MBBS closed at 85.28% in the newest NUMS list, 83.97% in 2025-26. Rank and MDCAT needed. Official data.",
       "h1": "HITEC Institute of Medical Sciences, Taxila Cantt Merit List {year:nums}",
       "crumb": "HITEC IMS Taxila merit",
       "parents": [
@@ -5012,25 +5016,29 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "hitec",
-      "answer": "HITEC Institute of Medical Sciences, Taxila Cantt closed at 87.45% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 83.97% in 2025-26. It had the 7th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "HITEC Institute of Medical Sciences, Taxila Cantt closed at 85.28% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 83.97% in 2025-26. It had the 7th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content": "[am_pcollege uni=\"nums\" college=\"hitec\"]",
       "faq": [
         {
           "q": "What was the HITEC IMS Taxila merit in 2026-27?",
-          "a": "87.45% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for HITEC IMS Taxila."
+          "a": "85.28% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for HITEC IMS Taxila."
         },
         {
           "q": "What was the HITEC IMS Taxila merit in 2025-26?",
-          "a": "83.97% in the last NUMS selection list of session 2025-26, so 2026-27 closed 3.48 points higher."
+          "a": "83.97% in the last NUMS selection list of session 2025-26, so 2026-27 closed 1.31 points higher."
         },
         {
           "q": "How many NUMS MDCAT marks are needed for HITEC IMS Taxila?",
-          "a": "With 1000/1100 in both FSc and Matric, about 168/200 in NUMS MDCAT reaches 87.45%, the 2026 closing merit. With 900/1100 in both, about 187/200."
+          "a": "With 1000/1100 in both FSc and Matric, about 160/200 in NUMS MDCAT reaches 85.28%, the 2026 closing merit. With 900/1100 in both, about 178/200."
         },
         {
           "q": "Where does HITEC IMS Taxila rank among private medical colleges?",
-          "a": "7th of 8 NUMS private MBBS colleges by 2026 closing merit, between Wah Medical College (87.47%) and KIMS Karachi (87.40%)."
+          "a": "7th of 8 NUMS private MBBS colleges by 2026 closing merit, between Wah Medical College (85.47%) and KIMS Karachi (85.24%)."
+        },
+        {
+          "q": "What was the BDS merit at HITEC IMS Taxila?",
+          "a": "85.06% in NUMS's newest 2025-26 BDS list (HITEC Dental College, Taxila Cantt)."
         },
         {
           "q": "Which hospital is HITEC IMS attached to?",
@@ -5039,16 +5047,16 @@
         {
           "q": "HITEC IMS Taxila ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "NUMS ki newest 2026-27 list mein HITEC IMS Taxila ka MBBS open merit 87.45% par close hua; 2025-26 mein 83.97% tha."
+          "a": "NUMS ki newest 2026-27 list mein HITEC IMS Taxila ka MBBS open merit 85.28% par close hua; 2025-26 mein 83.97% tha."
         }
       ],
-      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 168/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 160/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "HITEC IMS Taxila ke liye NUMS MDCAT mein kitne number chahiye?",
       "sources": [
         {
           "label": "NUMS newest 2026-27 MBBS selection list, HITEC IMS Taxila",
-          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
-          "fetched": "2026-11-12"
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS last 2025-26 MBBS selection list, HITEC IMS Taxila",
@@ -5056,7 +5064,7 @@
           "fetched": "2026-11-01"
         },
         {
-          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
           "fetched": "2026-10-31"
         },
@@ -5085,7 +5093,7 @@
       "path": "/nums-merit-list/qims/",
       "keyword": "qims quetta merit list",
       "title": "QIMS Quetta Merit List {year:nums}: MBBS Closing Merit",
-      "description": "QIMS Quetta merit list 2026-27: MBBS closed at 88.31% in the newest NUMS list, 86.73% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
+      "description": "QIMS Quetta merit list 2026-27: MBBS closed at 85.75% in the newest NUMS list, 86.73% in 2025-26. Rank and MDCAT needed. Official data. Updated.",
       "h1": "Quetta Institute of Medical Sciences, Quetta Cantt Merit List {year:nums}",
       "crumb": "QIMS Quetta merit",
       "parents": [
@@ -5096,25 +5104,29 @@
       "published": "2026-11-12",
       "updated_from_data": true,
       "college": "qims",
-      "answer": "Quetta Institute of Medical Sciences, Quetta Cantt closed at 88.31% on open merit in NUMS's newest 2026-27 MBBS selection list, up from 86.73% in 2025-26. It had the 2nd highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "Quetta Institute of Medical Sciences, Quetta Cantt closed at 85.75% on open merit in NUMS's newest 2026-27 MBBS selection list, down from 86.73% in 2025-26. It had the 4th highest closing merit of the 8 NUMS-affiliated private MBBS colleges.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content": "[am_pcollege uni=\"nums\" college=\"qims\"]",
       "faq": [
         {
           "q": "What was the QIMS Quetta merit in 2026-27?",
-          "a": "88.31% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for QIMS Quetta."
+          "a": "85.75% on open merit, the lowest aggregate in NUMS's newest 2026-27 MBBS selection list for QIMS Quetta."
         },
         {
           "q": "What was the QIMS Quetta merit in 2025-26?",
-          "a": "86.73% in the last NUMS selection list of session 2025-26, so 2026-27 closed 1.58 points higher."
+          "a": "86.73% in the last NUMS selection list of session 2025-26, so 2026-27 closed 0.98 points lower."
         },
         {
           "q": "How many NUMS MDCAT marks are needed for QIMS Quetta?",
-          "a": "With 1000/1100 in both FSc and Matric, about 172/200 in NUMS MDCAT reaches 88.31%, the 2026 closing merit. With 900/1100 in both, about 190/200."
+          "a": "With 1000/1100 in both FSc and Matric, about 162/200 in NUMS MDCAT reaches 85.75%, the 2026 closing merit. With 900/1100 in both, about 180/200."
         },
         {
           "q": "Where does QIMS Quetta rank among private medical colleges?",
-          "a": "2nd of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Multan (88.75%) and CMH Lahore (88.31%)."
+          "a": "4th of 8 NUMS private MBBS colleges by 2026 closing merit, between CMH Bahawalpur (86.33%) and CMH Kharian (85.68%)."
+        },
+        {
+          "q": "What was the BDS merit at QIMS Quetta?",
+          "a": "85.23% in NUMS's newest 2025-26 BDS list (Quetta College of Dentistry (QCD), Quetta)."
         },
         {
           "q": "Which hospital is QIMS Quetta attached to?",
@@ -5123,16 +5135,16 @@
         {
           "q": "QIMS Quetta ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "NUMS ki newest 2026-27 list mein QIMS Quetta ka MBBS open merit 88.31% par close hua; 2025-26 mein 86.73% tha."
+          "a": "NUMS ki newest 2026-27 list mein QIMS Quetta ka MBBS open merit 85.75% par close hua; 2025-26 mein 86.73% tha."
         }
       ],
-      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 172/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>FSc aur Matric dono 1000/1100 hon to upar diye gaye closing merit tak pohanchne ke liye NUMS MDCAT mein taqreeban 162/200 chahiye. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein.</p>",
       "ru_heading": "QIMS Quetta ke liye NUMS MDCAT mein kitne number chahiye?",
       "sources": [
         {
           "label": "NUMS newest 2026-27 MBBS selection list, QIMS Quetta",
-          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
-          "fetched": "2026-11-12"
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS last 2025-26 MBBS selection list, QIMS Quetta",
@@ -5140,7 +5152,7 @@
           "fetched": "2026-11-01"
         },
         {
-          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2026-27",
+          "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-private-sector-affiliated-medical-colleges-for-mbbs-open-merit-session-2025-26",
           "fetched": "2026-10-31"
         },
@@ -5181,10 +5193,14 @@
       "schema_type": "CollectionPage",
       "published": "2026-11-01",
       "updated": "2026-11-12",
-      "answer": "In the 5th and final 2025-26 UHS private MBBS list (open merit), Al-Aleem Medical College, Lahore closed highest at 90.84% and Queens Medical College Kasur lowest at 61.00%. 27 of 33 private colleges closed at or below 80%. Merit fell by 9.07 points on average from the 1st list.",
-      "answer_source": "https://uhs.edu.pk/5selecionlistprivateom25.php",
+      "answer": "In the newest 2026-27 UHS private MBBS list (the 3rd, open merit), Al-Aleem Medical College, Lahore closed highest at 88.33% and Queens Medical College Kasur lowest at 58.49%; 28 of 34 colleges closed at or below 80%. The final 2025-26 list ran from 90.84% to 61.00%.",
+      "answer_source": "https://privatembbs.uhs.edu.pk/merit-lists/4",
       "content_file": "mdcat-merit-list-private.html",
       "faq": [
+        {
+          "q": "Where is the private MBBS merit list 2026-27?",
+          "a": "On this page: the closing merit of every Punjab private college in the newest UHS list, lowest first, with its city. UHS publishes the student-wise lists on privatembbs.uhs.edu.pk."
+        },
         {
           "q": "What is the merit of private medical colleges in Punjab?",
           "a": "In the final 2025-26 UHS private MBBS list, open-merit closing aggregates ran from 90.84% (Al-Aleem Medical College, Lahore) to 61.00% (Queens Medical College Kasur)."
@@ -5245,8 +5261,8 @@
     {
       "path": "/mdcat-merit-list/bds/",
       "keyword": "bds merit list",
-      "title": "BDS Merit List {season_year}: Closing Merit of Punjab Dental Colleges",
-      "description": "BDS merit list 2025: every dental college lowest merit first. UHS private 55.87% to 73.13%, NUMS 84.75% to 85.23%, Punjab public 93.42% to 93.46%.",
+      "title": "BDS Merit List {year:uhs}: Closing Merit + {session:uhs} Dates",
+      "description": "BDS merit list 2025: public colleges closed at 93.42% to 93.46%, private from 55.87%, NUMS from 84.75%. For 2026-27 apply by 14 Jan, 1st list 27 Jan.",
       "h1": "BDS Merit List {year:uhs} (Punjab Dental Colleges)",
       "crumb": "BDS merit",
       "parents": [
@@ -5257,14 +5273,18 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-11-01",
-      "updated": "2026-12-25",
+      "updated": "2026-12-27",
       "answer": "In the 2025-26 UHS lists (open merit), the 4 public dental colleges closed between 93.42% and 93.46% in the 13th (final) list, led by de' Montmorency College of Dentistry, Lahore. Private BDS colleges closed from 73.13% (Sharif, Lahore) to 55.87% (Shahida Islam, Lodhran) in the 3rd list.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicbdsom25.php",
       "content_file": "mdcat-merit-list-bds.html",
       "faq": [
         {
-          "q": "What was the BDS merit in Punjab in 2025?",
+          "q": "What was last year's closing merit of BDS in Punjab (2025)?",
           "a": "Public dental colleges closed between 93.42% and 93.46% in the final (13th) 2025-26 UHS list. Private dental colleges closed between 55.87% and 73.13% in the 3rd list."
+        },
+        {
+          "q": "When will the BDS merit list 2026-27 come out?",
+          "a": "UHS has scheduled the public BDS provisional merit for 22 January and the first selection list for 27 January 2027. Applications close on 14 January (public) and 15 January (private). Until then the 2025 lists above are the newest BDS closing merits."
         },
         {
           "q": "Which dental college has the highest merit in Punjab?",
@@ -5347,8 +5367,8 @@
       "type": "content",
       "template": "calculator",
       "published": "2026-12-09",
-      "updated": "2026-12-09",
-      "answer": "The NUMS aggregate = 50% NUMS MDCAT (or valid MCAT/UCAT) + 40% FSc + 10% Matric, per NUMS's 2026-27 admission notice. Example: 170/200 in NUMS MDCAT and 1000/1100 in both FSc and Matric give 87.95%. In the 3rd 2026-27 MBBS list, colleges closed between 87.40% and 88.75%.",
+      "updated": "2026-12-27",
+      "answer": "The NUMS aggregate = 50% NUMS MDCAT (or valid MCAT/UCAT) + 40% FSc + 10% Matric, per NUMS's 2026-27 admission notice. Example: 170/200 in NUMS MDCAT and 1000/1100 in both FSc and Matric give 87.95%. In the 7th 2026-27 MBBS list, colleges closed between 85.24% and 88.24%.",
       "answer_source": "https://numspak.edu.pk/news-detail/centralized-admissions-mbbs-bds-session-2026-27",
       "content_file": "nums-aggregate-calculator.html",
       "faq": [
@@ -5366,7 +5386,7 @@
         },
         {
           "q": "What aggregate is needed for NUMS MBBS in 2026-27?",
-          "a": "In the 3rd selection list of 8 December 2026, open merit MBBS closed between 87.40% (KIMS Karachi) and 88.75% (CMH Multan). The 1st list of 1 December closed between 89.99% and 91.97%."
+          "a": "In the 7th selection list of 22 December 2026, open merit MBBS closed between 85.24% (KIMS Karachi) and 88.24% (CMH Multan). The 1st list of 1 December closed between 89.99% and 91.97%."
         },
         {
           "q": "Is the NUMS formula the same as UHS?",
@@ -5379,11 +5399,11 @@
         },
         {
           "q": "NUMS MBBS ke liye kitna aggregate chahiye?",
-          "a": "2026-27 ki 3rd list mein MBBS 87.40% (KIMS Karachi) se 88.75% (CMH Multan) ke darmiyan close hua.",
+          "a": "2026-27 ki 7th list mein MBBS 85.24% (KIMS Karachi) se 88.24% (CMH Multan) ke darmiyan close hua.",
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>NUMS ka formula: <strong>NUMS MDCAT 50% + FSc 40% + Matric 10%</strong>. NUMS MDCAT 200 marks ka hai (150 Paper I + 50 psychological test).</p><p>Misaal: test 170/200 aur FSc, Matric dono 1000/1100 ho to aggregate 87.95% banta hai. 2026-27 ki 3rd list mein MBBS 87.40% se 88.75% par close hua. Poora table <a href=\"/nums-merit-list/\">NUMS merit list</a> par dekhein.</p>",
+      "roman_urdu": "<p>NUMS ka formula: <strong>NUMS MDCAT 50% + FSc 40% + Matric 10%</strong>. NUMS MDCAT 200 marks ka hai (150 Paper I + 50 psychological test).</p><p>Misaal: test 170/200 aur FSc, Matric dono 1000/1100 ho to aggregate 87.95% banta hai. 2026-27 ki 7th list mein MBBS 85.24% se 88.24% par close hua. Poora table <a href=\"/nums-merit-list/\">NUMS merit list</a> par dekhein.</p>",
       "sources": [
         {
           "label": "NUMS: Centralized Admissions MBBS / BDS Session 2026-27 (eligibility, merit calculation, schedule)",
@@ -5398,7 +5418,7 @@
         {
           "label": "NUMS: merit lists for admission in MBBS, session 2026-27",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
-          "fetched": "2026-12-09"
+          "fetched": "2026-12-27"
         }
       ],
       "related": [
@@ -5416,7 +5436,7 @@
       "trust_label": "Lowest aggregate in official NUMS lists",
       "keyword": "nums merit list",
       "title": "NUMS Merit List {season_year}: MBBS & BDS Closing Merit {year:nums}",
-      "description": "NUMS merit list 2026-27: 3rd MBBS selection list closed from CMH Multan 88.75% to KIMS 87.40% (1st list 91.97% to 89.99%), plus 2025-26 closing and BDS.",
+      "description": "NUMS merit list 2026-27: 7th MBBS selection list (22 Dec) closed from CMH Multan 88.24% to KIMS Karachi 85.24%. All 8 colleges, 1st list, 2025-26 and BDS.",
       "h1": "NUMS Merit List {season_year} & Closing Merit {year:nums} (MBBS, BDS)",
       "crumb": "NUMS merit list",
       "subtitle": "Private MBBS and BDS colleges, sessions 2026-27 and 2025-26, official NUMS selection lists",
@@ -5425,13 +5445,13 @@
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
       "updated": "2026-12-09",
-      "answer": "In NUMS's 3rd MBBS selection list for 2026-27 (8 December 2026), open merit closed between 88.75% (CMH Multan) and 87.40% (KIMS Karachi), with CMH Lahore at 88.31%. In 2025-26 the newest lists closed between 86.73% and 83.85% for MBBS and 85.23% to 84.75% for BDS.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "In NUMS's 7th MBBS selection list for 2026-27 (22 December 2026), open merit closed between 88.24% (CMH Multan) and 85.24% (KIMS Karachi), with CMH Lahore at 88.02%. In 2025-26 the newest lists closed between 86.73% and 83.85% for MBBS and 85.23% to 84.75% for BDS.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content_file": "nums-merit-list.html",
       "faq": [
         {
           "q": "What is the NUMS closing merit for MBBS in 2026-27?",
-          "a": "In the 3rd selection list of 8 December 2026: CMH Multan 88.75%, QIMS Quetta 88.31% (rest-of-country seats), CMH Lahore 88.31%, CMH Bahawalpur 88.01%, CMH Kharian 87.85%, Wah 87.48%, HITEC 87.45% and KIMS Karachi 87.40%. Later lists can close lower."
+          "a": "In the 7th selection list of 22 December 2026: CMH Multan 88.24%, CMH Lahore 88.02%, CMH Bahawalpur 86.33%, QIMS Quetta 85.75% (rest-of-country seats), CMH Kharian 85.68%, Wah 85.47%, HITEC 85.28% and KIMS Karachi 85.24%. Later lists can close lower."
         },
         {
           "q": "What was the NUMS closing merit for MBBS in 2025-26?",
@@ -5439,7 +5459,7 @@
         },
         {
           "q": "What was the CMH Lahore MBBS closing merit?",
-          "a": "85.32% in the NUMS sixth selection list for session 2025-26 (open merit)."
+          "a": "88.02% in the 7th selection list of 2026-27 (22 December 2026, open merit), after 91.97% in the 1st list. In 2025-26 it was 85.32% in the sixth list."
         },
         {
           "q": "What was the NUMS MBBS closing merit in 2024-25?",
@@ -5447,7 +5467,7 @@
         },
         {
           "q": "Is this the final NUMS merit list?",
-          "a": "No. For 2026-27 we show the 3rd MBBS selection list (8 December 2026); NUMS will publish more upgradation lists, and BDS lists start in January 2027. For 2025-26 we show the newest list NUMS published (sixth for MBBS, fourth for BDS)."
+          "a": "NUMS has not said so. For 2026-27 we show the 7th MBBS selection list (22 December 2026), and another upgradation list can follow; NUMS starts the BDS process in the first week of January 2027. For 2025-26 we show the newest list NUMS published (sixth for MBBS, fourth for BDS)."
         },
         {
           "q": "Which formula does NUMS use?",
@@ -5459,16 +5479,16 @@
         },
         {
           "q": "Which NUMS college has the lowest merit?",
-          "a": "Karachi Institute of Medical Sciences, Malir Cantt, at 83.85% on open merit in the sixth 2025-26 selection list, then HITEC Institute of Medical Sciences, Taxila (83.97%) and Wah Medical College (84.10%)."
+          "a": "Karachi Institute of Medical Sciences, Malir Cantt, at 85.24% on open merit in the 7th 2026-27 selection list, then HITEC Institute of Medical Sciences, Taxila (85.28%) and Wah Medical College (85.47%). KIMS was also lowest in 2025-26 (83.85%)."
         },
         {
           "q": "NUMS ka merit kitna jata hai?",
-          "a": "2026-27 ki 3rd list mein private MBBS 87.40% (KIMS) se 88.75% (CMH Multan) ke darmiyan close hua. 2025-26 mein 83.85% se 86.73% tha.",
+          "a": "2026-27 ki 7th list (22 December) mein private MBBS 85.24% (KIMS) se 88.24% (CMH Multan) ke darmiyan close hua. 2025-26 mein 83.85% se 86.73% tha.",
           "lang": "ur-Latn"
         },
         {
           "q": "CMH Lahore MBBS ka merit kya tha?",
-          "a": "Session 2025-26 ki chhati selection list mein 85.32% par close hua.",
+          "a": "2026-27 ki 7th list mein 88.02% par close hua. Session 2025-26 ki chhati list mein 85.32% tha.",
           "lang": "ur-Latn"
         },
         {
@@ -5477,12 +5497,12 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>Yeh NUMS se mutaliq private medical aur dental colleges ka <strong>closing merit</strong> hai, NUMS ki official selection lists se.</p><p>2026-27 ki 3rd list (8 December 2026) mein MBBS 87.40% (KIMS Karachi) se 88.75% (CMH Multan) ke darmiyan close hua. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein: NUMS MDCAT 50%, FSc 40%, Matric 10%.</p>",
+      "roman_urdu": "<p>Yeh NUMS se mutaliq private medical aur dental colleges ka <strong>closing merit</strong> hai, NUMS ki official selection lists se.</p><p>2026-27 ki 7th list (22 December 2026) mein MBBS 85.24% (KIMS Karachi) se 88.24% (CMH Multan) ke darmiyan close hua. Apna aggregate <a href=\"/nums-aggregate-calculator/\">NUMS aggregate calculator</a> se nikalein: NUMS MDCAT 50%, FSc 40%, Matric 10%.</p>",
       "sources": [
         {
-          "label": "NUMS: merit lists for admission in MBBS, session 2026-27 (1st to 3rd selection lists)",
+          "label": "NUMS: merit lists for admission in MBBS, session 2026-27 (1st to 7th selection lists)",
           "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
-          "fetched": "2026-12-09"
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
@@ -5833,15 +5853,15 @@
     {
       "path": "/uhs-mbbs-admission/",
       "keyword": "uhs mbbs admission",
-      "title": "UHS MBBS/BDS Admission {session:uhs}: Dates & Merit Lists",
-      "description": "UHS MBBS/BDS admission 2026-27: four public MBBS selection lists out (4th on 17 Dec), BDS applications extended to 14 Jan 2027, BDS 1st list 27 Jan.",
+      "title": "UHS MBBS & BDS Admission {session:uhs}: BDS Last Date 14 Jan",
+      "description": "UHS BDS admission 2026-27: apply by 14 Jan 2027 (public) or 15 Jan (private), 1st BDS list 27 Jan. MBBS: four public selection lists out, 4th on 17 Dec.",
       "h1": "UHS MBBS & BDS Admission {session:uhs}: Schedule and Merit Lists",
       "crumb": "UHS MBBS admission",
       "subtitle": "Public-sector medical and dental colleges of Punjab, official UHS dates",
       "type": "content",
       "template": "default",
       "published": "2026-11-01",
-      "updated": "2026-12-25",
+      "updated": "2026-12-27",
       "answer": "For 2026-27, UHS has published four public MBBS selection lists (the 4th revised on 17 December 2026) and MBBS classes start on 1 February 2027. BDS applications have been extended: public dental colleges close on 14 January 2027 at 5:00 PM and private ones on 15 January. The public BDS provisional merit is due on 22 January and the first selection list on 27 January 2027.",
       "answer_source": "https://www.uhs.edu.pk/downloads/Extensionapplication.pdf",
       "content_file": "uhs-mbbs-admission.html",
@@ -10602,7 +10622,7 @@
       "path": "/guides/mdcat-marks-needed/",
       "keyword": "mdcat marks needed for mbbs",
       "title": "MDCAT Marks Needed for MBBS: Government vs Private ({session:uhs})",
-      "description": "How many MDCAT marks you need for MBBS and BDS in Punjab: government and private colleges, from the 2025 final and 2026-27 1st list UHS closing merits.",
+      "description": "MDCAT marks needed for MBBS in Punjab with 1000/1100 in FSc: about 172 to 180 for government colleges, 99 to 155 for private, from the newest UHS lists.",
       "h1": "How Many MDCAT Marks Are Needed for MBBS?",
       "crumb": "MDCAT marks needed",
       "type": "content",
@@ -10610,9 +10630,9 @@
       "parents": [
         "/guides/"
       ],
-      "subtitle": "Worked back from the official UHS closing merits (2025 final lists and 2026-27 1st lists), for your FSc and Matric marks",
-      "answer": "With 1000/1100 in both FSc and Matric, a Punjab government MBBS college needed about 173 to 178 out of 180 in MDCAT on the 2025 final lists (93.51% to 94.87%) and about 173 to 180 on the 2026-27 1st list. Private MBBS needed from about 164-167/180 down to the 99/180 pass mark. With 900/1100 no government seat was reachable.",
-      "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
+      "subtitle": "Worked back from the official UHS closing merits (2025 final lists and the newest 2026-27 lists), for your FSc and Matric marks",
+      "answer": "With 1000/1100 in both FSc and Matric, a Punjab government MBBS college needed about 172 to 180 out of 180 in MDCAT in the newest 2026-27 list (93.21% to 95.37%) and about 173 to 178 on the 2025 final lists. Private MBBS needed from about 155/180 down to the 99/180 pass mark. With 900/1100 no government seat was reachable.",
+      "answer_source": "https://publicmbbs.uhs.edu.pk/merit-lists/4",
       "content_file": "guide-mdcat-marks-needed.html",
       "updated_from_data": true,
       "faq": [
@@ -10621,8 +10641,8 @@
           "a": "About 173 to 178 out of 180 in 2025 with 1000/1100 in FSc and Matric; the government colleges closed between 93.51% and 94.87%. With higher FSc marks you need slightly fewer."
         },
         {
-          "q": "How many MDCAT marks were needed in the 2026-27 1st merit list?",
-          "a": "With 1000/1100 in FSc and Matric, about 173 to 180 out of 180 for a government MBBS college (KEMU 95.37%, lowest 93.30%) and about 107 to 167 for private MBBS (Sahara 75.14% to Al-Aleem 91.61%). Later lists close lower."
+          "q": "How many MDCAT marks are needed in 2026-27?",
+          "a": "With 1000/1100 in FSc and Matric, about 172 to 180 out of 180 for a government MBBS college (4th list: KEMU 95.37%, lowest 93.21%) and from about 155 down to the 99/180 pass mark for private MBBS (3rd list: Al-Aleem 88.33%, Queens Kasur 58.49%)."
         },
         {
           "q": "How many MDCAT marks are needed for private MBBS?",
@@ -10650,6 +10670,16 @@
       "roman_urdu": "<p>MDCAT ke marks akele faisla nahi karte: aggregate mein FSc 40% aur Matric 10% hai. 2025 mein FSc aur Matric 1000/1100 par government MBBS ke liye MDCAT mein taqreeban <strong>173 se 178</strong> chahiye thay, aur private ke liye 164 se le kar pass mark 99 tak.</p><p>Apne asli marks <a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a> mein daal kar dekhein.</p>",
       "ru_heading": "MDCAT mein kitne marks par MBBS milta hai?",
       "sources": [
+        {
+          "label": "UHS 4th selection list, public MBBS 2026-27 (open merit)",
+          "url": "https://publicmbbs.uhs.edu.pk/merit-lists/4",
+          "fetched": "2026-12-18"
+        },
+        {
+          "label": "UHS 3rd selection list, private MBBS 2026-27 (open merit)",
+          "url": "https://privatembbs.uhs.edu.pk/merit-lists/4",
+          "fetched": "2026-12-11"
+        },
         {
           "label": "UHS 13th and final selection list, public MBBS 2025 (open merit)",
           "url": "https://uhs.edu.pk/13selecionlistpublicom25.php",
@@ -10685,7 +10715,7 @@
         "/predictor/"
       ],
       "published": "2026-11-12",
-      "updated": "2026-12-01"
+      "updated": "2026-12-27"
     },
     {
       "type": "content",
@@ -10694,12 +10724,12 @@
         "/guides/"
       ],
       "published": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-27",
       "path": "/guides/private-mbbs-merit-trend/",
       "keyword": "private medical college merit trend 2026",
-      "title": "Private MBBS Merit 2026-27: Lower Than Last Year?",
-      "description": "All 33 Punjab private medical colleges: 3rd UHS list of 2026-27 against the same list of 2025. 30 are lower, 3 higher. Table and what it means.",
-      "h1": "Private MBBS Merit 2026-27 Against 2025, College by College",
+      "title": "Private MBBS Merit Trend: 2026-27 Compared With 2025",
+      "description": "Private MBBS merit trend: 33 Punjab colleges at the same stage, 3rd UHS list 2026-27 against 2025. 30 are lower, 3 higher, median fall 3.66 points.",
+      "h1": "Private MBBS Merit Trend: 2026-27 Against 2025, College by College",
       "crumb": "Private MBBS merit trend",
       "subtitle": "Same list, same stage: the 3rd UHS private list of 2026-27 and of 2025",
       "answer": "At the same stage (the 3rd UHS private MBBS list), 30 of 33 Punjab private colleges closed lower in 2026-27 than in 2025, with a median change of -3.66 points. The biggest falls were at the lowest colleges (Rai -11.12, Shahida Islam, Abwa); only Shalamar Medical &amp; Dental College, University College of Medicine &amp; Dentistry, Aziz Fatima Medical &amp; Dental College are running higher.",
@@ -10846,16 +10876,16 @@
         "/guides/"
       ],
       "published": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-27",
       "path": "/guides/nums-vs-uhs-merit/",
       "keyword": "nums vs uhs merit",
       "title": "NUMS vs UHS Merit: Why the Numbers Differ",
-      "description": "NUMS vs UHS merit: the 8 NUMS private colleges closed between 87.40% and 88.75% in 2026-27. Different tests, same weights. Should you apply to both?",
+      "description": "NUMS vs UHS merit: the 8 NUMS private colleges closed between 85.24% and 88.24% in 2026-27. Different tests, same weights. Should you apply to both?",
       "h1": "NUMS vs UHS Merit: Different Tests, Different Numbers",
       "crumb": "NUMS vs UHS merit",
       "subtitle": "Why a NUMS aggregate and a UHS aggregate are not the same thing",
-      "answer": "NUMS and UHS both weigh the test 50%, FSc 40% and Matric 10%, but NUMS uses its own NUMS MDCAT (out of 200) and UHS the PM&DC MDCAT (out of 180), so the aggregates are not comparable. In the newest 2026-27 lists the eight NUMS private colleges closed between 87.40% and 88.75%, all above 2025-26.",
-      "answer_source": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
+      "answer": "NUMS and UHS both weigh the test 50%, FSc 40% and Matric 10%, but NUMS uses its own NUMS MDCAT (out of 200) and UHS the PM&DC MDCAT (out of 180), so the aggregates are not comparable. In the newest 2026-27 lists the eight NUMS private colleges closed between 85.24% and 88.24%, seven of them above 2025-26.",
+      "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content_file": "guide-nums-vs-uhs-merit.html",
       "faq": [
         {
@@ -10880,9 +10910,9 @@
       "ru_heading": "NUMS aur UHS ka merit alag kyun hai?",
       "sources": [
         {
-          "label": "NUMS 2026-27, 3rd merit list college-wise (8 Dec 2026)",
-          "url": "https://numspak.edu.pk/upload/media/2026-3rd-Merit-list-College-wise-2026-12-08_1796721489.pdf",
-          "fetched": "2026-12-09"
+          "label": "NUMS: MBBS merit lists 2026-27 (7th selection list, 22 Dec 2026)",
+          "url": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
+          "fetched": "2026-12-27"
         },
         {
           "label": "NUMS 2026-27, 1st provisional merit list college-wise",
