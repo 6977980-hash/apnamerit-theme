@@ -366,7 +366,7 @@ function am_sc_mdcat_needed( $atts ): string {
 	$rows  = '';
 	$year  = 0;
 	foreach ( array( 'MBBS (public)' => 55, 'BDS (public)' => 50, 'MBBS (private)' => 55, 'BDS (private)' => 50 ) as $prog => $min ) {
-		$all = $new ? am_trail_newest( $uni, $prog ) : ( $first ? am_pcollege_first( $uni, $prog ) : am_pcollege_newest( $uni, $prog ) );
+		$all = $new ? am_trail_newest_rows( $uni, $prog ) : ( $first ? am_pcollege_first( $uni, $prog ) : am_pcollege_newest( $uni, $prog ) );
 		if ( ! $all ) {
 			continue;
 		}
@@ -399,7 +399,7 @@ function am_sc_mdcat_needed( $atts ): string {
 }
 
 /** Open-merit rows of the newest list of the newest trail season of a program, by campus, highest first. */
-function am_trail_newest( array $uni, string $program ): array {
+function am_trail_newest_rows( array $uni, string $program ): array {
 	$out  = array();
 	$best = array( 0, 0 );
 	foreach ( array_merge( (array) ( $uni['list_trail'] ?? array() ), (array) ( $uni['private_trail'] ?? array() ) ) as $t ) {

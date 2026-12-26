@@ -97,6 +97,20 @@ SITE_REQUIRED = {
 RECORD_KEYS = {"closing", "closing_aggregate", "closing_merit", "aggregate"}
 
 
+def check_php_functions() -> None:
+    """The same function in two files is a fatal error on every page, and `php -l` reads one file at a
+    time, so it cannot see it (0.71.0 took the site down for about two minutes)."""
+    seen: dict[str, str] = {}
+    for f in files("*.php"):
+        if rel(f).startswith("scripts/"):
+            continue
+        for m in re.finditer(r"^function\s+(\w+)\s*\(", f.read_text(encoding="utf-8"), flags=re.M):
+            name = m.group(1).lower()
+            if name in seen:
+                err("php", f"{rel(f)}: function {m.group(1)}() is already declared in {seen[name]}")
+            seen.setdefault(name, rel(f))
+
+
 def walk(node, path="$"):
     yield path, node
     if isinstance(node, dict):
@@ -696,6 +710,7 @@ def check_programs() -> None:
 
 def main() -> int:
     check_php()
+    check_php_functions()
     loaded = check_json()
     check_templates()
     check_pages(loaded)

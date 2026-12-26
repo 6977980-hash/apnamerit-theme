@@ -8,6 +8,7 @@ GSC audit #5, P0 + P1 (approved by the owner):
 - UHS admission title and description lead with the BDS last date; BDS hub title names the 2025 closing merit and the 2026-27 dates.
 - MDCAT marks guide: `[am_mdcat_needed list="newest"]` shows the newest lists of the running season instead of the 1st lists.
 - Private MBBS: the trend guide is titled as a comparison and links to the merit list first; the private hub's answer block is generated from the newest list.
+- `scripts/check.py` fails when two PHP files declare the same function (the first 0.71.0 push did, and was rolled back within two minutes).
 
 ## 0.70.0 (2026-12-25)
 
