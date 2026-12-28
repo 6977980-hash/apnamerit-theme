@@ -21,7 +21,7 @@ PAGES = ROOT / "data/pages.json"
 PROGRAMS = ROOT / "data/programs.json"
 HUB = "/merit-list/"
 TODAY = "2026-12-03"
-UPDATED = "2026-12-25"  # last change of the page template or its text
+UPDATED = "2026-12-29"  # last change of the page template or its text
 
 
 def pct(v: float) -> str:
@@ -135,11 +135,14 @@ def build(cfg: dict, unis: dict, data_year: int, source_labels: dict) -> list[di
                   f"lowest {at(lo)}, {pct(lo['closing'])} in the {lo['year']} {lst(lo)}. By university: "
                   + "; ".join(f"{by[s][0]['short']} {span(s)}" for s in order)
                   + ". Each university uses its own aggregate formula, so compare your aggregate for each one.")
+        # A university without a calculator here (UVAS) explains its formula on its merit list page.
+        check = (f"check your aggregate with the {lo['short']} calculator" if lo["calc"]
+                 else f"work out your aggregate with the formula on the {lo['short']} merit list page")
         faq = [
             {"q": f"Which university has the highest merit for {name}?",
              "a": f"{at(hi)}: {pct(hi['closing'])} in the {hi['year']} {lst(hi)}. That is the highest percentage on this page, but on {hi['short']}'s own formula: it does not prove the seat is harder to get than one at a university with a lower figure."},
             {"q": f"Which university has the lowest merit for {name}?",
-             "a": f"{at(lo)}: {pct(lo['closing'])} in the {lo['year']} {lst(lo)}. Its aggregate uses {lo['short']}'s own formula, so check your aggregate with the {lo['short']} calculator before comparing."},
+             "a": f"{at(lo)}: {pct(lo['closing'])} in the {lo['year']} {lst(lo)}. Its aggregate uses {lo['short']}'s own formula, so {check} before comparing."},
         ]
         for s in order:
             rs = by[s]

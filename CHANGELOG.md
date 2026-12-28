@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.73.0 (2026-12-29)
+
+- New page `/uvas-merit-list/`: UVAS Phase I and Phase II closing merit of 2026, list by list, and the last merit of 2025, for Lahore, Ravi Campus, Jhang and Narowal (`data/universities/uvas.json`, 146 records), with formula, minimum marks and 2025-26 changes.
+- Pharm-D and BS Computer Science program pages, the predictor, compare and the merit list hub now include UVAS.
+- Program pages: a university without a calculator here points to the formula on its merit list page.
+
 ## 0.72.0 (2026-12-29)
 
 - NUMS: 8th and final MBBS selection list of 28 December 2026 (NUMS: no further list) replaces the 7th on the hub, the 8 college pages, the predictor, the calculator page and the NUMS vs UHS guide.

@@ -7859,7 +7859,8 @@
         "/compare/",
         "/merit-data-report-2026/",
         "/merit-list/computer-science/",
-        "/merit-list/pharm-d/"
+        "/merit-list/pharm-d/",
+        "/uvas-merit-list/"
       ],
       "ru_heading": "Punjab University ka merit kitna jata hai?",
       "updated_from_data": [
@@ -8209,7 +8210,8 @@
         "/iiui-aggregate-calculator/",
         "/mdcat-aggregate-calculator/",
         "/guides/what-is-closing-merit/",
-        "/methodology/"
+        "/methodology/",
+        "/uvas-merit-list/"
       ],
       "ru_heading": "UAF ka aggregate kaise nikalein?"
     },
@@ -8457,6 +8459,111 @@
       "ru_heading": "ITU ka merit kitna jata hai?",
       "updated_from_data": [
         "itu"
+      ]
+    },
+    {
+      "path": "/uvas-merit-list/",
+      "trust_label": "Closing merits as printed by UVAS",
+      "keyword": "uvas merit list",
+      "title": "UVAS Merit List {season_year}: DVM, Pharm-D Closing Merit",
+      "description": "UVAS merit list 2026, all campuses: DVM closed at 92.55% (male) and 92.62% (female), Pharm-D 92.28%, CS 86.72%. Every list, Phase II and 2025.",
+      "h1": "UVAS Merit List {season_year}: Closing Merit by Program",
+      "crumb": "UVAS merit list",
+      "subtitle": "Every Phase I and Phase II list of 2026, and the last merit of 2025, for Lahore, Pattoki, Jhang and Narowal",
+      "type": "content",
+      "template": "meritlist",
+      "schema_type": "CollectionPage",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "answer": "In the 2026 UVAS merit lists, DVM at Lahore (morning) closed at 92.55% for male and 92.62% for female candidates, and DVM evening at 83.02%. Pharm-D closed at 92.28% (morning) and 86.29% (evening), and BS Computer Science at 86.72%. UVAS counts 30% Matric and 70% Inter Part-I, with no entry test.",
+      "answer_source": "https://www.uvas.edu.pk/Merit-Lists/2026/UG-Merit-List.htm",
+      "content_file": "uvas-merit-list.html",
+      "faq": [
+        {
+          "q": "What is the UVAS DVM merit in 2026?",
+          "a": "Lahore morning closed at 92.55% for male and 92.62% for female candidates in the 3rd list. Lahore evening closed at 83.02% in the 6th list, Jhang morning at 87.36% (male) and 82.57% (female), and Narowal morning at 86.35% (male) and 82.62% (female)."
+        },
+        {
+          "q": "What is the UVAS Pharm-D merit?",
+          "a": "Pharm-D closed at 92.28% in the morning (6th list) and 86.29% in the evening (8th and last list) in 2026. In 2025 it was 93.49% and 86.43%."
+        },
+        {
+          "q": "Does UVAS need MDCAT for DVM or Pharm-D?",
+          "a": "UVAS ranks candidates on 30% Matric and 70% Intermediate Part-I. Its merit formula page lists no entry test, so an MDCAT score is not part of the UVAS merit."
+        },
+        {
+          "q": "Which UVAS program had the lowest merit in 2026?",
+          "a": "In the last Phase I lists, BBA evening closed lowest at 45.85%, then Medical Laboratory Technology at Ravi Campus at 47.01% and BBA afternoon at 48.40%."
+        },
+        {
+          "q": "How many merit lists does UVAS publish?",
+          "a": "In 2026 UVAS printed up to 8 lists in Phase I (Pharm-D evening had all 8, DVM Lahore morning only 3) and up to 3 lists in Phase II for vacant seats."
+        },
+        {
+          "q": "Is UVAS Phase II merit lower than Phase I?",
+          "a": "Not in 2026. In 16 of 17 programs the last Phase II merit was higher than the last Phase I merit; for example Biology in Lahore went from 51.48% to 78.29%. Only Dairy Technology closed lower."
+        },
+        {
+          "q": "What was the UVAS Computer Science merit?",
+          "a": "BS Computer Science closed at 86.72% in Lahore (morning), 73.35% in Lahore (evening) and 79.15% at Ravi Campus, Pattoki (morning) in 2026. In 2025 Lahore morning closed at 81.65%."
+        },
+        {
+          "q": "UVAS mein DVM ka merit kitna jata hai?",
+          "a": "2026 mein Lahore morning ka closing merit larkon ke liye 92.55% aur larkiyon ke liye 92.62% tha, aur evening ka 83.02%. Jhang aur Narowal mein morning merit 82.57% se 87.36% tak raha.",
+          "lang": "ur-Latn"
+        },
+        {
+          "q": "UVAS ka merit kaise banta hai?",
+          "a": "30% Matric aur 70% Inter Part-I (1st year) ke marks se. UVAS ke formula page par koi entry test nahi hai.",
+          "lang": "ur-Latn"
+        },
+        {
+          "q": "Kya UVAS ki Phase II list mein merit kam hota hai?",
+          "a": "2026 mein nahi hua: 17 mein se 16 programs ka Phase II merit Phase I ki last list se zyada raha, is liye apni pasand ke programs Phase I mein hi likhein.",
+          "lang": "ur-Latn"
+        }
+      ],
+      "roman_urdu": "<p>UVAS Lahore ka 2026 ka <strong>official closing merit</strong>: DVM morning larke 92.55%, larkiyan 92.62%, DVM evening 83.02%, Pharm-D morning 92.28% aur evening 86.29%, BS Computer Science 86.72%.</p><p>Merit 30% Matric aur 70% 1st year (Inter Part-I) ke marks se banta hai, entry test shamil nahi. Jhang aur Narowal campus mein DVM ka merit Lahore se 5 se 10 points kam raha. Apne number is page ke table se compare karein, aur Phase II ka intezar karne ke bajaye Phase I mein hi zyada programs likhein.</p>",
+      "sources": [
+        {
+          "label": "UVAS: UG Merit List 2026, Phase I (closing merit of every list)",
+          "url": "https://www.uvas.edu.pk/Merit-Lists/2026/UG-Merit-List.htm",
+          "fetched": "2026-12-29"
+        },
+        {
+          "label": "UVAS: UG Merit List 2026, Phase II (vacant seats)",
+          "url": "https://www.uvas.edu.pk/Merit-Lists/2026/UG-Merit-List-II.htm",
+          "fetched": "2026-12-29"
+        },
+        {
+          "label": "UVAS: Discipline Wise Last Year Merit 2025",
+          "url": "https://www.uvas.edu.pk/Admissions/undergraduate/merit-list/index.htm",
+          "fetched": "2026-12-29"
+        },
+        {
+          "label": "UVAS: Merit formula (30% Matric + 70% Inter Part-I)",
+          "url": "https://www.uvas.edu.pk/Admissions/undergraduate/merit-formula.php",
+          "fetched": "2026-12-29"
+        },
+        {
+          "label": "UVAS: Undergraduate Prospectus 2026 (eligibility, page 9)",
+          "url": "https://www.uvas.edu.pk/Merit-Lists/2026/prospectus-2026.pdf",
+          "fetched": "2026-12-29"
+        }
+      ],
+      "related": [
+        "/merit-list/pharm-d/",
+        "/merit-list/computer-science/",
+        "/pu-merit-list/",
+        "/uaf-aggregate-calculator/",
+        "/mdcat-merit-list/",
+        "/predictor/",
+        "/guides/what-is-closing-merit/",
+        "/merit-list/"
+      ],
+      "ru_heading": "UVAS ka merit kitna jata hai?",
+      "updated_from_data": [
+        "uvas"
       ]
     },
     {
@@ -9036,25 +9143,25 @@
     {
       "path": "/merit-list/computer-science/",
       "keyword": "bs computer science merit list",
-      "title": "BS Computer Science Merit List {season_year}: 6 Universities",
-      "description": "BS Computer Science closing merit at 6 universities in one table: COMSATS, PU, UET Lahore, ITU, KU and UET Taxila. Highest 88.26%, lowest 71.46%",
-      "h1": "BS Computer Science Merit List {season_year}: 6 Universities Compared",
+      "title": "BS Computer Science Merit List {season_year}: 7 Universities",
+      "description": "BS Computer Science closing merit at 7 universities in one table: COMSATS, PU, UVAS, UET Lahore, ITU, KU and UET Taxila. Highest 88.26%, lowest 48.86%",
+      "h1": "BS Computer Science Merit List {season_year}: 7 Universities Compared",
       "crumb": "BS CS merit",
-      "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, by university",
+      "subtitle": "Official closing merits of COMSATS, PU, UVAS, UET Lahore, ITU, KU and UET Taxila, by university",
       "parents": [
         "/merit-list/"
       ],
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
-      "updated": "2026-12-25",
+      "updated": "2026-12-29",
       "updated_from_data": true,
       "generated": true,
-      "trust_label": "Figures from official COMSATS, PU, UET Lahore, ITU, KU and UET Taxila lists",
+      "trust_label": "Figures from official COMSATS, PU, UVAS, UET Lahore, ITU, KU and UET Taxila lists",
       "program": "computer-science",
-      "answer": "Official BS Computer Science closing merits at 6 universities: highest COMSATS (Islamabad campus, Spring intake), 88.26% in the 2025 final list; lowest UET Lahore (RCET Gujranwala, Morning), 71.46% in the 2026 4th list. By university: COMSATS 85.00% to 88.26% (2025-2026); PU 71.88% to 87.18% (2024-2025); UET Lahore 71.46% to 85.37% (2026); ITU 81.27% (2025); KU 71.81% to 80.00% (2026); UET Taxila 77.98% to 78.18% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer": "Official BS Computer Science closing merits at 7 universities: highest COMSATS (Islamabad campus, Spring intake), 88.26% in the 2025 final list; lowest UVAS (Ravi Campus, Pattoki, Evening), 48.86% in the 2026 last list. By university: COMSATS 85.00% to 88.26% (2025-2026); PU 71.88% to 87.18% (2024-2025); UVAS 48.86% to 86.72% (2026); UET Lahore 71.46% to 85.37% (2026); ITU 81.27% (2025); KU 71.81% to 80.00% (2026); UET Taxila 77.98% to 78.18% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
-      "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UET Lahore, ITU, KU and UET Taxila, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]<h2>What the BS CS table shows</h2><p>Computer science has the most rows of any program on this site: 18 campus and shift combinations at six universities. Three things stand out.</p><p><strong>The same degree closes 14 points apart inside one university.</strong> UET Lahore's main campus closed at 85.37% in the 2026 4th list, while its Narowal and RCET Gujranwala campuses closed at 72.70% and 71.46% with the same ECAT-based formula. PU shows the same pattern: PUCIT New Campus 87.18%, Gujranwala 81.77%, Jhelum 71.88%. If your aggregate is in the low 70s, a sub-campus is the realistic CS seat, and it is the same university's degree.</p><p><strong>Whether the entry test counts changes who gets in.</strong> At PU the entry test is 25% of the merit and the academic record (Matric ÷ 4 + FSc) 75%, so PUCIT still leans on board marks. At UET (ECAT 33%), COMSATS (NAT 50%) and ITU (own test 50%) a strong test can do more to make up for weaker FSc marks. KU ranks by Intermediate marks among students who pass its entrance test, so KU's 80% means 80% in Inter.</p><p><strong>Evening and self-supporting seats close lower.</strong> PUCIT New Campus closed at 87.18% (morning) against 83.33% (evening / replica / self-support) in 2025; KU's BSCS at 80.00% (morning) against 71.81% (evening) in 2026.</p>",
+      "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UVAS, UET Lahore, ITU, KU and UET Taxila, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]<h2>What the BS CS table shows</h2><p>Computer science has the most rows of any program on this site: 22 campus and shift combinations at seven universities. Three things stand out.</p><p><strong>The same degree closes 14 points apart inside one university.</strong> UET Lahore's main campus closed at 85.37% in the 2026 4th list, while its Narowal and RCET Gujranwala campuses closed at 72.70% and 71.46% with the same ECAT-based formula. PU shows the same pattern: PUCIT New Campus 87.18%, Gujranwala 81.77%, Jhelum 71.88%. If your aggregate is in the low 70s, a sub-campus is the realistic CS seat, and it is the same university's degree.</p><p><strong>Whether the entry test counts changes who gets in.</strong> At PU the entry test is 25% of the merit and the academic record (Matric ÷ 4 + FSc) 75%, so PUCIT still leans on board marks. At UET (ECAT 33%), COMSATS (NAT 50%) and ITU (own test 50%) a strong test can do more to make up for weaker FSc marks. UVAS has no entry test at all: it counts 70% Inter Part-I and 30% Matric, so its 86.72% (Lahore, morning, 2026) is a board-marks figure. KU ranks by Intermediate marks among students who pass its entrance test, so KU's 80% means 80% in Inter.</p><p><strong>Evening and self-supporting seats close lower.</strong> PUCIT New Campus closed at 87.18% (morning) against 83.33% (evening / replica / self-support) in 2025; KU's BSCS at 80.00% (morning) against 71.81% (evening) in 2026; UVAS Lahore 86.72% (morning) against 73.35% (evening) in 2026. The lowest row, UVAS evening at Ravi Campus, Pattoki (48.86%), is a Phase I figure: when UVAS filled the seats still vacant in Phase II, that program closed at 67.30%.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for BS Computer Science?",
@@ -9062,7 +9169,7 @@
         },
         {
           "q": "Which university has the lowest merit for BS Computer Science?",
-          "a": "UET Lahore (RCET Gujranwala, Morning): 71.46% in the 2026 4th list. Its aggregate uses UET Lahore's own formula, so check your aggregate with the UET Lahore calculator before comparing."
+          "a": "UVAS (Ravi Campus, Pattoki, Evening): 48.86% in the 2026 last list. Its aggregate uses UVAS's own formula, so work out your aggregate with the formula on the UVAS merit list page before comparing."
         },
         {
           "q": "What is the BS Computer Science merit at COMSATS?",
@@ -9071,6 +9178,10 @@
         {
           "q": "What is the BS Computer Science merit at PU?",
           "a": "From 87.18% at BS Computer Science (PUCIT), Lahore (New Campus), Morning (2025) down to 71.88% at BS Computer Science, Jhelum Campus, Morning (2025), open merit, last merit list."
+        },
+        {
+          "q": "What is the BS Computer Science merit at UVAS?",
+          "a": "From 86.72% at Lahore, Morning (2026) down to 48.86% at Ravi Campus, Pattoki, Evening (2026), open merit, last list."
         },
         {
           "q": "What is the BS Computer Science merit at UET Lahore?",
@@ -9095,15 +9206,15 @@
         {
           "q": "BS Computer Science ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "Official lists mein BS Computer Science ka closing merit 71.46% (UET Lahore) se 88.26% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+          "a": "Official lists mein BS Computer Science ka closing merit 48.86% (UVAS) se 88.26% (COMSATS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
         },
         {
           "q": "Kam merit par BS Computer Science kahan milta hai?",
           "lang": "ur-Latn",
-          "a": "Is table mein sab se kam closing merit UET Lahore (RCET Gujranwala, Morning) ka tha: 71.46% (2026). Lekin yeh UET Lahore ke apne formula par hai."
+          "a": "Is table mein sab se kam closing merit UVAS (Ravi Campus, Pattoki, Evening) ka tha: 48.86% (2026). Lekin yeh UVAS ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan BS Computer Science ka <strong>official closing merit</strong> 6 universities (COMSATS, PU, UET Lahore, ITU, KU aur UET Taxila) ka aik table mein hai, har university alag. Sab se zyada 88.26% (COMSATS) aur sab se kam 71.46% (UET Lahore) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan BS Computer Science ka <strong>official closing merit</strong> 7 universities (COMSATS, PU, UVAS, UET Lahore, ITU, KU aur UET Taxila) ka aik table mein hai, har university alag. Sab se zyada 88.26% (COMSATS) aur sab se kam 48.86% (UVAS) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "BS Computer Science ka merit kitna jata hai?",
       "sources": [
         {
@@ -9120,6 +9231,11 @@
           "label": "University of the Punjab (PU), Lahore: official closing merit, 2024",
           "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2024.pdf",
           "fetched": "2026-10-31"
+        },
+        {
+          "label": "UVAS, UG Merit List 2026, Phase I (closing merit of every list)",
+          "url": "https://www.uvas.edu.pk/Merit-Lists/2026/UG-Merit-List.htm",
+          "fetched": "2026-12-29"
         },
         {
           "label": "UET Lahore, Merit List No. 4, Undergraduate Fall 2026: closing merit report",
@@ -9155,6 +9271,7 @@
       "related": [
         "/comsats-merit-list/",
         "/pu-merit-list/",
+        "/uvas-merit-list/",
         "/uet-merit-list/",
         "/itu-merit-list/",
         "/ku-merit-list/",
@@ -9184,7 +9301,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
-      "updated": "2026-12-25",
+      "updated": "2026-12-29",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official COMSATS, PU, UET Lahore, UET Taxila and KU lists",
@@ -9311,7 +9428,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
-      "updated": "2026-12-25",
+      "updated": "2026-12-29",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official COMSATS, PU, ITU, UET Lahore and KU lists",
@@ -9423,7 +9540,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
-      "updated": "2026-12-25",
+      "updated": "2026-12-29",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official UET Lahore, PU, COMSATS and UET Taxila lists",
@@ -9514,33 +9631,37 @@
     {
       "path": "/merit-list/pharm-d/",
       "keyword": "pharm-d merit list",
-      "title": "Pharm-D Merit List {season_year}: PU, KU, COMSATS",
-      "description": "Pharm-D closing merit at 3 universities in one table: PU, KU and COMSATS. Highest 91.34%, lowest 67.60%. Official lists, year and campus for each.",
-      "h1": "Pharm-D Merit List {season_year}: 3 Universities Compared",
+      "title": "Pharm-D Merit List {season_year}: UVAS, PU, KU, COMSATS",
+      "description": "Pharm-D closing merit at 4 universities in one table: UVAS, PU, KU and COMSATS. Highest 92.28%, lowest 67.60%. Official lists, year and campus for each.",
+      "h1": "Pharm-D Merit List {season_year}: 4 Universities Compared",
       "crumb": "Pharm-D merit",
-      "subtitle": "Official closing merits of PU, KU and COMSATS, by university",
+      "subtitle": "Official closing merits of UVAS, PU, KU and COMSATS, by university",
       "parents": [
         "/merit-list/"
       ],
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
-      "updated": "2026-12-25",
+      "updated": "2026-12-29",
       "updated_from_data": true,
       "generated": true,
-      "trust_label": "Figures from official PU, KU and COMSATS lists",
+      "trust_label": "Figures from official UVAS, PU, KU and COMSATS lists",
       "program": "pharm-d",
-      "answer": "Official Pharm-D closing merits at 3 universities: highest PU (Lahore, Morning), 91.34% in the 2025 last merit list; lowest COMSATS (Lahore campus, Fall intake), 67.60% in the 2026 final list. By university: PU 81.00% to 91.34% (2025); KU 80.00% to 84.27% (2026); COMSATS 67.60% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
-      "answer_source": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
-      "content": "<p>Pharm-D closing merits from the official lists of PU, KU and COMSATS, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"pharm-d\"]<h2>Pharm-D: the morning seat is the hard one</h2><p>PU's morning Pharm-D closed at 91.34% in the 2025 last merit list, the highest figure on any program page of this site. The evening / replica / self-supporting seat at PU closed ten points lower, at 81.00%. KU shows a smaller gap: 84.27% morning against 80.00% evening in 2026.</p><p>COMSATS Lahore closed at 67.60% in its 2026 final list, but COMSATS weighs the NTS NAT at 50%, so that figure is not comparable with PU's, whose rules give 75% to the academic record and 25% to its entry test (the Pharm-D page itself prints \"as per basic criteria\", so confirm the split with the college). A pre-medical student with high board marks has the best chance at PU; a student with a strong NAT score and average board marks at COMSATS.</p>",
+      "answer": "Official Pharm-D closing merits at 4 universities: highest UVAS (Lahore, Morning), 92.28% in the 2026 last list; lowest COMSATS (Lahore campus, Fall intake), 67.60% in the 2026 final list. By university: UVAS 86.29% to 92.28% (2026); PU 81.00% to 91.34% (2025); KU 80.00% to 84.27% (2026); COMSATS 67.60% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer_source": "https://www.uvas.edu.pk/Merit-Lists/2026/UG-Merit-List.htm",
+      "content": "<p>Pharm-D closing merits from the official lists of UVAS, PU, KU and COMSATS, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"pharm-d\"]<h2>Pharm-D: the morning seat is the hard one</h2><p>UVAS Lahore has the highest Pharm-D figure here: the morning seat closed at 92.28% in its 2026 last list and the evening seat at 86.29%. UVAS takes no entry test and counts 70% Inter Part-I and 30% Matric, so only board marks can lift you there.</p><p>PU's morning Pharm-D closed at 91.34% in the 2025 last merit list. The evening / replica / self-supporting seat at PU closed ten points lower, at 81.00%. KU shows a smaller gap: 84.27% morning against 80.00% evening in 2026.</p><p>COMSATS Lahore closed at 67.60% in its 2026 final list, but COMSATS weighs the NTS NAT at 50%, so that figure is not comparable with PU's, whose rules give 75% to the academic record and 25% to its entry test (the Pharm-D page itself prints \"as per basic criteria\", so confirm the split with the college). A pre-medical student with a very strong 1st year result fits UVAS, one with high marks in the full FSc fits PU, and one with a strong NAT score and average board marks fits COMSATS.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for Pharm-D?",
-          "a": "PU (Lahore, Morning): 91.34% in the 2025 last merit list. That is the highest percentage on this page, but on PU's own formula: it does not prove the seat is harder to get than one at a university with a lower figure."
+          "a": "UVAS (Lahore, Morning): 92.28% in the 2026 last list. That is the highest percentage on this page, but on UVAS's own formula: it does not prove the seat is harder to get than one at a university with a lower figure."
         },
         {
           "q": "Which university has the lowest merit for Pharm-D?",
           "a": "COMSATS (Lahore campus, Fall intake): 67.60% in the 2026 final list. Its aggregate uses COMSATS's own formula, so check your aggregate with the COMSATS calculator before comparing."
+        },
+        {
+          "q": "What is the Pharm-D merit at UVAS?",
+          "a": "From 92.28% at Lahore, Morning (2026) down to 86.29% at Lahore, Evening (2026), open merit, last list."
         },
         {
           "q": "What is the Pharm-D merit at PU?",
@@ -9561,7 +9682,7 @@
         {
           "q": "Pharm-D ka merit kitna jata hai?",
           "lang": "ur-Latn",
-          "a": "Official lists mein Pharm-D ka closing merit 67.60% (COMSATS) se 91.34% (PU) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
+          "a": "Official lists mein Pharm-D ka closing merit 67.60% (COMSATS) se 92.28% (UVAS) tak raha. Har university ka formula alag hai, is liye apna aggregate har university ke calculator se nikalein."
         },
         {
           "q": "Kam merit par Pharm-D kahan milta hai?",
@@ -9569,9 +9690,14 @@
           "a": "Is table mein sab se kam closing merit COMSATS (Lahore campus, Fall intake) ka tha: 67.60% (2026). Lekin yeh COMSATS ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan Pharm-D ka <strong>official closing merit</strong> 3 universities (PU, KU aur COMSATS) ka aik table mein hai, har university alag. Sab se zyada 91.34% (PU) aur sab se kam 67.60% (COMSATS) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan Pharm-D ka <strong>official closing merit</strong> 4 universities (UVAS, PU, KU aur COMSATS) ka aik table mein hai, har university alag. Sab se zyada 92.28% (UVAS) aur sab se kam 67.60% (COMSATS) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "Pharm-D ka merit kitna jata hai?",
       "sources": [
+        {
+          "label": "UVAS, UG Merit List 2026, Phase I (closing merit of every list)",
+          "url": "https://www.uvas.edu.pk/Merit-Lists/2026/UG-Merit-List.htm",
+          "fetched": "2026-12-29"
+        },
         {
           "label": "PU, Undergraduate Programs Merit of Last Year 2025 (basic criteria and closing merit)",
           "url": "https://pu.edu.pk/downloads/Merit-of-Last-Year-2025.pdf",
@@ -9589,6 +9715,7 @@
         }
       ],
       "related": [
+        "/uvas-merit-list/",
         "/pu-merit-list/",
         "/ku-merit-list/",
         "/comsats-merit-list/",
@@ -9617,7 +9744,7 @@
       "type": "content",
       "template": "default",
       "published": "2026-12-03",
-      "updated": "2026-12-25",
+      "updated": "2026-12-29",
       "updated_from_data": true,
       "generated": true,
       "trust_label": "Figures from official COMSATS, UET Lahore and PU lists",

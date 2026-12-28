@@ -27,6 +27,11 @@
       "status": "UET Lahore's Undergraduate Fall 2026 admissions are closed: Merit Lists 1 to 4 (PDFs dated 24 July to 20 August 2026), the left-over seats list (8 September) and waiting-queue lists up to No. 12 (PDF dated 12 October) are out. The table opens on the Fall 2026 4th Merit List, the last list with automatic transfers to higher preferences.",
       "source_url": "https://admission.uet.edu.pk/downloads",
       "checked": "2026-11-02"
+    },
+    "uvas": {
+      "status": "UVAS admissions 2026 are complete: Phase I ran to the 8th and last list (dues by 13 October 2026) and Phase II for vacant seats to its 3rd and last list (13 October). The next lists are expected with the 2027 admissions; the 1st list of 2026 had a dues date of 24 August.",
+      "source_url": "https://www.uvas.edu.pk/Merit-Lists/2026/UG-Merit-List.htm",
+      "checked": "2026-12-29"
     }
   },
   "events": [

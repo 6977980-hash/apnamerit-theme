@@ -2,6 +2,12 @@
   "_note": "Student-facing change log (idea 5, 2026-11-01). One entry per new official list parsed, new page or date change: date YYYY-MM-DD, title (<= 110 chars), text (one sentence), url (site path or https). Rendered by [am_updates] on /updates/ and as RSS at /updates/feed/. The owner posts each entry on the WhatsApp Channel (site.json social.whatsapp_channel). Add the newest entry anywhere; the page sorts by date.",
   "updates": [
     {
+      "date": "2026-12-29",
+      "title": "New page: UVAS merit list 2026 for DVM, Pharm-D and 13 other programs",
+      "text": "Closing merit of every Phase I and Phase II list at Lahore, Pattoki, Jhang and Narowal, with the 2025 figures: DVM 92.55% (male) and 92.62% (female), Pharm-D 92.28%.",
+      "url": "/uvas-merit-list/"
+    },
+    {
       "date": "2026-12-28",
       "title": "NUMS 8th and final MBBS selection list 2026-27: closing merit of all eight colleges",
       "text": "Open merit closed from 88.23% (CMH Multan) to 84.76% (KIMS Karachi); NUMS says no further list will follow. Fee due before 9:00 AM on 31 December, and the BDS process starts in the first week of January 2027.",

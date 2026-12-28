@@ -99,12 +99,15 @@ function am_sc_program_merit( $atts ): string {
 	// What each university's figure is: its list and category (they are not on one scale).
 	$how  = '';
 	$calc = '';
+	$none = ''; // universities without a calculator here: their formula is on the merit list page
 	$src  = '';
 	$seen = array();
 	foreach ( $unis as $slug => $r ) {
 		$how .= '<li><strong>' . esc_html( $r['name'] ) . ':</strong> ' . esc_html( am_list_label( $r['list'] ) . ', ' . am_cat_label( $r['category'] ) ) . '.</li>';
 		if ( '' !== $r['calc'] ) {
 			$calc .= ( '' !== $calc ? ' · ' : '' ) . '<a href="' . esc_url( $r['calc'] ) . '">' . esc_html( $r['short'] ) . '</a>';
+		} elseif ( '' !== $r['url'] ) {
+			$none .= ' For ' . esc_html( $r['short'] ) . ', the formula is on the <a href="' . esc_url( home_url( strtok( $r['url'], '#' ) ) ) . '">' . esc_html( $r['short'] ) . ' merit list</a> page.';
 		}
 	}
 	foreach ( $rows as $r ) {
@@ -118,7 +121,7 @@ function am_sc_program_merit( $atts ): string {
 		. '<p>Each university works out the aggregate with its own formula and entry test, so the same percentage does not mean the same thing everywhere: 80% at one university is not 80% at another. Compare your own aggregate for each university with that university\'s row. Every figure is the official closing merit of the list named below, for the newest year the university has published.</p>'
 		. '<ul>' . $how . '</ul>'
 		. '<h2 id="your-aggregate">Check your own aggregate</h2>'
-		. '<p>Enter your marks once in the <a href="/aggregate-calculator/">all-universities aggregate calculator</a> to see your aggregate for each of them, or open one calculator: ' . $calc . '. The <a href="/predictor/">merit predictor</a> then marks every program Strong, Borderline or Unlikely.</p>'
+		. '<p>Enter your marks once in the <a href="/aggregate-calculator/">all-universities aggregate calculator</a> to see your aggregate for each of them, or open one calculator: ' . $calc . '.' . $none . ' The <a href="/predictor/">merit predictor</a> then marks every program Strong, Borderline or Unlikely.</p>'
 		. '<h2 id="sources-table">Official documents behind the table</h2><ul>' . $src . '</ul>';
 	return $out;
 }

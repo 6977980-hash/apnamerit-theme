@@ -529,6 +529,39 @@
      "fetched": "2026-11-05"
     }
    ]
+  },
+  {
+   "slug": "uvas",
+   "name": "University of Veterinary and Animal Sciences (UVAS), Lahore",
+   "website": "https://www.uvas.edu.pk/",
+   "field": "general",
+   "documents": [
+    {
+     "label": "UG Merit List 2026, Phase I (closing merit of every list)",
+     "url": "https://www.uvas.edu.pk/Merit-Lists/2026/UG-Merit-List.htm",
+     "fetched": "2026-12-29"
+    },
+    {
+     "label": "UG Merit List 2026, Phase II (vacant seats)",
+     "url": "https://www.uvas.edu.pk/Merit-Lists/2026/UG-Merit-List-II.htm",
+     "fetched": "2026-12-29"
+    },
+    {
+     "label": "Discipline Wise Last Year Merit 2025",
+     "url": "https://www.uvas.edu.pk/Admissions/undergraduate/merit-list/index.htm",
+     "fetched": "2026-12-29"
+    },
+    {
+     "label": "Merit formula (30% Matric + 70% Inter Part-I)",
+     "url": "https://www.uvas.edu.pk/Admissions/undergraduate/merit-formula.php",
+     "fetched": "2026-12-29"
+    },
+    {
+     "label": "Undergraduate Prospectus 2026 (eligibility, page 9)",
+     "url": "https://www.uvas.edu.pk/Merit-Lists/2026/prospectus-2026.pdf",
+     "fetched": "2026-12-29"
+    }
+   ]
   }
  ]
 }

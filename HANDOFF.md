@@ -2,6 +2,14 @@
 
 
 
+## UVAS merit list (v0.73.0, 2026-12-29)
+
+Owner: "UVAS page bna do". `/uvas-merit-list/`, data in `data/universities/uvas.json`. No UVAS calculator (owner rule: no new calculators); the formula (30% Matric + 70% Inter Part-I) is explained on the page.
+- 'Last list' = last figure UVAS printed per program in Phase I (list number in `note`); 'Phase II last list' = second round; 2025 = "Discipline Wise Last Year Merit 2025". The list-by-list tables are static HTML in content/uvas-merit-list.html.
+- Next season: UVAS lists start in late August 2027 (www.uvas.edu.pk/Merit-Lists/<year>/UG-Merit-List.htm, plain HTML, opens from the container). Parse with HTML comments stripped: the pages keep old rows in comments.
+- After data changes run `python3 scripts/program_pages.py`; the CS and Pharm-D explainers in data/programs.json quote UVAS figures.
+- UAF merit list page is planned for the second half of January 2027, after the AdSense re-review.
+
 ## NUMS 8th and final MBBS list (v0.72.0, 2026-12-29)
 
 - NUMS said the 8th list (28 Dec 2026) is the last for MBBS 2026-27; no more MBBS lists to watch. BDS starts in the first week of January 2027.
