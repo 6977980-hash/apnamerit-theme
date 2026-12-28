@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.72.0 (2026-12-29)
+
+- NUMS: 8th and final MBBS selection list of 28 December 2026 (NUMS: no further list) replaces the 7th on the hub, the 8 college pages, the predictor, the calculator page and the NUMS vs UHS guide.
+
 ## 0.71.0 (2026-12-27)
 
 GSC audit #5, P0 + P1 (approved by the owner):

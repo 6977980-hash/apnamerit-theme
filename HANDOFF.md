@@ -2,6 +2,11 @@
 
 
 
+## NUMS 8th and final MBBS list (v0.72.0, 2026-12-29)
+
+- NUMS said the 8th list (28 Dec 2026) is the last for MBBS 2026-27; no more MBBS lists to watch. BDS starts in the first week of January 2027.
+- `scripts/college_pages.py` prints "8th and final" when the row's `note` starts with "Eighth and final"; next season's rows fall back to "newest".
+
 ## GSC audit #5 fixes (v0.71.0, 2026-12-27)
 
 Report: project files `apnamerit.com/gsc/gsc-audit-2026-12-26.md`. Owner picked P0 + P1.

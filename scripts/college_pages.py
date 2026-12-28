@@ -246,18 +246,20 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
         tok = "{year:nums}" if nums else "{year:uhs}"
         nf = None
         if nums:
+            fin = r.get("note", "").startswith("Eighth and final")  # NUMS called the 8th 2026-27 list its last (28 Dec 2026)
+            en, ru_l = ("8th and final", "8th aur final") if fin else ("newest", "newest")
             prev = next((p for p in rows if p["campus"] == campus and p["year"] == year - 1 and p["list"] not in ("1st", "1st list")), None)
             z = prev["closing"] if prev else None
-            answer = (f"{campus} closed at {pct(x)} on open merit in NUMS's newest {sess} MBBS selection list"
+            answer = (f"{campus} closed at {pct(x)} on open merit in NUMS's {en} {sess} MBBS selection list"
                       + (f", {'down' if x < z else 'up'} from {pct(z)} in {year - 1}-{str(year)[2:]}" if z is not None else "")
                       + f". It had the {rank} closing merit of the {n} NUMS-affiliated private MBBS colleges.")
             faq = [{"q": f"What was the {s} merit in {sess}?",
-                    "a": f"{pct(x)} on open merit, the lowest aggregate in NUMS's newest {sess} MBBS selection list for {s}."}]
+                    "a": f"{pct(x)} on open merit, the lowest aggregate in NUMS's {en} {sess} MBBS selection list for {s}."}]
             if z is not None:
                 faq.append({"q": f"What was the {s} merit in {year - 1}-{str(year)[2:]}?",
                             "a": f"{pct(z)} in the last NUMS selection list of session {year - 1}-{str(year)[2:]}, so {sess} closed {abs(round(x, 2) - round(z, 2)):.2f} points {'lower' if x < z else 'higher'}."})
-            desc_head = f"{s} merit list {sess}: MBBS closed at {pct(x)} in the newest NUMS list" + (f", {pct(z)} in {year - 1}-{str(year)[2:]}" if z is not None else "")
-            ru_figs = f"NUMS ki newest {sess} list mein {s} ka MBBS open merit <strong>{pct(x)}</strong> par close hua" + (f"; {year - 1}-{str(year)[2:]} mein {pct(z)} tha." if z is not None else ".")
+            desc_head = f"{s} merit list {sess}: MBBS closed at {pct(x)} in the {en} NUMS list" + (f", {pct(z)} in {year - 1}-{str(year)[2:]}" if z is not None else "")
+            ru_figs = f"NUMS ki {ru_l} {sess} list mein {s} ka MBBS open merit <strong>{pct(x)}</strong> par close hua" + (f"; {year - 1}-{str(year)[2:]} mein {pct(z)} tha." if z is not None else ".")
             ans_src = r["source_url"]
         else:
             first = next(p for p in rows if p["campus"] == campus and p["year"] == year and p["list"] == "1st")
@@ -329,7 +331,7 @@ def build_private(uni: dict, uhs: dict) -> list[dict]:
             alt = [". Every list and rank."] if len(desc_head) + len(first) > 155 else []
         desc = fit(desc_head, [first] + alt + [" Official data.", " Updated."])
         if nums:
-            sources = [{"label": f"NUMS newest {sess} MBBS selection list, {s}", "url": r["source_url"], "fetched": uni["updated"]}]
+            sources = [{"label": f"NUMS {en} {sess} MBBS selection list, {s}", "url": r["source_url"], "fetched": uni["updated"]}]
             if z is not None:
                 sources.append({"label": f"NUMS last {year - 1}-{str(year)[2:]} MBBS selection list, {s}", "url": prev["source_url"].replace("http://", "https://", 1), "fetched": "2026-11-01"})
             sources.append({"label": f"NUMS: merit lists for private-sector affiliated medical colleges, MBBS open merit, session 2025-26",
