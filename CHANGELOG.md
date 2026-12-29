@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.73.1 (2026-12-29)
+
+- NUMS hub: title and H1 name the 8th and final MBBS list ("nums 8th merit list" is its top new query).
+
 ## 0.73.0 (2026-12-29)
 
 - New page `/uvas-merit-list/`: UVAS Phase I and Phase II closing merit of 2026, list by list, and the last merit of 2025, for Lahore, Ravi Campus, Jhang and Narowal (`data/universities/uvas.json`, 146 records), with formula, minimum marks and 2025-26 changes.
