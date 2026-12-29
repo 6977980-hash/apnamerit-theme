@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.75.0 (2026-12-30)
+
+New year wording review:
+- "Last year" / "this year" next to 2025 or 2024 figures now names the year (UHS, PU, UET Taxila, private MBBS trend, college profiles, FAQs, Roman Urdu), so nothing is wrong from 1 January 2027.
+- NUST calculator is for 2027: formula re-read on nust.edu.pk, NET 2027 schedule and FAQ added.
+- Home shows the season as 2026-27. Merit list and other calculator titles stay on 2026 until their 2027 admissions open.
+
 ## 0.74.2 (2026-12-29)
 
 - UHS 5th list: hand-written mentions of the newest public list updated on the UHS admission, not-selected, result next steps, marks-needed, closing merit and MDCAT hub texts.

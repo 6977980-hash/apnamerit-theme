@@ -2,6 +2,12 @@
 
 
 
+## New year wording (v0.75.0, 2026-12-30)
+
+- Next to a fixed figure write the literal year, never "last year" / "this year".
+- /nust-aggregate-calculator/ carries a literal 2027 (NET 2027 registration is open); move it by hand to 2028 when NET 2028 opens. Refresh its NET table when NUST changes the tentative dates.
+- `season_year` stays 2026 until May-June 2027: UHS, NUMS and KU 2026-27 admissions are running and searches still say 2026. If another university opens 2027 admissions earlier, give its calculator a literal 2027 after re-reading the formula.
+
 ## NUMS hub title (v0.74.1, 2026-12-29)
 
 - Title and H1 name the 8th and final MBBS list. When the first BDS 2026-27 list is out (January 2027), move BDS to the front of both.

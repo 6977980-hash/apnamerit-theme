@@ -62,7 +62,7 @@ function am_home_hero( array $page ): string {
 
 	return '<section class="am-hero">'
 		. '<div class="am-hero-text">'
-		. '<p class="am-eyebrow">Admission season ' . esc_html( (string) am_site( 'season_year' ) ) . '</p>'
+		. '<p class="am-eyebrow">Admission season ' . esc_html( am_site( 'season_year' ) . '-' . substr( (string) ( (int) am_site( 'season_year' ) + 1 ), -2 ) ) . '</p>'
 		. '<h1>' . esc_html( $h1 ) . '</h1>'
 		. '<p class="am-hero-lead">Get your aggregate in seconds and, for universities that publish closing merits, see where you could get in.</p>'
 		. ( function_exists( 'am_live_html' ) && '' !== ( $am_live = am_live_html( 'uhs' ) ) ? $am_live : am_home_next() )
@@ -219,7 +219,7 @@ function am_home_steps(): string {
 	$steps = array(
 		array( 'Enter your marks', 'Matric, FSc (or Part-I) and your entry test. Not sure of a percentage? Use the <a href="' . esc_url( home_url( '/percentage-calculator/' ) ) . '">percentage calculator</a>.' ),
 		array( 'Get your aggregate', 'Worked out with the university\'s own published weights, with the formula and its source shown.' ),
-		array( 'Compare with closing merit', 'See where last year\'s official lists say you would have got in, then open the <a href="' . esc_url( home_url( '/predictor/' ) ) . '">merit predictor</a>.' ),
+		array( 'Compare with closing merit', 'See where the newest official lists say you would have got in, then open the <a href="' . esc_url( home_url( '/predictor/' ) ) . '">merit predictor</a>.' ),
 	);
 	$li = '';
 	foreach ( $steps as $i => $s ) {

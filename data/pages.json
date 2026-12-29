@@ -9,7 +9,7 @@
       "title": "Aggregate Calculator Pakistan {season_year} – All Universities",
       "description": "Free aggregate calculator for MDCAT, UET, NUST, COMSATS, FAST and PU. Get your aggregate, then see last year's closing merit and where you can get in.",
       "h1": "Aggregate Calculator for Pakistani Universities ({season_year})",
-      "content": "<p class=\"am-lead\">Calculate your aggregate and, for universities that publish closing merits, see where you could get in, and open the full merit list for MDCAT, UET, NUST, COMSATS, FAST, PU and more.</p>\n<p>Need your Matric or FSc percentage first? Use the <a href=\"/percentage-calculator/\">percentage calculator</a>. Already know your aggregate? The <a href=\"/predictor/\">merit predictor</a> checks it against {predict_count} programs. Or browse <a href=\"/aggregate-calculator/\">all aggregate calculators</a> and <a href=\"/merit-list/\">all merit lists</a>.</p>\n<h2>Start with MDCAT</h2>\n<ul>\n<li><a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a>: the PMDC formula (50% MDCAT, 40% FSc, 10% Matric) with last year's MBBS and BDS closing merits.</li>\n<li><a href=\"/mdcat-merit-list/\">MDCAT merit list {season_year}</a>: MBBS and BDS closing merit {year:uhs} for every UHS Punjab public and private college.</li>\n<li><a href=\"/mdcat-passing-marks/\">MDCAT passing marks</a> (55% MBBS, 50% BDS, FSc 60%) and the <a href=\"/uhs-mbbs-admission/\">UHS MBBS/BDS admission schedule</a> with every official date.</li>\n<li><a href=\"/guides/mdcat-aggregate-formula/\">How to calculate MDCAT aggregate</a> and <a href=\"/guides/what-is-closing-merit/\">what closing merit means</a>.</li>\n</ul>\n<h2>Engineering and computing</h2>\n<ul>\n<li><a href=\"/uet-taxila-aggregate-calculator/\">UET Taxila aggregate calculator</a> (33% ECAT, 50% FSc Part-I, 17% Matric) and the <a href=\"/uet-taxila-merit-list/\">UET Taxila merit list</a> with official closing merits.</li>\n<li><a href=\"/nust-aggregate-calculator/\">NUST aggregate calculator</a> (75% NET, 15% FSc Part-1, 10% Matric).</li>\n<li><a href=\"/comsats-aggregate-calculator/\">COMSATS aggregate calculator</a> (50% NTS, 40% FSc, 10% Matric).</li>\n<li><a href=\"/uet-peshawar-aggregate-calculator/\">UET Peshawar aggregate calculator</a> (50% entrance test, 40% FSc Part-I, 10% Matric).</li>\n<li><a href=\"/ned-aggregate-calculator/\">NED aggregate calculator</a> (60% NED test, 40% HSC Part-I).</li>\n<li><a href=\"/fast-aggregate-calculator/\">FAST aggregate calculator</a> for computing and engineering programs.</li>\n<li><a href=\"/giki-aggregate-calculator/\">GIKI aggregate calculator</a> (85% test, 15% Matric).</li>\n<li><a href=\"/guides/1st-2nd-final-merit-list/\">1st vs 2nd vs final merit list</a>: how much merit drops between lists.</li>\n</ul>\n<h2>Punjab University and general universities</h2>\n<ul>\n<li><a href=\"/pu-aggregate-calculator/\">PU aggregate calculator</a>: Punjab University's basic criteria, (Matric ÷ 4 + FSc) ÷ 1375, plus the 75/25 entry-test formula.</li>\n<li><a href=\"/pu-merit-list/\">PU merit list {season_year}</a>: closing merit {year:pu} for 257 BS programs and shifts, including <a href=\"/pu-merit-list/#pucit\">PUCIT</a>.</li>\n<li><a href=\"/iiui-aggregate-calculator/\">IIUI aggregate calculator</a> (40% Matric, 60% FSc; or 15/25/60 with a test).</li>\n<li><a href=\"/uaf-aggregate-calculator/\">UAF aggregate calculator</a> (30% Matric, 30% FSc Part-I, 40% entry test).</li>\n<li><a href=\"/air-aggregate-calculator/\">Air University aggregate calculator</a> (engineering 10/50/40, other programs 15/35/50).</li>\n<li><a href=\"/bahria-aggregate-calculator/\">Bahria aggregate calculator</a> (60% test, 30% FSc, 10% Matric) and <a href=\"/itu-aggregate-calculator/\">ITU aggregate calculator</a> (BS CS: 15% Matric, 35% FSc, 50% test).</li>\n<li><a href=\"/ku-merit-list/\">KU merit list {season_year}</a>: Karachi University closing percentages for test-based programmes, Pharm-D and Visual Studies.</li>\n</ul>\n<p>What changed this year? Read the <a href=\"/merit-data-report-2026/\">merit data report 2026</a>. UET Lahore and more universities are being added next. Every number links to its official source; see how we collect them in our <a href=\"/methodology/\">methodology</a>.</p>",
+      "content": "<p class=\"am-lead\">Calculate your aggregate and, for universities that publish closing merits, see where you could get in, and open the full merit list for MDCAT, UET, NUST, COMSATS, FAST, PU and more.</p>\n<p>Need your Matric or FSc percentage first? Use the <a href=\"/percentage-calculator/\">percentage calculator</a>. Already know your aggregate? The <a href=\"/predictor/\">merit predictor</a> checks it against {predict_count} programs. Or browse <a href=\"/aggregate-calculator/\">all aggregate calculators</a> and <a href=\"/merit-list/\">all merit lists</a>.</p>\n<h2>Start with MDCAT</h2>\n<ul>\n<li><a href=\"/mdcat-aggregate-calculator/\">MDCAT aggregate calculator</a>: the PMDC formula (50% MDCAT, 40% FSc, 10% Matric) with official MBBS and BDS closing merits.</li>\n<li><a href=\"/mdcat-merit-list/\">MDCAT merit list {season_year}</a>: MBBS and BDS closing merit {year:uhs} for every UHS Punjab public and private college.</li>\n<li><a href=\"/mdcat-passing-marks/\">MDCAT passing marks</a> (55% MBBS, 50% BDS, FSc 60%) and the <a href=\"/uhs-mbbs-admission/\">UHS MBBS/BDS admission schedule</a> with every official date.</li>\n<li><a href=\"/guides/mdcat-aggregate-formula/\">How to calculate MDCAT aggregate</a> and <a href=\"/guides/what-is-closing-merit/\">what closing merit means</a>.</li>\n</ul>\n<h2>Engineering and computing</h2>\n<ul>\n<li><a href=\"/uet-taxila-aggregate-calculator/\">UET Taxila aggregate calculator</a> (33% ECAT, 50% FSc Part-I, 17% Matric) and the <a href=\"/uet-taxila-merit-list/\">UET Taxila merit list</a> with official closing merits.</li>\n<li><a href=\"/nust-aggregate-calculator/\">NUST aggregate calculator</a> (75% NET, 15% FSc Part-1, 10% Matric).</li>\n<li><a href=\"/comsats-aggregate-calculator/\">COMSATS aggregate calculator</a> (50% NTS, 40% FSc, 10% Matric).</li>\n<li><a href=\"/uet-peshawar-aggregate-calculator/\">UET Peshawar aggregate calculator</a> (50% entrance test, 40% FSc Part-I, 10% Matric).</li>\n<li><a href=\"/ned-aggregate-calculator/\">NED aggregate calculator</a> (60% NED test, 40% HSC Part-I).</li>\n<li><a href=\"/fast-aggregate-calculator/\">FAST aggregate calculator</a> for computing and engineering programs.</li>\n<li><a href=\"/giki-aggregate-calculator/\">GIKI aggregate calculator</a> (85% test, 15% Matric).</li>\n<li><a href=\"/guides/1st-2nd-final-merit-list/\">1st vs 2nd vs final merit list</a>: how much merit drops between lists.</li>\n</ul>\n<h2>Punjab University and general universities</h2>\n<ul>\n<li><a href=\"/pu-aggregate-calculator/\">PU aggregate calculator</a>: Punjab University's basic criteria, (Matric ÷ 4 + FSc) ÷ 1375, plus the 75/25 entry-test formula.</li>\n<li><a href=\"/pu-merit-list/\">PU merit list {season_year}</a>: closing merit {year:pu} for 257 BS programs and shifts, including <a href=\"/pu-merit-list/#pucit\">PUCIT</a>.</li>\n<li><a href=\"/iiui-aggregate-calculator/\">IIUI aggregate calculator</a> (40% Matric, 60% FSc; or 15/25/60 with a test).</li>\n<li><a href=\"/uaf-aggregate-calculator/\">UAF aggregate calculator</a> (30% Matric, 30% FSc Part-I, 40% entry test).</li>\n<li><a href=\"/air-aggregate-calculator/\">Air University aggregate calculator</a> (engineering 10/50/40, other programs 15/35/50).</li>\n<li><a href=\"/bahria-aggregate-calculator/\">Bahria aggregate calculator</a> (60% test, 30% FSc, 10% Matric) and <a href=\"/itu-aggregate-calculator/\">ITU aggregate calculator</a> (BS CS: 15% Matric, 35% FSc, 50% test).</li>\n<li><a href=\"/ku-merit-list/\">KU merit list {season_year}</a>: Karachi University closing percentages for test-based programmes, Pharm-D and Visual Studies.</li>\n</ul>\n<p>What changed in 2026? Read the <a href=\"/merit-data-report-2026/\">merit data report 2026</a>. UET Lahore and more universities are being added next. Every number links to its official source; see how we collect them in our <a href=\"/methodology/\">methodology</a>.</p>",
       "updated": "2026-12-25",
       "related": [
         "/predictor/",
@@ -186,7 +186,7 @@
       "path": "/mdcat-aggregate-calculator/",
       "keyword": "mdcat aggregate calculator",
       "title": "MDCAT Aggregate Calculator {season_year} (PMDC Formula)",
-      "description": "Free MDCAT aggregate calculator {season_year} with the PMDC formula: 50% MDCAT, 40% FSc, 10% Matric. See your aggregate and last year's MBBS closing merit.",
+      "description": "Free MDCAT aggregate calculator {season_year} with the PMDC formula: 50% MDCAT, 40% FSc, 10% Matric. See your aggregate and the official MBBS closing merit.",
       "h1": "MDCAT Aggregate Calculator {season_year}",
       "crumb": "MDCAT aggregate calculator",
       "subtitle": "PMDC formula: 50% MDCAT + 40% FSc + 10% Matric",
@@ -360,7 +360,7 @@
           "a": "Rs 53,030 in the first year of MBBS (Rs 50,000 tuition plus admission fee and charges) and Rs 50,630 to Rs 50,830 a year after that, for session 2026-27. Overseas Pakistani quota seats pay US$ 10,000 a year."
         },
         {
-          "q": "Pichhle saal MBBS ka merit kitna tha?",
+          "q": "2025 mein MBBS ka merit kitna tha?",
           "a": "2025 mein Punjab ke government MBBS colleges ka final open merit 93.51% se 94.87% tha. KEMU sab se upar 94.87% par aur Narowal Medical College sab se neeche 93.51% par close hua.",
           "lang": "ur-Latn"
         },
@@ -5279,7 +5279,7 @@
       "content_file": "mdcat-merit-list-bds.html",
       "faq": [
         {
-          "q": "What was last year's closing merit of BDS in Punjab (2025)?",
+          "q": "What was the closing merit of BDS in Punjab in 2025?",
           "a": "Public dental colleges closed between 93.42% and 93.46% in the final (13th) 2025-26 UHS list. Private dental colleges closed between 55.87% and 73.13% in the 3rd list."
         },
         {
@@ -5879,7 +5879,7 @@
           "a": "BDS applications opened on 15 December 2026. UHS extended the closing date from 30 December to 14 January 2027 (5:00 PM) for public dental colleges, 12 January for the other-province quota and 15 January for private dental colleges. The public BDS provisional merit is due on 22 January and the first selection list on 27 January 2027."
         },
         {
-          "q": "What was the UHS MBBS closing merit last year?",
+          "q": "What was the UHS MBBS closing merit in 2025?",
           "a": "In the 13th and final 2025 UHS list, Punjab public MBBS colleges closed between 93.51% (Narowal Medical College) and 94.87% (King Edward Medical University) on open merit."
         },
         {
@@ -5905,7 +5905,7 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>UHS session 2026-27 ki government MBBS ki <strong>5 selection lists</strong> aa chuki hain (paanchween 29 December 2026). BDS ki applications ki aakhri tareekh barha di gayi hai: government dental colleges ke liye <strong>14 January 2027, shaam 5 baje</strong>, doosre provinces ke quota ke liye 12 January aur private ke liye 15 January. Government BDS ki provisional merit list 22 January aur <strong>pehli selection list 27 January 2027</strong> ko hai.</p><p>Pichhle saal (2025) government MBBS colleges 93.51% se 94.87% par close hue. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">calculator</a> se nikalein aur <a href=\"/mdcat-passing-marks/\">eligibility</a> check karein.</p>",
+      "roman_urdu": "<p>UHS session 2026-27 ki government MBBS ki <strong>5 selection lists</strong> aa chuki hain (paanchween 29 December 2026). BDS ki applications ki aakhri tareekh barha di gayi hai: government dental colleges ke liye <strong>14 January 2027, shaam 5 baje</strong>, doosre provinces ke quota ke liye 12 January aur private ke liye 15 January. Government BDS ki provisional merit list 22 January aur <strong>pehli selection list 27 January 2027</strong> ko hai.</p><p>2025 mein government MBBS colleges 93.51% se 94.87% par close hue. Apna aggregate <a href=\"/mdcat-aggregate-calculator/\">calculator</a> se nikalein aur <a href=\"/mdcat-passing-marks/\">eligibility</a> check karein.</p>",
       "sources": [
         {
           "label": "UHS admission notice: MBBS & BDS, public-sector colleges of Punjab, session 2026-2027 (schedule, eligibility, procedure)",
@@ -5968,21 +5968,21 @@
     {
       "path": "/nust-aggregate-calculator/",
       "keyword": "nust aggregate calculator",
-      "title": "NUST Aggregate Calculator {season_year} (NET Formula)",
-      "description": "NUST aggregate calculator {season_year}: 75% NET, 15% FSc Part-1 and 10% Matric from NUST's merit generation criteria, plus the A level formula. Try it.",
-      "h1": "NUST Aggregate Calculator {season_year}",
+      "title": "NUST Aggregate Calculator 2027 (NET Formula)",
+      "description": "NUST aggregate calculator 2027: 75% NET, 15% FSc Part-1 and 10% Matric from NUST's merit generation criteria, plus the A level formula. Try it.",
+      "h1": "NUST Aggregate Calculator 2027",
       "crumb": "NUST aggregate calculator",
       "subtitle": "Official formula: 75% NET + 15% FSc Part-1 + 10% Matric",
       "type": "content",
       "template": "calculator",
       "published": "2026-10-31",
-      "updated": "2026-10-31",
-      "answer": "The NUST aggregate for {season_year} = 75% NUST Entry Test (NET) + 15% HSSC Part-1 + 10% SSC (Matric), per NUST's merit generation criteria for NET-basis admission. A level students get 25% on O level equivalence instead. Example: 70% in NET, 480/550 in FSc Part-1 and 1000/1100 in Matric give 74.68%.",
+      "updated": "2026-12-30",
+      "answer": "The NUST aggregate for 2027 admissions = 75% NUST Entry Test (NET) + 15% HSSC Part-1 + 10% SSC (Matric), per NUST's merit generation criteria for NET-basis admission. A level students get 25% on O level equivalence instead. Example: 70% in NET, 480/550 in FSc Part-1 and 1000/1100 in Matric give 74.68%.",
       "answer_source": "https://nust.edu.pk/admissions/undergraduates/merit-criteria-for-admission-on-net-basis/",
       "content_file": "nust-aggregate-calculator.html",
       "faq": [
         {
-          "q": "What is the NUST aggregate formula for {season_year}?",
+          "q": "What is the NUST aggregate formula for 2027?",
           "a": "75% NUST Entry Test (NET), 15% HSSC Part-1 (or HSSC, A level, equivalent or DAE) and 10% SSC (or O level / equivalent)."
         },
         {
@@ -5992,6 +5992,10 @@
         {
           "q": "What is the NUST formula for A level students?",
           "a": "Candidates in their final A level year get 25% weight on their O level equivalence marks from IBCC, plus 75% NET."
+        },
+        {
+          "q": "When is NET 2027?",
+          "a": "NUST's tentative NET 2027 schedule has four series. Series 2 registration is open from 13 December 2026 to 17 January 2027, with tests in Islamabad from 23 January 2027. Series 3 registration is in February and March and Series 4 in April and May 2027."
         },
         {
           "q": "How much does NET matter in the NUST aggregate?",
@@ -6022,7 +6026,12 @@
         {
           "label": "NUST: General Merit Generation Criteria for UG admission on NET basis",
           "url": "https://nust.edu.pk/admissions/undergraduates/merit-criteria-for-admission-on-net-basis/",
-          "fetched": "2026-10-31"
+          "fetched": "2026-12-30"
+        },
+        {
+          "label": "NUST: Dates to Remember, Schedule of NUST Entry Test 2027 (tentative)",
+          "url": "https://nust.edu.pk/admissions/undergraduates/dates-to-remember/",
+          "fetched": "2026-12-30"
         },
         {
           "label": "NUST UG admissions: Closing Merit Positions 2025",
@@ -6253,7 +6262,7 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>UET Taxila ka formula: <strong>entry test (ECAT/TCAT) 33%, FSc Part-I 50% aur Matric 17%</strong>. Hafiz-e-Quran ho to FSc mein 20 marks barh jate hain.</p><p>Misaal: test 300/400, FSc Part-I 500/550 (+20 Hafiz) aur Matric 700/1100 ho to aggregate 82.84% banta hai. Phir <a href=\"/uet-taxila-merit-list/\">UET Taxila merit list</a> se pichhle saal ka closing merit milayein.</p>",
+      "roman_urdu": "<p>UET Taxila ka formula: <strong>entry test (ECAT/TCAT) 33%, FSc Part-I 50% aur Matric 17%</strong>. Hafiz-e-Quran ho to FSc mein 20 marks barh jate hain.</p><p>Misaal: test 300/400, FSc Part-I 500/550 (+20 Hafiz) aur Matric 700/1100 ho to aggregate 82.84% banta hai. Phir <a href=\"/uet-taxila-merit-list/\">UET Taxila merit list</a> se newest official (2024 entry) closing merit milayein.</p>",
       "sources": [
         {
           "label": "UET Taxila admissions: Admission eligibility and merit formula",
@@ -7719,7 +7728,7 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>Punjab University ka open merit formula: <strong>75% academic record + 25% entry test</strong>. Academic record = (Matric ÷ 4 + FSc + additional marks) ÷ (Matric total ÷ 4 + FSc total). 2026 ke admissions mein BS ke liye entry test lazmi hai.</p><p>Misaal: Matric 1000/1100, FSc 950/1100 aur test 60/100 → 87.27 ka 75% + 60 ka 25% = <strong>80.45%</strong>. Engineering programs mein FSc 67% aur test 33% hai. Pichhle saal ka merit <a href=\"/pu-merit-list/\">PU merit list</a> par dekhein.</p>",
+      "roman_urdu": "<p>Punjab University ka open merit formula: <strong>75% academic record + 25% entry test</strong>. Academic record = (Matric ÷ 4 + FSc + additional marks) ÷ (Matric total ÷ 4 + FSc total). 2026 ke admissions mein BS ke liye entry test lazmi hai.</p><p>Misaal: Matric 1000/1100, FSc 950/1100 aur test 60/100 → 87.27 ka 75% + 60 ka 25% = <strong>80.45%</strong>. Engineering programs mein FSc 67% aur test 33% hai. 2025 ka merit <a href=\"/pu-merit-list/\">PU merit list</a> par dekhein.</p>",
       "sources": [
         {
           "label": "University of the Punjab: Admission Regulations 2026-27 (entry test mandatory, 75% + 25% weightage p. 7-8, basic criteria p. 22, engineering 67% + 33% p. 77-88)",
@@ -7819,7 +7828,7 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>Yeh Punjab University ka official <strong>closing merit 2025</strong> hai, yani har program mein pichhle saal admission kis merit par band hua. Pharm-D 91.34%, PUCIT CS 87.18% aur BBA (IBA) 81.79% sab se upar the.</p><p>Evening aur self-supporting seats ka merit aam taur par morning se 5 se 25 number kam hota hai. Apna merit <a href=\"/pu-aggregate-calculator/\">PU aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>Yeh Punjab University ka official <strong>closing merit 2025</strong> hai, yani har program mein 2025 mein admission kis merit par band hua. Pharm-D 91.34%, PUCIT CS 87.18% aur BBA (IBA) 81.79% sab se upar the.</p><p>Evening aur self-supporting seats ka merit aam taur par morning se 5 se 25 number kam hota hai. Apna merit <a href=\"/pu-aggregate-calculator/\">PU aggregate calculator</a> se nikalein.</p>",
       "sources": [
         {
           "label": "University of the Punjab: Undergraduate Programs Merit of Last Year 2025 (basic criteria + closing merit)",
@@ -8342,7 +8351,7 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>ITU Lahore mein BS CS aur AI ka formula: <strong>Matric 15% + FSc 35% + test 50%</strong>. Test mein kam az kam 50% chahiye, ya SAT/USAT se exemption le sakte hain.</p><p>Misaal: Matric 1000/1100, FSc 950/1100 aur test 60% par aggregate 73.86% banta hai. Pichhle saal ka merit <a href=\"/itu-merit-list/\">ITU merit list</a> par dekhein (BS CS 81.27%).</p>",
+      "roman_urdu": "<p>ITU Lahore mein BS CS aur AI ka formula: <strong>Matric 15% + FSc 35% + test 50%</strong>. Test mein kam az kam 50% chahiye, ya SAT/USAT se exemption le sakte hain.</p><p>Misaal: Matric 1000/1100, FSc 950/1100 aur test 60% par aggregate 73.86% banta hai. Fall 2025 ka merit <a href=\"/itu-merit-list/\">ITU merit list</a> par dekhein (BS CS 81.27%).</p>",
       "sources": [
         {
           "label": "Information Technology University: Norms & Criteria, selection criteria (updated 12 August 2026)",
@@ -10203,7 +10212,7 @@
       "parents": [
         "/guides/"
       ],
-      "subtitle": "Upgradation lists, how far merit fell in 2025, and your options this year",
+      "subtitle": "Upgradation lists, how far merit fell in 2025, and your options in 2026-27",
       "answer": "If your name is not in the first UHS selection list, later upgradation lists (five public MBBS lists so far in 2026-27, more if needed) fill the seats of students who moved up or did not join. In 2025 public MBBS closing merits fell only by fractions of a point between the 1st and the 13th list, so your chance depends on how close you already are; private colleges, NUMS and next year remain open.",
       "answer_source": "https://uhs.edu.pk/13selecionlistpublicom25.php",
       "content_file": "guide-not-selected-in-first-merit-list.html",
@@ -10868,21 +10877,21 @@
           "a": "At the same stage, yes for most colleges: in the 3rd UHS private list 30 of 33 colleges closed lower than in the 3rd list of 2025 (median -3.66 points)."
         },
         {
-          "q": "Which private medical colleges are running higher than last year?",
+          "q": "Which private medical colleges are running higher than in 2025?",
           "a": "Shalamar Medical &amp; Dental College, Lahore, University College of Medicine &amp; Dentistry, Lahore, Aziz Fatima Medical &amp; Dental College, Faisalabad: their 3rd list of 2026-27 closed above the 3rd list of 2025."
         },
         {
-          "q": "Why not compare with last year's final merit?",
-          "a": "Because private merit falls in every list. Comparing a 3rd list with a 5th (final) list mixes two stages; comparing the same list number shows whether this year is really higher or lower."
+          "q": "Why not compare with the 2025 final merit?",
+          "a": "Because private merit falls in every list. Comparing a 3rd list with a 5th (final) list mixes two stages; comparing the same list number shows whether 2026-27 is really higher or lower."
         },
         {
-          "q": "Private medical college ka merit is saal kam hai?",
+          "q": "Private medical college ka merit 2026-27 mein kam hai?",
           "lang": "ur-Latn",
-          "a": "Teesri list tak 33 mein se 30 colleges ka merit pichhle saal ki teesri list se kam hai; sab se zyada kami neeche wale colleges mein hai."
+          "a": "Teesri list tak 33 mein se 30 colleges ka merit 2025 ki teesri list se kam hai; sab se zyada kami neeche wale colleges mein hai."
         }
       ],
-      "roman_urdu": "<p>Is saal (2026-27) ki teesri UHS private list ka muqabla pichhle saal ki teesri list se kiya gaya hai. 33 mein se 30 colleges ka merit kam hai, aur neeche wale colleges mein 9 se 11 points tak kam.</p><p>Is liye agar aap ka aggregate kisi college ke 2025 final merit ke qareeb hai to us college ko preference list mein zaroor rakhein.</p>",
-      "ru_heading": "Is saal private MBBS ka merit kam hai ya zyada?",
+      "roman_urdu": "<p>2026-27 ki teesri UHS private list ka muqabla 2025 ki teesri list se kiya gaya hai. 33 mein se 30 colleges ka merit kam hai, aur neeche wale colleges mein 9 se 11 points tak kam.</p><p>Is liye agar aap ka aggregate kisi college ke 2025 final merit ke qareeb hai to us college ko preference list mein zaroor rakhein.</p>",
+      "ru_heading": "2026-27 mein private MBBS ka merit kam hai ya zyada?",
       "sources": [
         {
           "label": "UHS private MBBS 2026-27, 3rd selection list (list portal)",
