@@ -2,6 +2,10 @@
 
 
 
+## NUMS hub title (v0.74.1, 2026-12-29)
+
+- Title and H1 name the 8th and final MBBS list. When the first BDS 2026-27 list is out (January 2027), move BDS to the front of both.
+
 ## UVAS merit list (v0.73.0, 2026-12-29)
 
 Owner: "UVAS page bna do". `/uvas-merit-list/`, data in `data/universities/uvas.json`. No UVAS calculator (owner rule: no new calculators); the formula (30% Matric + 70% Inter Part-I) is explained on the page.

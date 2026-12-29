@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.74.1 (2026-12-29)
+## 0.74.2 (2026-12-29)
 
 - UHS 5th list: hand-written mentions of the newest public list updated on the UHS admission, not-selected, result next steps, marks-needed, closing merit and MDCAT hub texts.
+
+## 0.74.1 (2026-12-29)
+
+- NUMS hub: title and H1 name the 8th and final MBBS list ("nums 8th merit list" is its top new query).
 
 ## 0.74.0 (2026-12-29)
 
