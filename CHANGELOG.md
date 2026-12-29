@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.74.0 (2026-12-29)
+
+- UHS 2026-27 public MBBS 5th selection list (29 Dec; publicmbbs.uhs.edu.pk/merit-lists/5, all 3,946 rows read): open-merit closing per college as `list_trail` list_no 5 (19 colleges), at most 0.0121 point below list 4. Private 4th list not published yet.
+- College page and hub descriptions regenerated; MDCAT hub newest-list paragraph, live box, season status and updates entry.
+
 ## 0.73.0 (2026-12-29)
 
 - New page `/uvas-merit-list/`: UVAS Phase I and Phase II closing merit of 2026, list by list, and the last merit of 2025, for Lahore, Ravi Campus, Jhang and Narowal (`data/universities/uvas.json`, 146 records), with formula, minimum marks and 2025-26 changes.
