@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.74.1 (2026-12-29)
+
+- UHS 5th list: hand-written mentions of the newest public list updated on the UHS admission, not-selected, result next steps, marks-needed, closing merit and MDCAT hub texts.
+
 ## 0.74.0 (2026-12-29)
 
 - UHS 2026-27 public MBBS 5th selection list (29 Dec; publicmbbs.uhs.edu.pk/merit-lists/5, all 3,946 rows read): open-merit closing per college as `list_trail` list_no 5 (19 colleges), at most 0.0121 point below list 4. Private 4th list not published yet.
