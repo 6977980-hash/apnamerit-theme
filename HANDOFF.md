@@ -2,7 +2,7 @@
 
 
 
-## NUMS hub title (v0.73.1, 2026-12-29)
+## NUMS hub title (v0.74.1, 2026-12-29)
 
 - Title and H1 name the 8th and final MBBS list. When the first BDS 2026-27 list is out (January 2027), move BDS to the front of both.
 
