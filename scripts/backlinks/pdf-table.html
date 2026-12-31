@@ -1,0 +1,84 @@
+<p>You copy a table from a PDF, paste it into Excel, and everything lands in one column. Or each row breaks into three. The PDF is not damaged. It stores the position of each piece of text on the page, and often has no idea that the text is a table. Here is how to get the rows back.</p>
+
+<div class="toc"></div>
+
+<h2>Quick answer</h2>
+<ul>
+<li><strong>Excel on Windows (Microsoft 365):</strong> Data, Get Data, From File, From PDF. Do not copy and paste at all.</li>
+<li><strong>Mac or an older Excel:</strong> open the PDF in Word, then copy the table from Word into Excel.</li>
+<li><strong>Scanned PDF or a photo of a table:</strong> run OCR first, then rebuild the columns.</li>
+</ul>
+
+<h2>First, check what kind of file you have</h2>
+<p>Try to select one word with your mouse. If you can select it, the PDF has real text. If the whole page is selected like a picture, it is an image and needs OCR.</p>
+<p>I deal with this often, because I collect the closing merits that Pakistani universities publish. One university posts them as an image, another as a PDF, a third as a web page. My <a href="https://comsats-nums-closing-merit.pages.dev/">COMSATS and NUMS closing merit tables</a> started as exactly that mix of images and PDF files, and each type needed a different method.</p>
+
+<h2>Method 1: Import the PDF into Excel</h2>
+<ol class="steps">
+<li>Open Excel and go to <strong>Data &gt; Get Data &gt; From File &gt; From PDF</strong>.</li>
+<li>Choose the PDF. Excel lists the tables and pages it found.</li>
+<li>Click a table to preview it, then click <strong>Load</strong>. Choose <strong>Transform Data</strong> if you want to fix columns first.</li>
+</ol>
+<p>This option is in Excel for Windows with Microsoft 365. Excel for Mac does not have it. If you do not see it, use the next method.</p>
+
+<h2>Method 2: Go through Word</h2>
+<ol class="steps">
+<li>In Word, choose <strong>File &gt; Open</strong> and select the PDF. Word makes an editable copy.</li>
+<li>Click the small handle at the top left corner of the table to select all of it, and copy.</li>
+<li>Paste into Excel. The columns usually survive, because Word has rebuilt them as a real table.</li>
+</ol>
+
+<h2>Method 3: Scanned tables and images</h2>
+<ol class="steps">
+<li>Upload the file to Google Drive, right-click it, and choose <strong>Open with &gt; Google Docs</strong>.</li>
+<li>Google Docs reads the text. It rarely keeps the table, so expect plain lines.</li>
+<li>Copy the lines into Excel and use <strong>Data &gt; Text to Columns</strong> to split them.</li>
+</ol>
+<p>Google recommends files of 2 MB or less for this. For a short table, typing the numbers by hand can be faster than fixing OCR mistakes.</p>
+
+<h2>Fix rows that are still broken</h2>
+<p>Long names often wrap inside a cell, so one row looks like two.</p>
+<div class="example">
+<div><b>Pasted from PDF</b>BS Media &amp; Communication
+Studies 58.81</div>
+<div><b>After joining</b>BS Media &amp; Communication Studies 58.81</div>
+</div>
+<ul>
+<li><strong>Line break inside one cell:</strong> use <code>=SUBSTITUTE(A2,CHAR(10)," ")</code>. Our guide to <a href="/2026/11/remove-line-breaks-in-excel.html">line breaks in Excel</a> has two more ways.</li>
+<li><strong>Text split over two lines before you paste:</strong> clean it with the <a href="/">Remove Line Breaks</a> tool, then paste.</li>
+<li><strong>Double spaces between words:</strong> use <a href="/p/remove-extra-spaces.html">Remove Extra Spaces</a> or <code>=TRIM(A2)</code>.</li>
+</ul>
+
+<h2>Check the numbers before you use them</h2>
+<p>A table can look perfect and still be wrong. These checks take two minutes:</p>
+<ol class="steps">
+<li><strong>Count the rows.</strong> Compare the number in Excel with the PDF. A missing row is the most common mistake.</li>
+<li><strong>Look for numbers stored as text.</strong> They sit on the left of the cell. Select the column and choose <strong>Convert to Number</strong>.</li>
+<li><strong>Protect roll numbers and codes.</strong> Set the column to <strong>Text</strong> before pasting, or Excel drops the leading zeros.</li>
+<li><strong>Sort the column.</strong> A lost decimal point turns 84.03 into 8403, and sorting puts it at the top.</li>
+<li><strong>Compare three random rows</strong> with the original, digit by digit.</li>
+</ol>
+<p>If you do this often, let a script do the checking. I wrote about <a href="https://dev.to/updateotter/turning-pakistans-university-merit-lists-into-open-data-with-json-git-and-one-check-script-h77">the check script I use for merit lists</a> on DEV.</p>
+
+<h2>What a clean table lets you do</h2>
+<p>Once the rows are right, sorting, filtering and charts just work. For example, this <a href="https://mbbs-merit-drop.netlify.app/">MBBS merit drop explorer</a> draws a chart for each medical college from tables that were first published one list at a time.</p>
+<p>If you want a clean file to practise on, the <a href="https://6977980-hash.github.io/pakistan-university-merit-data/">Pakistan university merit data</a> page has it as CSV files that open directly in Excel.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Why does my PDF table paste into one column?</summary><p>The PDF stores text by position and does not mark the columns. Import it with Get Data, or open it in Word first.</p></details>
+<details><summary>How do I keep the leading zeros?</summary><p>Format the empty column as Text before you paste. Once Excel has removed the zeros, you need to paste again.</p></details>
+<details><summary>Can I copy a table from a PDF on a phone?</summary><p>It is hard to select a table on a small screen. Open the PDF in Google Drive on a computer if you can.</p></details>
+</div>
+
+<p><em>The merit data pages linked above are my own projects. An AI assistant helped me write this guide.</em></p>
+
+<div class="related">
+<h2 class="no-toc">Related guides</h2>
+<ul class="guide-list">
+<li><a href="/2026/11/remove-line-breaks-from-pdf-file.html"><strong>How to Remove Line Breaks from a PDF or Word File</strong></a><span>Upload the file and download clean text.</span></li>
+<li><a href="/2026/11/remove-line-breaks-in-excel.html"><strong>How to Remove Line Breaks in Excel</strong></a><span>Three easy ways, with formulas.</span></li>
+<li><a href="/2026/11/convert-line-breaks-to-commas.html"><strong>How to Convert Line Breaks to Commas</strong></a><span>Turn a column into one comma-separated line.</span></li>
+</ul>
+<p class="all-guides"><a href="/p/guides.html">All guides →</a></p>
+</div>
