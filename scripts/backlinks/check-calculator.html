@@ -1,0 +1,135 @@
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/p/construction-calculators.html">Construction Calculators</a></li><li aria-current="page">Check a Calculator</li></ol></nav>
+
+<div class="answer-box"><p><strong>How do you check a construction calculator?</strong> Work out one small job by hand and compare. A 10 &times; 10 ft slab, 4 inches thick, is 33.3 cubic feet, or 1.23 cubic yards. That is 56 bags of 80 lb concrete before extra, and 62 with 10% extra. If the calculator gives something else, look at its units, its bag yield and its waste setting.</p></div>
+
+<p>A wrong material estimate costs you a second trip to the store or a stack of bags you cannot use. The math behind most calculators is short enough to check yourself. These five tests take a few minutes, and they work on any calculator, including the <a href="/p/construction-calculators.html">ones on this site</a>.</p>
+
+<h2>Test 1: Can you see the formula?</h2>
+<p>A calculator that shows its formula can be checked. One that shows only an answer has to be trusted. For a slab the formula is one line:</p>
+<p><strong>length &times; width &times; thickness, all in feet, &divide; 27 = cubic yards</strong></p>
+<p>This matters in every field. I also build calculators for university admissions in Pakistan, where each university weighs exam marks differently, and I publish <a href="https://www.tumblr.com/aliahmadventures/837521721210863616/aggregate-formulas-of-18-pakistani-universities">the formulas of 18 universities in plain words</a> so students can redo the sum on paper. Expect the same from a concrete or gravel calculator.</p>
+
+<h2>Test 2: Work one small job by hand</h2>
+<ol>
+  <li><strong>Thickness in feet:</strong> 4 in &divide; 12 = 0.333 ft.</li>
+  <li><strong>Volume:</strong> 10 &times; 10 &times; 0.333 = 33.3 cu ft.</li>
+  <li><strong>Cubic yards:</strong> 33.3 &divide; 27 = 1.23.</li>
+  <li><strong>80 lb bags:</strong> 33.3 &divide; 0.60 = 55.6, so 56 bags.</li>
+  <li><strong>With 10% extra:</strong> 33.3 &times; 1.10 = 36.7 cu ft, and 36.7 &divide; 0.60 = 61.1, so 62 bags.</li>
+</ol>
+<p>Type the same slab into our <a href="/p/concrete-calculator.html">concrete calculator</a> or any other one. The 0.60 cubic feet per bag is the yield QUIKRETE lists for its 80 lb mix. Our <a href="/2026/11/concrete-bags-per-yard.html">bags per yard guide</a> has the other sizes.</p>
+
+<h2>Test 3: Double it, then try zero</h2>
+<p>Keep the thickness at 4 inches and change the slab to 10 &times; 20 ft. The volume must double exactly, from 33.3 to 66.7 cubic feet. Then enter a length of 0. The volume must be 0.</p>
+<p>If doubling the length does not double the volume, the calculator is adding something you have not seen, such as a fixed allowance. Compare volumes here, not bags. Bags are rounded up to whole numbers, so they will not always double exactly.</p>
+<p>The same idea can replace a second formula. In <a href="https://dev.to/updateotter/18-universities-29-admission-formulas-one-javascript-function-400">a write-up of my admission calculator code</a>, I run the formula once with zero and once with full marks, and those two answers are enough to work backwards to the score a student needs.</p>
+
+<h2>Test 4: Check the units and the rounding</h2>
+<table>
+<caption>Common mistakes on a 10 &times; 10 ft slab, 4 in thick</caption>
+<thead><tr><th>Mistake</th><th>What you get</th><th>Correct</th></tr></thead>
+<tbody>
+<tr><td>Thickness entered as 4 feet instead of 4 inches</td><td>14.8 cu yd</td><td>1.23 cu yd</td></tr>
+<tr><td>Cubic yards rounded to 1.2 before counting bags</td><td>54 bags of 80 lb</td><td>56 bags</td></tr>
+<tr><td>Extra left out by accident</td><td>56 bags</td><td>62 bags with 10% extra</td></tr>
+</tbody>
+</table>
+<p>An answer that is 12 times too big almost always means inches were read as feet. For yards and feet, see <a href="/2026/11/square-feet-vs-square-yards.html">square feet and square yards</a>.</p>
+
+<h2>Test 5: Ask where the numbers come from</h2>
+<p>Formulas rarely go wrong. The fixed numbers inside them do: yield per bag, weight per yard, coverage per gallon, <a href="/2026/11/flooring-waste-factor.html">waste percentage</a>. A good calculator names its source, such as a maker's data sheet, and lets you change the number to match the bag in your hand.</p>
+<p>I hold my own data to that rule. Each row in my <a href="https://figshare.com/articles/dataset/Untitled_Item/35521693">open dataset of university closing merits</a> carries the link of the official page it came from. The guides on this site list their sources at the bottom for the same reason.</p>
+
+<h2>Quick checklist</h2>
+<ul>
+  <li>The formula is shown.</li>
+  <li>A small job done by hand gives the same answer.</li>
+  <li>Doubling the length doubles the volume, and zero gives zero.</li>
+  <li>Units are clear, and rounding happens once, at the end.</li>
+  <li>Yield and waste have a source, and you can change them.</li>
+</ul>
+
+<section class="faq">
+<h2>Frequently asked questions</h2>
+<h3>How accurate are online construction calculators?</h3>
+<p>The math is usually simple and exact. Most errors come from the measurements you enter, the unit you pick, and hidden settings such as yield per bag or waste. Check those three first.</p>
+<h3>Why do two calculators give different answers for the same slab?</h3>
+<p>They often use a different bag yield, a different waste percentage, or round at a different step. Set the waste to 0% in both and compare the plain volume first.</p>
+<h3>Should I add waste before or after rounding up?</h3>
+<p>Before. Add the percentage to the exact volume or area, then divide by the bag or box size, and round up once at the end.</p>
+</section>
+
+<div class="related">
+<h2>Related calculators and guides</h2>
+<ul>
+  <li><a href="/p/concrete-calculator.html">Concrete Calculator</a>: cubic yards and bags for slabs, footings, columns and steps.</li>
+  <li><a href="/p/flooring-calculator.html">Flooring Calculator</a>: boxes needed, with waste added.</li>
+  <li><a href="/2026/11/concrete-bags-per-yard.html">How many bags of concrete in a yard?</a></li>
+  <li><a href="/2026/11/flooring-waste-factor.html">Flooring waste factor</a></li>
+</ul>
+</div>
+
+<div class="sources">
+<h2>Sources</h2>
+<ul>
+  <li><a href="https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf">QUIKRETE Concrete Mix No. 1101 data sheet</a>: yield of 0.60 cu ft for an 80 lb bag.</li>
+  <li><a href="https://www.nist.gov/document/appc-19-hb44-finaldocx">NIST Handbook 44, Appendix C</a>: 1 cubic yard = 27 cubic feet.</li>
+</ul>
+</div>
+
+<p class="updated">Last updated: January 1, 2027</p>
+<p class="disclaimer">Estimates only. Use the yield printed on the bag you buy, and confirm quantities with your supplier. The admission formulas, code write-up and dataset linked above are my own projects, and an AI assistant helped me write this guide. See our <a href="/p/disclaimer.html">disclaimer</a>.</p>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "How to Check a Construction Calculator by Hand (5 Quick Tests)",
+   "description": "Check any concrete, gravel or flooring calculator in five minutes: a worked slab example, unit test, doubling test, rounding and waste.",
+   "url": "https://homeprojectmath.blogspot.com/2027/01/how-to-check-construction-calculator-by.html",
+   "mainEntityOfPage": "https://homeprojectmath.blogspot.com/2027/01/how-to-check-construction-calculator-by.html",
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "inLanguage": "en-US",
+   "author": {
+    "@type": "Person",
+    "name": "Ali Ahmad",
+    "url": "https://homeprojectmath.blogspot.com/p/about.html",
+    "sameAs": [
+     "https://www.linkedin.com/in/ali-ahmad-chaudhry-12777486/"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Home Project Math",
+    "url": "https://homeprojectmath.blogspot.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://homeprojectmath.blogspot.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Construction Calculators",
+     "item": "https://homeprojectmath.blogspot.com/p/construction-calculators.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Check a Calculator",
+     "item": "https://homeprojectmath.blogspot.com/2027/01/how-to-check-construction-calculator-by.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
