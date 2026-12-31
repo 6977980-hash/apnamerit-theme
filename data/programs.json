@@ -34,7 +34,7 @@
       "match": "^(BS |BSc )?Artificial Intelligence\\b",
       "explainer": {
         "heading": "Is BS AI easier to get than BS CS?",
-        "html": "<p>No. In every university with both programs, BS Artificial Intelligence closed within about half a point of BS Computer Science in the newest official list:</p><ul><li>COMSATS Islamabad (Spring intake, 2025): AI 87.69%, CS 88.26%</li><li>PUCIT Old Campus morning (2025): AI 85.51%, CS 86.02%</li><li>ITU (2025): AI 80.81%, CS 81.27%</li><li>UET KSK (2026 4th list): AI 79.83%, CS 79.75%</li><li>KU morning (2026): AI 79.73%, CS 80.00%</li></ul><p>So treat AI and CS at the same university as one level of competition. Fewer universities publish AI closing merits (5 here against 18 CS rows), because AI is a newer program and most campuses offer it in one shift only.</p>",
+        "html": "<p>No. In every university with both programs, BS Artificial Intelligence closed within about half a point of BS Computer Science in the newest official list:</p><ul><li>COMSATS Islamabad (Spring intake, 2025): AI 87.69%, CS 88.26%</li><li>PUCIT Old Campus morning (2025): AI 85.51%, CS 86.02%</li><li>ITU (2026): AI 79.74%, CS 79.50%</li><li>UET KSK (2026 4th list): AI 79.83%, CS 79.75%</li><li>KU morning (2026): AI 79.73%, CS 80.00%</li></ul><p>So treat AI and CS at the same university as one level of competition. Fewer universities publish AI closing merits (5 here against 18 CS rows), because AI is a newer program and most campuses offer it in one shift only.</p>",
         "checked": "2026-12-11"
       }
     },

@@ -8328,7 +8328,7 @@
       "type": "content",
       "template": "calculator",
       "published": "2026-10-31",
-      "updated": "2026-11-01",
+      "updated": "2026-12-31",
       "answer": "The ITU aggregate for BS Computer Science and BS Artificial Intelligence = 15% Matric + 35% Intermediate (or Part-I) + 50% ITU admission test, SAT-I or USAT, per ITU's Norms & Criteria page. Example: 1000/1100 Matric, 950/1100 FSc and 60% in the test give 73.86%. You need at least 50% in the ITU test.",
       "answer_source": "https://itu.edu.pk/admissions/application-process/",
       "content_file": "itu-aggregate-calculator.html",
@@ -8351,7 +8351,7 @@
         },
         {
           "q": "Does ITU publish closing merit?",
-          "a": "ITU posts program-wise merit lists with each candidate's merit score but no closing-merit summary. Our ITU merit list page shows the lowest score in each Fall 2025 list, e.g. 81.27% for BS CS."
+          "a": "ITU posts program-wise merit lists with each candidate's merit score but no closing-merit summary. Our ITU merit list page shows the lowest score in each 2026 list, e.g. 79.50% for BS CS."
         },
         {
           "q": "ITU ka aggregate kaise nikalein?",
@@ -8369,7 +8369,7 @@
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>ITU Lahore mein BS CS aur AI ka formula: <strong>Matric 15% + FSc 35% + test 50%</strong>. Test mein kam az kam 50% chahiye, ya SAT/USAT se exemption le sakte hain.</p><p>Misaal: Matric 1000/1100, FSc 950/1100 aur test 60% par aggregate 73.86% banta hai. Fall 2025 ka merit <a href=\"/itu-merit-list/\">ITU merit list</a> par dekhein (BS CS 81.27%).</p>",
+      "roman_urdu": "<p>ITU Lahore mein BS CS aur AI ka formula: <strong>Matric 15% + FSc 35% + test 50%</strong>. Test mein kam az kam 50% chahiye, ya SAT/USAT se exemption le sakte hain.</p><p>Misaal: Matric 1000/1100, FSc 950/1100 aur test 60% par aggregate 73.86% banta hai. 2026 ka merit <a href=\"/itu-merit-list/\">ITU merit list</a> par dekhein (BS CS 79.50%).</p>",
       "sources": [
         {
           "label": "Information Technology University: Norms & Criteria, selection criteria (updated 12 August 2026)",
@@ -8396,31 +8396,31 @@
       "path": "/itu-merit-list/",
       "trust_label": "Lowest aggregate in official ITU lists",
       "keyword": "itu merit list",
-      "title": "ITU Merit List {season_year}: Closing Merit {year:itu} by Program",
-      "description": "ITU Lahore merit list: lowest merit in each Fall 2025 BS list, from Software Engineering 83.05% and CS 81.27% to Economics 53.54%, with sources.",
-      "h1": "ITU Lahore Merit List {season_year} & Closing Merit {year:itu}",
+      "title": "ITU Merit List {season_year}: CS, AI, SE Closing Merit",
+      "description": "ITU Lahore merit list 2026: AI closed at 79.74%, Computer Science 79.50%, Software Engineering 79.02%, Electrical 61.24%. Every list, round 2 and 2025.",
+      "h1": "ITU Lahore Merit List {season_year} & Closing Merit by Program",
       "crumb": "ITU merit list",
-      "subtitle": "Fall 2025, lowest merit score in ITU's latest list per BS program",
+      "subtitle": "Lowest merit score in every ITU BS list of 2026, with 2025 to compare",
       "type": "content",
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-11-01",
-      "updated": "2026-11-01",
-      "answer": "In ITU Lahore's Fall 2025 merit lists, the lowest merit score offered admission was 83.05% for BS Software Engineering (3rd list), 81.27% for BS Computer Science (2nd list) and 80.81% for BS Artificial Intelligence (3rd list). ITU prints no closing figure; these are read from its own lists.",
-      "answer_source": "https://itu.edu.pk/merit-lists-2025/faculty-of-science/bs-computer-science-2nd-merit-list-2025/",
+      "updated": "2026-12-31",
+      "answer": "In ITU Lahore's 2026 merit lists, the lowest merit score offered admission was 79.74% for BS Artificial Intelligence (3rd list), 79.50% for BS Computer Science (2nd list) and 79.02% for BS Software Engineering (2nd list), all below 2025. ITU prints no closing figure; these are read from its own lists.",
+      "answer_source": "https://itu.edu.pk/merit-lists-2026/faculty-of-science/bs-computer-science-2nd-merit-list-2026/",
       "content_file": "itu-merit-list.html",
       "faq": [
         {
-          "q": "What was the ITU closing merit for BS Computer Science?",
-          "a": "81.27%, the lowest merit score in ITU's 2nd BS Computer Science merit list of Fall 2025."
+          "q": "What was the ITU closing merit for BS Computer Science in 2026?",
+          "a": "79.50%, the lowest merit score in ITU's 2nd BS Computer Science merit list of July 2026. The last list of 2025 closed at 81.27%."
         },
         {
           "q": "Which ITU program has the highest merit?",
-          "a": "BS Software Engineering (83.05% in the 3rd list), then Computer Science (81.27%) and Artificial Intelligence (80.81%)."
+          "a": "BS Artificial Intelligence (79.74% in the 3rd list of 2026), then Computer Science (79.50%) and Software Engineering (79.02%). In 2025 Software Engineering was highest at 83.05%."
         },
         {
           "q": "Does ITU publish a closing merit?",
-          "a": "No. ITU posts the list of candidates offered admission with each one's merit score; we show the lowest score in the latest list for each program."
+          "a": "No. ITU posts the list of candidates offered admission with each one's merit score; we show the lowest score in each list."
         },
         {
           "q": "How is the ITU merit calculated?",
@@ -8428,30 +8428,50 @@
         },
         {
           "q": "Is 80% enough for ITU?",
-          "a": "Not for BS Computer Science (81.27%), Software Engineering (83.05%) or Artificial Intelligence (80.81%) in Fall 2025. It was above the lowest Fall 2025 merit scores for Computer Engineering (77.00%), Financial Technology (63.69%), Management & Technology (60.32%), Electrical Engineering (60.00%) and Economics with Data Science (55.85%)."
+          "a": "In 2026, yes: 80% was above the last list of every BS program, the highest being Artificial Intelligence at 79.74%. In 2025 it was not enough for Computer Science (81.27%), Software Engineering (83.05%) or AI (80.81%), so it is a borderline score for these three."
         },
         {
           "q": "What is the ITU Electrical Engineering merit?",
-          "a": "60.00% in the 2nd list of round 2 and 60.12% in the 2nd list of round 1 (Fall 2025, lowest merit score in each list)."
+          "a": "61.24% in the round 2 list of August 2026 and 60.02% in the 2nd list of round 1 (lowest merit score in each list)."
         },
         {
           "q": "ITU ka merit kitna jata hai?",
-          "a": "Fall 2025 mein BS Computer Science 81.27%, Software Engineering 83.05% aur AI 80.81% par close hua.",
+          "a": "2026 mein BS AI 79.74%, Computer Science 79.50% aur Software Engineering 79.02% par close hua.",
           "lang": "ur-Latn"
         },
         {
           "q": "Kya ITU closing merit khud batata hai?",
-          "a": "Nahi, ITU sirf merit list deta hai; hum har program ki latest list ka sab se kam merit score dikhate hain.",
+          "a": "Nahi, ITU sirf merit list deta hai; hum har list ka sab se kam merit score dikhate hain.",
           "lang": "ur-Latn"
         },
         {
           "q": "ITU mein AI ka merit kitna gaya?",
-          "a": "Fall 2025 ki 3rd merit list mein BS Artificial Intelligence ka sab se kam merit score 80.81% tha.",
+          "a": "2026 ki 3rd merit list mein BS Artificial Intelligence ka sab se kam merit score 79.74% tha, 2025 mein 80.81%.",
           "lang": "ur-Latn"
         }
       ],
-      "roman_urdu": "<p>Yeh ITU Lahore ka Fall 2025 <strong>closing merit</strong> hai: har BS program ki latest merit list mein sab se kam merit score.</p><p>BS CS 81.27%, Software Engineering 83.05% aur AI 80.81%. Apna aggregate <a href=\"/itu-aggregate-calculator/\">ITU aggregate calculator</a> se nikalein.</p>",
+      "roman_urdu": "<p>Yeh ITU Lahore ka 2026 ka <strong>closing merit</strong> hai: har BS program ki aakhri merit list mein sab se kam merit score.</p><p>AI 79.74%, Computer Science 79.50% aur Software Engineering 79.02%. 2025 mein CS 81.27% aur Software Engineering 83.05% tha, yani merit neeche aaya. Apna aggregate <a href=\"/itu-aggregate-calculator/\">ITU aggregate calculator</a> se nikalein.</p>",
       "sources": [
+        {
+          "label": "ITU: Merit Lists 2026 (all BS lists, July and August 2026)",
+          "url": "https://itu.edu.pk/merit-lists-2026/",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "ITU: BS Computer Science 2nd Merit List 2026",
+          "url": "https://itu.edu.pk/merit-lists-2026/faculty-of-science/bs-computer-science-2nd-merit-list-2026/",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "ITU: BS Artificial Intelligence 3rd Merit List 2026",
+          "url": "https://itu.edu.pk/merit-lists-2026/bs-artificial-intelligence-3rd-merit-list-2026/",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "ITU: BS Software Engineering 2nd Merit List 2026",
+          "url": "https://itu.edu.pk/merit-lists-2026-2/bs-software-engineering-2nd-merit-list-2026/",
+          "fetched": "2026-12-31"
+        },
         {
           "label": "ITU: BS Computer Science 2nd Merit List 2025",
           "url": "https://itu.edu.pk/merit-lists-2025/faculty-of-science/bs-computer-science-2nd-merit-list-2025/",
@@ -9286,10 +9306,10 @@
       "path": "/merit-list/computer-science/",
       "keyword": "bs computer science merit list",
       "title": "BS Computer Science Merit List {season_year}: 7 Universities",
-      "description": "BS Computer Science closing merit at 7 universities in one table: COMSATS, PU, UVAS, UET Lahore, ITU, KU and UET Taxila. Highest 88.26%, lowest 48.86%",
+      "description": "BS Computer Science closing merit at 7 universities in one table: COMSATS, PU, UVAS, UET Lahore, KU, ITU and UET Taxila. Highest 88.26%, lowest 48.86%",
       "h1": "BS Computer Science Merit List {season_year}: 7 Universities Compared",
       "crumb": "BS CS merit",
-      "subtitle": "Official closing merits of COMSATS, PU, UVAS, UET Lahore, ITU, KU and UET Taxila, by university",
+      "subtitle": "Official closing merits of COMSATS, PU, UVAS, UET Lahore, KU, ITU and UET Taxila, by university",
       "parents": [
         "/merit-list/"
       ],
@@ -9299,11 +9319,11 @@
       "updated": "2026-12-29",
       "updated_from_data": true,
       "generated": true,
-      "trust_label": "Figures from official COMSATS, PU, UVAS, UET Lahore, ITU, KU and UET Taxila lists",
+      "trust_label": "Figures from official COMSATS, PU, UVAS, UET Lahore, KU, ITU and UET Taxila lists",
       "program": "computer-science",
-      "answer": "Official BS Computer Science closing merits at 7 universities: highest COMSATS (Islamabad campus, Spring intake), 88.26% in the 2025 final list; lowest UVAS (Ravi Campus, Pattoki, Evening), 48.86% in the 2026 last list. By university: COMSATS 85.00% to 88.26% (2025-2026); PU 71.88% to 87.18% (2024-2025); UVAS 48.86% to 86.72% (2026); UET Lahore 71.46% to 85.37% (2026); ITU 81.27% (2025); KU 71.81% to 80.00% (2026); UET Taxila 77.98% to 78.18% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer": "Official BS Computer Science closing merits at 7 universities: highest COMSATS (Islamabad campus, Spring intake), 88.26% in the 2025 final list; lowest UVAS (Ravi Campus, Pattoki, Evening), 48.86% in the 2026 last list. By university: COMSATS 85.00% to 88.26% (2025-2026); PU 71.88% to 87.18% (2024-2025); UVAS 48.86% to 86.72% (2026); UET Lahore 71.46% to 85.37% (2026); KU 71.81% to 80.00% (2026); ITU 79.50% (2026); UET Taxila 77.98% to 78.18% (2024). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
-      "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UVAS, UET Lahore, ITU, KU and UET Taxila, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]<h2>What the BS CS table shows</h2><p>Computer science has the most rows of any program on this site: 22 campus and shift combinations at seven universities. Three things stand out.</p><p><strong>The same degree closes 14 points apart inside one university.</strong> UET Lahore's main campus closed at 85.37% in the 2026 4th list, while its Narowal and RCET Gujranwala campuses closed at 72.70% and 71.46% with the same ECAT-based formula. PU shows the same pattern: PUCIT New Campus 87.18%, Gujranwala 81.77%, Jhelum 71.88%. If your aggregate is in the low 70s, a sub-campus is the realistic CS seat, and it is the same university's degree.</p><p><strong>Whether the entry test counts changes who gets in.</strong> At PU the entry test is 25% of the merit and the academic record (Matric ÷ 4 + FSc) 75%, so PUCIT still leans on board marks. At UET (ECAT 33%), COMSATS (NAT 50%) and ITU (own test 50%) a strong test can do more to make up for weaker FSc marks. UVAS has no entry test at all: it counts 70% Inter Part-I and 30% Matric, so its 86.72% (Lahore, morning, 2026) is a board-marks figure. KU ranks by Intermediate marks among students who pass its entrance test, so KU's 80% means 80% in Inter.</p><p><strong>Evening and self-supporting seats close lower.</strong> PUCIT New Campus closed at 87.18% (morning) against 83.33% (evening / replica / self-support) in 2025; KU's BSCS at 80.00% (morning) against 71.81% (evening) in 2026; UVAS Lahore 86.72% (morning) against 73.35% (evening) in 2026. The lowest row, UVAS evening at Ravi Campus, Pattoki (48.86%), is a Phase I figure: when UVAS filled the seats still vacant in Phase II, that program closed at 67.30%.</p>",
+      "content": "<p>BS Computer Science closing merits from the official lists of COMSATS, PU, UVAS, UET Lahore, KU, ITU and UET Taxila, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"computer-science\"]<h2>What the BS CS table shows</h2><p>Computer science has the most rows of any program on this site: 22 campus and shift combinations at seven universities. Three things stand out.</p><p><strong>The same degree closes 14 points apart inside one university.</strong> UET Lahore's main campus closed at 85.37% in the 2026 4th list, while its Narowal and RCET Gujranwala campuses closed at 72.70% and 71.46% with the same ECAT-based formula. PU shows the same pattern: PUCIT New Campus 87.18%, Gujranwala 81.77%, Jhelum 71.88%. If your aggregate is in the low 70s, a sub-campus is the realistic CS seat, and it is the same university's degree.</p><p><strong>Whether the entry test counts changes who gets in.</strong> At PU the entry test is 25% of the merit and the academic record (Matric ÷ 4 + FSc) 75%, so PUCIT still leans on board marks. At UET (ECAT 33%), COMSATS (NAT 50%) and ITU (own test 50%) a strong test can do more to make up for weaker FSc marks. UVAS has no entry test at all: it counts 70% Inter Part-I and 30% Matric, so its 86.72% (Lahore, morning, 2026) is a board-marks figure. KU ranks by Intermediate marks among students who pass its entrance test, so KU's 80% means 80% in Inter.</p><p><strong>Evening and self-supporting seats close lower.</strong> PUCIT New Campus closed at 87.18% (morning) against 83.33% (evening / replica / self-support) in 2025; KU's BSCS at 80.00% (morning) against 71.81% (evening) in 2026; UVAS Lahore 86.72% (morning) against 73.35% (evening) in 2026. The lowest row, UVAS evening at Ravi Campus, Pattoki (48.86%), is a Phase I figure: when UVAS filled the seats still vacant in Phase II, that program closed at 67.30%.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for BS Computer Science?",
@@ -9330,12 +9350,12 @@
           "a": "From 85.37% at Lahore (main), Morning (2026) down to 71.46% at RCET Gujranwala, Morning (2026), A1 open merit, 4th list."
         },
         {
-          "q": "What is the BS Computer Science merit at ITU?",
-          "a": "81.27% at Lahore in the 2025 last list (open merit)."
-        },
-        {
           "q": "What is the BS Computer Science merit at KU?",
           "a": "From 80.00% at Main campus, Karachi, Morning (2026) down to 71.81% at Main campus, Karachi, Evening (2026), test score ≥ 50, test-based list."
+        },
+        {
+          "q": "What is the BS Computer Science merit at ITU?",
+          "a": "79.50% at Lahore in the 2026 last list (open merit)."
         },
         {
           "q": "What is the BS Computer Science merit at UET Taxila?",
@@ -9356,7 +9376,7 @@
           "a": "Is table mein sab se kam closing merit UVAS (Ravi Campus, Pattoki, Evening) ka tha: 48.86% (2026). Lekin yeh UVAS ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan BS Computer Science ka <strong>official closing merit</strong> 7 universities (COMSATS, PU, UVAS, UET Lahore, ITU, KU aur UET Taxila) ka aik table mein hai, har university alag. Sab se zyada 88.26% (COMSATS) aur sab se kam 48.86% (UVAS) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan BS Computer Science ka <strong>official closing merit</strong> 7 universities (COMSATS, PU, UVAS, UET Lahore, KU, ITU aur UET Taxila) ka aik table mein hai, har university alag. Sab se zyada 88.26% (COMSATS) aur sab se kam 48.86% (UVAS) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "BS Computer Science ka merit kitna jata hai?",
       "sources": [
         {
@@ -9390,14 +9410,14 @@
           "fetched": "2026-10-31"
         },
         {
-          "label": "Information Technology University (ITU), Lahore: official closing merit, 2025",
-          "url": "https://itu.edu.pk/merit-lists-2025/faculty-of-science/bs-computer-science-2nd-merit-list-2025/",
-          "fetched": "2026-10-31"
-        },
-        {
           "label": "KU, Closing percentages, entrance test based programmes and Pharm-D, Admissions 2027 (19-10-2026)",
           "url": "https://uokadmission.edu.pk/uploads/links/closing-percentages-test-based-and-pharm-d-admissions-2027-20261019144818.pdf",
           "fetched": "2026-10-31"
+        },
+        {
+          "label": "ITU, ITU: BS Computer Science 2nd Merit List 2026",
+          "url": "https://itu.edu.pk/merit-lists-2026/faculty-of-science/bs-computer-science-2nd-merit-list-2026/",
+          "fetched": "2026-12-31"
         },
         {
           "label": "UET Taxila, UG Prospectus 2025: section 24.11 (weighted percentage) and p. 136 Merit Position Entry 2024",
@@ -9415,8 +9435,8 @@
         "/pu-merit-list/",
         "/uvas-merit-list/",
         "/uet-merit-list/",
-        "/itu-merit-list/",
         "/ku-merit-list/",
+        "/itu-merit-list/",
         "/uet-taxila-merit-list/",
         "/aggregate-calculator/",
         "/predictor/",
@@ -9560,10 +9580,10 @@
       "path": "/merit-list/artificial-intelligence/",
       "keyword": "bs artificial intelligence merit list",
       "title": "BS Artificial Intelligence Merit List {season_year}: 5 Universities",
-      "description": "BS Artificial Intelligence closing merit at 5 universities in one table: COMSATS, PU, ITU, UET Lahore and KU. Highest 87.69%, lowest 79.73%. Official data.",
+      "description": "BS Artificial Intelligence closing merit at 5 universities in one table: COMSATS, PU, UET Lahore, ITU and KU. Highest 87.69%, lowest 79.73%. Official data.",
       "h1": "BS Artificial Intelligence Merit List {season_year}: 5 Universities Compared",
       "crumb": "BS AI merit",
-      "subtitle": "Official closing merits of COMSATS, PU, ITU, UET Lahore and KU, by university",
+      "subtitle": "Official closing merits of COMSATS, PU, UET Lahore, ITU and KU, by university",
       "parents": [
         "/merit-list/"
       ],
@@ -9573,11 +9593,11 @@
       "updated": "2026-12-29",
       "updated_from_data": true,
       "generated": true,
-      "trust_label": "Figures from official COMSATS, PU, ITU, UET Lahore and KU lists",
+      "trust_label": "Figures from official COMSATS, PU, UET Lahore, ITU and KU lists",
       "program": "artificial-intelligence",
-      "answer": "Official BS Artificial Intelligence closing merits at 5 universities: highest COMSATS (Islamabad campus, Spring intake), 87.69% in the 2025 final list; lowest KU (Main campus, Karachi, Morning), 79.73% in the 2026 test-based list. By university: COMSATS 87.69% (2025); PU 85.51% (2025); ITU 80.81% (2025); UET Lahore 79.83% (2026); KU 79.73% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
+      "answer": "Official BS Artificial Intelligence closing merits at 5 universities: highest COMSATS (Islamabad campus, Spring intake), 87.69% in the 2025 final list; lowest KU (Main campus, Karachi, Morning), 79.73% in the 2026 test-based list. By university: COMSATS 87.69% (2025); PU 85.51% (2025); UET Lahore 79.83% (2026); ITU 79.74% (2026); KU 79.73% (2026). Each university uses its own aggregate formula, so compare your aggregate for each one.",
       "answer_source": "https://ww2.comsats.edu.pk/ciitblogs/files/Closing%20merits%20Spring%202025.pdf",
-      "content": "<p>BS Artificial Intelligence closing merits from the official lists of COMSATS, PU, ITU, UET Lahore and KU, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"artificial-intelligence\"]<h2>Is BS AI easier to get than BS CS?</h2><p>No. In every university with both programs, BS Artificial Intelligence closed within about half a point of BS Computer Science in the newest official list:</p><ul><li>COMSATS Islamabad (Spring intake, 2025): AI 87.69%, CS 88.26%</li><li>PUCIT Old Campus morning (2025): AI 85.51%, CS 86.02%</li><li>ITU (2025): AI 80.81%, CS 81.27%</li><li>UET KSK (2026 4th list): AI 79.83%, CS 79.75%</li><li>KU morning (2026): AI 79.73%, CS 80.00%</li></ul><p>So treat AI and CS at the same university as one level of competition. Fewer universities publish AI closing merits (5 here against 18 CS rows), because AI is a newer program and most campuses offer it in one shift only.</p>",
+      "content": "<p>BS Artificial Intelligence closing merits from the official lists of COMSATS, PU, UET Lahore, ITU and KU, in one table, grouped by university because each has its own formula. Tap a university to see the program in its full merit list.</p>[am_program_merit program=\"artificial-intelligence\"]<h2>Is BS AI easier to get than BS CS?</h2><p>No. In every university with both programs, BS Artificial Intelligence closed within about half a point of BS Computer Science in the newest official list:</p><ul><li>COMSATS Islamabad (Spring intake, 2025): AI 87.69%, CS 88.26%</li><li>PUCIT Old Campus morning (2025): AI 85.51%, CS 86.02%</li><li>ITU (2026): AI 79.74%, CS 79.50%</li><li>UET KSK (2026 4th list): AI 79.83%, CS 79.75%</li><li>KU morning (2026): AI 79.73%, CS 80.00%</li></ul><p>So treat AI and CS at the same university as one level of competition. Fewer universities publish AI closing merits (5 here against 18 CS rows), because AI is a newer program and most campuses offer it in one shift only.</p>",
       "faq": [
         {
           "q": "Which university has the highest merit for BS Artificial Intelligence?",
@@ -9596,12 +9616,12 @@
           "a": "85.51% at Lahore (Old Campus), Morning in the 2025 last merit list (open merit)."
         },
         {
-          "q": "What is the BS Artificial Intelligence merit at ITU?",
-          "a": "80.81% at Lahore in the 2025 last list (open merit)."
-        },
-        {
           "q": "What is the BS Artificial Intelligence merit at UET Lahore?",
           "a": "79.83% at KSK, Morning in the 2026 4th list (A1 open merit)."
+        },
+        {
+          "q": "What is the BS Artificial Intelligence merit at ITU?",
+          "a": "79.74% at Lahore in the 2026 last list (open merit)."
         },
         {
           "q": "What is the BS Artificial Intelligence merit at KU?",
@@ -9622,7 +9642,7 @@
           "a": "Is table mein sab se kam closing merit KU (Main campus, Karachi, Morning) ka tha: 79.73% (2026). Lekin yeh KU ke apne formula par hai."
         }
       ],
-      "roman_urdu": "<p>Yahan BS AI ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, ITU, UET Lahore aur KU) ka aik table mein hai, har university alag. Sab se zyada 87.69% (COMSATS) aur sab se kam 79.73% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
+      "roman_urdu": "<p>Yahan BS AI ka <strong>official closing merit</strong> 5 universities (COMSATS, PU, UET Lahore, ITU aur KU) ka aik table mein hai, har university alag. Sab se zyada 87.69% (COMSATS) aur sab se kam 79.73% (KU) tha.</p><p>Har university ka aggregate formula alag hai, is liye apne marks <a href=\"/aggregate-calculator/\">aggregate calculator</a> mein aik dafa daal kar har university ka aggregate dekhein, phir <a href=\"/predictor/\">merit predictor</a> se apne chances check karein.</p>",
       "ru_heading": "BS AI ka merit kitna jata hai?",
       "sources": [
         {
@@ -9636,14 +9656,14 @@
           "fetched": "2026-10-31"
         },
         {
-          "label": "Information Technology University (ITU), Lahore: official closing merit, 2025",
-          "url": "https://itu.edu.pk/merit-lists-2025/faculty-of-science/bs-artificial-intelligence-3rd-merit-list-2025/",
-          "fetched": "2026-10-31"
-        },
-        {
           "label": "UET Lahore, Merit List No. 4, Undergraduate Fall 2026: closing merit report",
           "url": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
           "fetched": "2026-11-02"
+        },
+        {
+          "label": "ITU, ITU: BS Artificial Intelligence 3rd Merit List 2026",
+          "url": "https://itu.edu.pk/merit-lists-2026/bs-artificial-intelligence-3rd-merit-list-2026/",
+          "fetched": "2026-12-31"
         },
         {
           "label": "KU, Closing percentages, entrance test based programmes and Pharm-D, Admissions 2027 (19-10-2026)",
@@ -9654,8 +9674,8 @@
       "related": [
         "/comsats-merit-list/",
         "/pu-merit-list/",
-        "/itu-merit-list/",
         "/uet-merit-list/",
+        "/itu-merit-list/",
         "/ku-merit-list/",
         "/aggregate-calculator/",
         "/predictor/",

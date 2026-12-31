@@ -2,6 +2,10 @@
 
 
 
+## ITU 2026 lists (v0.77.0, 2026-12-31)
+
+- ITU posts lists on https://itu.edu.pk/merit-lists-<year>/ from mid July (sub-pages under merit-lists-2026/ and merit-lists-2026-2/; open from the container, plain HTML tables). Check it in July 2027. ITU prints no closing merit: we take the lowest MERIT in each list, never names or CNICs.
+
 ## Nursing merit list and UET ADP lists (v0.76.0, 2026-12-31)
 
 From the GSC and Bing check of 31 Dec (project files `apnamerit.com/gsc/gsc-audit-2026-12-31.md`).
