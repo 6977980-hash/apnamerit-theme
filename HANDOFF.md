@@ -2,6 +2,13 @@
 
 
 
+## Nursing merit list and UET ADP lists (v0.76.0, 2026-12-31)
+
+From the GSC and Bing check of 31 Dec (project files `apnamerit.com/gsc/gsc-audit-2026-12-31.md`).
+- `/nursing-merit-list/` is not a university in data/universities (no aggregate formula, not in the predictor). Figures: `data/bsn.json`; tables between `<!-- bsn:... -->` markers are written by `scripts/bsn_closing.py render`.
+- 2026-27 selection lists: 4, 8 and 14 January 2027 on https://bsnadmissions.uhs.edu.pk/merit-lists (opens from the container, 50 rows a page with `?page=N`). Save all pages outside the repo, run `bsn_closing.py parse 2026-27 <n> <morning|evening> pages...`, extend `render` with the 2026-27 columns, then update the answer, title, FAQ, Roman Urdu, schedule and updates.json. Never store names or IDs.
+- UET ADP: `ADP 1st/2nd/3rd list` rows in uet.json. The waiting-queue list is only in the page table because its figures are a separate round.
+
 ## New year wording (v0.75.0, 2026-12-30)
 
 - Next to a fixed figure write the literal year, never "last year" / "this year".

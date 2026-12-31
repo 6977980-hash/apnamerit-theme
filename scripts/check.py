@@ -666,6 +666,10 @@ def check_faq(loaded: dict[str, object]) -> None:
                 if isinstance(c, (int, float)):
                     # + half-up rounding, as PHP number_format() prints it (69.625 -> 69.63).
                     closings.update({f"{c:.2f}", f"{c:.3f}", f"{c:g}", str(Decimal(repr(c)).quantize(Decimal("0.01"), ROUND_HALF_UP))})
+    # UHS nursing lists live in data/bsn.json (lowest FSc % per college and list), not in data/universities.
+    for shifts in ((loaded.get("data/bsn.json") or {}).get("sessions") or {}).values():
+        for lists in shifts.values():
+            closings.update(f"{c:.2f}" for x in lists.values() for c in x["closing"].values())
     seen: dict[str, str] = {}
     for p in pages:
         path = p.get("path", "?")

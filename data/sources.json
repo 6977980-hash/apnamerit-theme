@@ -118,6 +118,41 @@
      "label": "Private MBBS 2026-27, 3rd selection list (UHS list portal, 3 Dec 2026)",
      "url": "https://privatembbs.uhs.edu.pk/merit-lists/4",
      "fetched": "2026-12-11"
+    },
+    {
+     "label": "UHS advertisement: BS Nursing Generic (4-Year), public sector colleges, Session 2026-27 (seats, merit rule, schedule)",
+     "url": "https://www.uhs.edu.pk/downloads/admissionsBSNursingGeneric.pdf",
+     "fetched": "2026-12-31"
+    },
+    {
+     "label": "UHS: provisional order of merit, BS Nursing Generic 2026-27, morning and evening (30 December 2026)",
+     "url": "https://bsnadmissions.uhs.edu.pk/merit-lists",
+     "fetched": "2026-12-31"
+    },
+    {
+     "label": "UHS 1st selection list, BSN morning, 2025-26",
+     "url": "https://www.uhs.edu.pk/1slbsnmorning2025.php",
+     "fetched": "2026-12-31"
+    },
+    {
+     "label": "UHS 1st selection list, BSN evening, 2025-26",
+     "url": "https://www.uhs.edu.pk/1slbsnevening2025.php",
+     "fetched": "2026-12-31"
+    },
+    {
+     "label": "UHS 9th selection list, BSN morning, 2025-26",
+     "url": "https://www.uhs.edu.pk/9slbsnmorning2025.php",
+     "fetched": "2026-12-31"
+    },
+    {
+     "label": "UHS 9th selection list, BSN evening, 2025-26",
+     "url": "https://www.uhs.edu.pk/9slbsnevening2025.php",
+     "fetched": "2026-12-31"
+    },
+    {
+     "label": "UHS final order of merit, BSN 2025-26",
+     "url": "https://www.uhs.edu.pk/finalbsnmeritlist2025.php",
+     "fetched": "2026-12-31"
     }
    ]
   },
@@ -241,6 +276,21 @@
      "label": "Change of preference (online), Fall 2025: minimum aggregate (old address, now 404; read from web.archive.org)",
      "url": "https://admission.uet.edu.pk/Downloads/NoticesNews/COP2.pdf",
      "fetched": "2026-10-31"
+    },
+    {
+     "label": "ADP Fall 2026, closing merit report, merit list no. 2",
+     "url": "https://admission.uet.edu.pk/uploads/downloads/883cd257-c046-465f-b873-c77a5c626ecc.pdf",
+     "fetched": "2026-12-31"
+    },
+    {
+     "label": "ADP Fall 2026, closing merit report, merit list no. 3",
+     "url": "https://admission.uet.edu.pk/uploads/downloads/5eb20d0b-1146-46cb-9a81-01e019f51293.pdf",
+     "fetched": "2026-12-31"
+    },
+    {
+     "label": "ADP Fall 2026, closing merit report, merit list no. 4 (waiting queue)",
+     "url": "https://admission.uet.edu.pk/uploads/downloads/237fe82a-c65f-4ff0-8863-78e4d0a2c069.pdf",
+     "fetched": "2026-12-31"
     }
    ]
   },

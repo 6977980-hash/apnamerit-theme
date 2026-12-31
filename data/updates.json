@@ -2,6 +2,18 @@
   "_note": "Student-facing change log (idea 5, 2026-11-01). One entry per new official list parsed, new page or date change: date YYYY-MM-DD, title (<= 110 chars), text (one sentence), url (site path or https). Rendered by [am_updates] on /updates/ and as RSS at /updates/feed/. The owner posts each entry on the WhatsApp Channel (site.json social.whatsapp_channel). Add the newest entry anywhere; the page sorts by date.",
   "updates": [
     {
+      "date": "2026-12-31",
+      "title": "New page: UHS nursing merit list 2026-27, closing merit of all 45 government colleges",
+      "text": "The provisional BSN merit list is out and the 1st selection list is due on 4 January 2027; in 2025-26 the lists closed from 86.92% (1st, morning) down to 81.67% (9th).",
+      "url": "/nursing-merit-list/"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "UET Lahore ADP Fall 2026: closing merit of the 2nd, 3rd and waiting-queue lists added",
+      "text": "ADP Computer Science on the main campus closed at 75.11% in the 3rd list, down from 80.16% in the 1st; Computer Science at P6 Model Town at 56.56%.",
+      "url": "/uet-merit-list/"
+    },
+    {
       "date": "2026-12-29",
       "title": "UHS 5th selection list 2026-27 (public MBBS): closing merit almost unchanged",
       "text": "Public MBBS closed from 95.37% (KEMU) to 93.20% (Mandi Bahauddin) in the 5th list of 29 December, at most 0.02 point below the 4th list at any college; the private 4th list is not out yet.",

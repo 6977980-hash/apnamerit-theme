@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.76.0 (2026-12-31)
+
+- New page `/nursing-merit-list/`: lowest FSc percentage selected at each of the 45 government nursing colleges (UHS BSN Generic, nine morning and nine evening lists of 2025-26), the 2026-27 schedule and a merit-position comparison (`data/bsn.json`, `scripts/bsn_closing.py`).
+- UET Lahore ADP Fall 2026: 2nd and 3rd merit lists and the waiting-queue list added to `/uet-merit-list/`.
+
 ## 0.75.0 (2026-12-30)
 
 New year wording review:

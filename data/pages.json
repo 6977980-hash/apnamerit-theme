@@ -446,7 +446,8 @@
         "/methodology/",
         "/data-sources/",
         "/guides/not-selected-in-first-merit-list/",
-        "/guides/uhs-college-preference-order/"
+        "/guides/uhs-college-preference-order/",
+        "/nursing-merit-list/"
       ],
       "ru_heading": "MBBS ka merit kitna jata hai?",
       "updated_from_data": [
@@ -5350,7 +5351,8 @@
         "/mdcat-passing-marks/",
         "/uhs-mbbs-admission/",
         "/guides/1st-2nd-final-merit-list/",
-        "/guides/uhs-provisional-merit-list/"
+        "/guides/uhs-provisional-merit-list/",
+        "/nursing-merit-list/"
       ],
       "updated_from_data": [
         "uhs"
@@ -5961,7 +5963,8 @@
         "/guides/uhs-provisional-merit-list/",
         "/guides/not-selected-in-first-merit-list/",
         "/guides/uhs-college-preference-order/",
-        "/updates/"
+        "/updates/",
+        "/nursing-merit-list/"
       ],
       "ru_heading": "UHS ki merit list kab aaye gi?"
     },
@@ -6680,7 +6683,7 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
-      "updated": "2026-12-11",
+      "updated": "2026-12-31",
       "answer": "UET Lahore's closing merit is its 4th Merit List, the last list with automatic moves to a higher preference. Fall 2026, A1 open merit, main campus: Cybersecurity 85.60%, Computer Science 85.37%, Data Science 84.02%, Electrical 83.33%, Mechanical 82.28%; KSK Computer Science 79.75%.",
       "answer_source": "https://admission.uet.edu.pk/uploads/downloads/bce6493e-8fe7-4e9e-a013-92003937d908.pdf",
       "content_file": "uet-merit-list.html",
@@ -6711,7 +6714,7 @@
         },
         {
           "q": "What is the UET ADP merit list 2026?",
-          "a": "In the first UET Lahore ADP Fall 2026 merit list, ADP Computer Science (main campus, afternoon, A1) closed at 80.16%, Data Science at 76.09%, AI at P6 Model Town at 73.25% and Computer Science at P6 Model Town at 69.46%."
+          "a": "In the 3rd UET Lahore ADP Fall 2026 merit list, ADP Computer Science (main campus, afternoon, A1) closed at 75.11%, Data Science at 69.60%, AI at P6 Model Town at 60.07% and Computer Science at P6 Model Town at 56.56%. In the 1st list they closed at 80.16%, 76.09%, 73.25% and 69.46%."
         },
         {
           "q": "Why do some UET sources say web.archive.org?",
@@ -6802,6 +6805,21 @@
           "label": "UET Lahore admission portal: Minimum UG Admission Aggregate (Entry-2024), archived 14 Sep 2024 and 11 Feb 2025",
           "url": "https://web.archive.org/web/20240914084257/https://admission.uet.edu.pk/Downloads/MeritLists/Default.aspx",
           "fetched": "2026-11-01"
+        },
+        {
+          "label": "UET Lahore ADP Fall 2026, closing merit report, merit list no. 2",
+          "url": "https://admission.uet.edu.pk/uploads/downloads/883cd257-c046-465f-b873-c77a5c626ecc.pdf",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "UET Lahore ADP Fall 2026, closing merit report, merit list no. 3",
+          "url": "https://admission.uet.edu.pk/uploads/downloads/5eb20d0b-1146-46cb-9a81-01e019f51293.pdf",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "UET Lahore ADP Fall 2026, closing merit report, waiting queue, merit list no. 4",
+          "url": "https://admission.uet.edu.pk/uploads/downloads/237fe82a-c65f-4ff0-8863-78e4d0a2c069.pdf",
+          "fetched": "2026-12-31"
         }
       ],
       "related": [
@@ -8568,11 +8586,124 @@
         "/mdcat-merit-list/",
         "/predictor/",
         "/guides/what-is-closing-merit/",
-        "/merit-list/"
+        "/merit-list/",
+        "/nursing-merit-list/"
       ],
       "ru_heading": "UVAS ka merit kitna jata hai?",
       "updated_from_data": [
         "uvas"
+      ]
+    },
+    {
+      "path": "/nursing-merit-list/",
+      "trust_label": "Read from the official UHS selection lists",
+      "keyword": "nursing merit list",
+      "title": "Nursing Merit List 2026-27: UHS BSN Closing Merit, Dates",
+      "description": "UHS nursing merit list 2026-27: 1st list 4 January. BSN closing merit of all 45 government colleges in Punjab, morning and evening, from 91.64% to 81.55%.",
+      "h1": "Nursing Merit List 2026-27: UHS BSN Closing Merit",
+      "crumb": "Nursing merit list",
+      "subtitle": "Lowest FSc percentage selected at all 45 government nursing colleges of Punjab in 2025-26, and the 2026-27 dates",
+      "type": "content",
+      "template": "meritlist",
+      "schema_type": "CollectionPage",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "answer": "UHS will publish the 1st BS Nursing selection list 2026-27 on 4 January 2027; the provisional merit list is out. In 2025-26 the lowest FSc percentage selected in Punjab's government colleges was 86.92% (morning) and 86.08% (evening) in the 1st list, and 81.67% and 81.55% in the 9th. Merit is FSc Pre-Medical marks only, with no MDCAT.",
+      "answer_source": "https://www.uhs.edu.pk/downloads/admissionsBSNursingGeneric.pdf",
+      "content_file": "nursing-merit-list.html",
+      "faq": [
+        {
+          "q": "When will the UHS nursing merit list 2026-27 come out?",
+          "a": "The provisional order of merit came out on 30 December 2026. UHS has scheduled the final order of merit for 1 January 2027 and the 1st, 2nd and 3rd selection lists for 4, 8 and 14 January 2027."
+        },
+        {
+          "q": "What was the closing merit for BS Nursing in Punjab in 2025-26?",
+          "a": "The lowest FSc percentage selected in a government college was 86.92% (morning) and 86.08% (evening) in the 1st list, and 81.67% (morning) and 81.55% (evening) in the 9th list."
+        },
+        {
+          "q": "Which nursing college has the highest merit?",
+          "a": "For women, KEMU / Mayo Hospital, Lahore: 91.64% in the 9th morning list of 2025-26, then Nishtar Hospital, Multan with 91.08%. The men-only college at Shahdara, Lahore closed higher, at 92.25%."
+        },
+        {
+          "q": "Is MDCAT required for BS Nursing in Punjab?",
+          "a": "The UHS notice for government colleges lists no MDCAT or other entry test. Merit is made from FSc Pre-Medical marks; Matric marks and then age only break ties."
+        },
+        {
+          "q": "Can boys apply for BS Nursing in government colleges?",
+          "a": "Only for the College of Nursing at the Government Teaching Hospital, Shahdara, Lahore, which has 100 morning and 100 evening seats for men. All other government nursing colleges admit women only."
+        },
+        {
+          "q": "How many nursing seats does UHS fill?",
+          "a": "6,100 in 2026-27: 3,100 morning and 3,000 evening seats in 45 government nursing colleges of Punjab."
+        },
+        {
+          "q": "Does this list cover private nursing colleges?",
+          "a": "No. The UHS lists used here are for public sector colleges. Private nursing colleges such as Sharif or Shalamar run their own admissions, so ask the college for its merit list."
+        },
+        {
+          "q": "Nursing ka merit kitna jata hai?",
+          "a": "2025-26 mein Punjab ke sarkari nursing colleges ki 1st list 86.92% (morning) aur 86.08% (evening) tak gayi, aur 9th list 81.67% aur 81.55% tak. Yeh FSc Pre-Medical ke percentage hain.",
+          "lang": "ur-Latn"
+        },
+        {
+          "q": "BS Nursing ka merit kaise banta hai?",
+          "a": "Sirf FSc Pre-Medical ke marks se. Matric ke marks tab dekhe jate hain jab do candidates ke FSc marks barabar hon, us ke baad umar.",
+          "lang": "ur-Latn"
+        },
+        {
+          "q": "Nursing ki pehli list kab aayegi?",
+          "a": "UHS ke schedule ke mutabiq 1st selection list 4 January 2027, 2nd 8 January aur 3rd 14 January ko aayegi.",
+          "lang": "ur-Latn"
+        }
+      ],
+      "roman_urdu": "<p>Punjab ke <strong>45 sarkari nursing colleges</strong> ka merit sirf FSc Pre-Medical ke marks se banta hai, MDCAT nahi chahiye. 2026-27 ki pehli list <strong>4 January 2027</strong> ko aani hai.</p><p>2025-26 mein 1st list 86.92% (morning) aur 86.08% (evening) tak gayi thi, aur 9th list 81.67% aur 81.55% tak. Agar aap ka naam pehli list mein na aaye aur percentage 82 se upar hai to agli lists ka intezar karein, aur select hone par fee aur online consent waqt par dein.</p>",
+      "ru_heading": "Nursing ka merit kitna jata hai?",
+      "sources": [
+        {
+          "label": "UHS advertisement: BS Nursing Generic (4-Year), public sector colleges, Session 2026-27 (seats, merit rule, schedule)",
+          "url": "https://www.uhs.edu.pk/downloads/admissionsBSNursingGeneric.pdf",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "UHS: provisional order of merit, BS Nursing Generic 2026-27, morning and evening (30 December 2026)",
+          "url": "https://bsnadmissions.uhs.edu.pk/merit-lists",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "UHS 1st selection list, BSN morning, 2025-26",
+          "url": "https://www.uhs.edu.pk/1slbsnmorning2025.php",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "UHS 1st selection list, BSN evening, 2025-26",
+          "url": "https://www.uhs.edu.pk/1slbsnevening2025.php",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "UHS 9th selection list, BSN morning, 2025-26",
+          "url": "https://www.uhs.edu.pk/9slbsnmorning2025.php",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "UHS 9th selection list, BSN evening, 2025-26",
+          "url": "https://www.uhs.edu.pk/9slbsnevening2025.php",
+          "fetched": "2026-12-31"
+        },
+        {
+          "label": "UHS final order of merit, BSN 2025-26",
+          "url": "https://www.uhs.edu.pk/finalbsnmeritlist2025.php",
+          "fetched": "2026-12-31"
+        }
+      ],
+      "related": [
+        "/mdcat-merit-list/",
+        "/mdcat-merit-list/bds/",
+        "/percentage-calculator/",
+        "/guides/check-name-in-merit-list/",
+        "/guides/not-selected-in-first-merit-list/",
+        "/guides/uhs-provisional-merit-list/",
+        "/merit-list/pharm-d/",
+        "/merit-list/"
       ]
     },
     {
@@ -8984,7 +9115,8 @@
         "/fast-aggregate-calculator/",
         "/ned-aggregate-calculator/",
         "/air-aggregate-calculator/",
-        "/guides/matric-fsc-aggregate/"
+        "/guides/matric-fsc-aggregate/",
+        "/nursing-merit-list/"
       ],
       "ru_heading": "FSc ki percentage kaise nikalte hain?"
     },
@@ -9144,7 +9276,8 @@
         "/updates/",
         "/itu-merit-list/",
         "/comsats-merit-list/",
-        "/uet-merit-list/"
+        "/uet-merit-list/",
+        "/nursing-merit-list/"
       ],
       "ru_heading": "Pichhle saal ka merit kahan dekhein?",
       "updated_from_data": true
@@ -10195,7 +10328,8 @@
         "/guides/mdcat-result-next-steps/",
         "/guides/not-selected-in-first-merit-list/",
         "/mdcat-merit-list/",
-        "/predictor/"
+        "/predictor/",
+        "/nursing-merit-list/"
       ],
       "published": "2026-11-01",
       "updated": "2026-12-25"
@@ -10298,7 +10432,8 @@
         "/guides/1st-2nd-final-merit-list/",
         "/guides/uhs-college-preference-order/",
         "/nums-merit-list/",
-        "/guides/check-name-in-merit-list/"
+        "/guides/check-name-in-merit-list/",
+        "/nursing-merit-list/"
       ],
       "published": "2026-11-01",
       "updated": "2026-12-25"
@@ -10417,7 +10552,8 @@
         "/merit-list/",
         "/mdcat-merit-list/",
         "/predictor/",
-        "/guides/admission-documents-checklist/"
+        "/guides/admission-documents-checklist/",
+        "/nursing-merit-list/"
       ]
     },
     {
