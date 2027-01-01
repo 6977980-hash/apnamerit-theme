@@ -5446,7 +5446,7 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-10-31",
-      "updated": "2026-12-09",
+      "updated": "2027-01-01",
       "answer": "In NUMS's 8th and final MBBS selection list for 2026-27 (28 December 2026), open merit closed between 88.23% (CMH Multan) and 84.76% (KIMS Karachi), with CMH Lahore at 88.02%. In 2025-26 the newest lists closed between 86.73% and 83.85% for MBBS and 85.23% to 84.75% for BDS.",
       "answer_source": "https://numspak.edu.pk/news-detail/merit-lists-of-candidates-for-admission-in-mbbs-session-2026-27",
       "content_file": "nums-merit-list.html",
@@ -5469,7 +5469,11 @@
         },
         {
           "q": "Is this the final NUMS merit list?",
-          "a": "For MBBS 2026-27, yes: NUMS says the 8th selection list (28 December 2026) is the final one and no further list will be issued. NUMS starts the BDS process in the first week of January 2027. For 2025-26 NUMS did not say so; we show the newest list it published (sixth for MBBS, fourth for BDS)."
+          "a": "For MBBS 2026-27, yes: NUMS says the 8th selection list (28 December 2026) is the final one and no further list will be issued. The 1st BDS list is due on 7 January 2027. For 2025-26 NUMS did not say so; we show the newest list it published (sixth for MBBS, fourth for BDS)."
+        },
+        {
+          "q": "When will the NUMS BDS merit list 2026-27 come out?",
+          "a": "NUMS's admission schedule gives 7 January 2027 for the 1st BDS selection list. Upgradation lists usually follow, as they did for MBBS. Until then the newest NUMS BDS figures are from 2025-26 (84.75% to 85.23%)."
         },
         {
           "q": "Which formula does NUMS use?",
