@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.77.2 (2027-01-01)
+
+- `/nursing-merit-list/`: status of the UHS final order of merit (scheduled for 1 January, not out at 9 PM) in the schedule table and a new FAQ.
+
 ## 0.77.1 (2027-01-01)
 
 - Version bump only: the deploy clears cached pages whose footer still said 2026.

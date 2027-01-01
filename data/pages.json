@@ -8627,7 +8627,7 @@
       "template": "meritlist",
       "schema_type": "CollectionPage",
       "published": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "answer": "UHS will publish the 1st BS Nursing selection list 2026-27 on 4 January 2027; the provisional merit list is out. In 2025-26 the lowest FSc percentage selected in Punjab's government colleges was 86.92% (morning) and 86.08% (evening) in the 1st list, and 81.67% and 81.55% in the 9th. Merit is FSc Pre-Medical marks only, with no MDCAT.",
       "answer_source": "https://www.uhs.edu.pk/downloads/admissionsBSNursingGeneric.pdf",
       "content_file": "nursing-merit-list.html",
@@ -8635,6 +8635,10 @@
         {
           "q": "When will the UHS nursing merit list 2026-27 come out?",
           "a": "The provisional order of merit came out on 30 December 2026. UHS has scheduled the final order of merit for 1 January 2027 and the 1st, 2nd and 3rd selection lists for 4, 8 and 14 January 2027."
+        },
+        {
+          "q": "Has the UHS BSN final merit list 2026 come out?",
+          "a": "Not as of 9 PM on 1 January 2027, the date UHS set for it. Only the provisional order of merit of 30 December 2026 is on the UHS nursing merit list page. The final order of merit ranks all candidates after objections; it does not give you a college. Colleges are allotted in the selection lists, the first on 4 January 2027."
         },
         {
           "q": "What was the closing merit for BS Nursing in Punjab in 2025-26?",
