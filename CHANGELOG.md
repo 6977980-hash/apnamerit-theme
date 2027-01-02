@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.77.5 (2027-01-02)
+
+- `/nursing-merit-list/`: UHS corrigendum, the 100 evening seats at Children's Hospital, Lahore are for BSN (Paediatrics).
+
 ## 0.77.4 (2027-01-02)
 
 - `/nursing-merit-list/`: final order of merit still not out at 1 PM on 2 January.

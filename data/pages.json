@@ -8662,7 +8662,7 @@
         },
         {
           "q": "How many nursing seats does UHS fill?",
-          "a": "6,100 in 2026-27: 3,100 morning and 3,000 evening seats in 45 government nursing colleges of Punjab."
+          "a": "6,100 in 2026-27: 3,100 morning and 3,000 evening seats in 45 government nursing colleges of Punjab. The 3,000 include 100 seats for BSN (Paediatrics) at Children's Hospital, Lahore, as UHS corrected in November 2026."
         },
         {
           "q": "Does this list cover private nursing colleges?",
@@ -8721,6 +8721,11 @@
           "label": "UHS final order of merit, BSN 2025-26",
           "url": "https://www.uhs.edu.pk/finalbsnmeritlist2025.php",
           "fetched": "2026-12-31"
+        },
+        {
+          "label": "UHS corrigendum: BSN (Paediatrics) seats at Children's Hospital, Lahore, 2026-27",
+          "url": "https://www.uhs.edu.pk/downloads/corrigendumbsn2026.pdf",
+          "fetched": "2027-01-02"
         }
       ],
       "related": [
