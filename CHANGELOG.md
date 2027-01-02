@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.77.4 (2027-01-02)
+
+- `/nursing-merit-list/`: final order of merit still not out at 1 PM on 2 January.
+
 ## 0.77.3 (2027-01-01)
 
 - `/nums-merit-list/`: official date of the 1st NUMS BDS list (7 January 2027) in the text and a new FAQ.
